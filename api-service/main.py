@@ -3,6 +3,8 @@ import logging
 import os
 import time
 
+from contextlib import asynccontextmanager
+
 import httpx
 from fastapi import FastAPI, HTTPException, Request, Response
 from prometheus_client import (
@@ -12,7 +14,17 @@ from prometheus_client import (
     generate_latest,
 )
 
-app = FastAPI(title="NT533 Group10 - API Service")
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    async with httpx.AsyncClient(timeout=3.0) as client:
+        app.state.http_client = client
+        yield
+
+
+app = FastAPI(
+    title="NT533 Group10 - API Service",
+    lifespan=lifespan
+)
 logger = logging.getLogger("uvicorn.error")
 
 CATALOGUE_BASE_URL = os.getenv(
@@ -42,8 +54,8 @@ ERRORS = Counter(
 
 @app.middleware("http")
 async def record_metrics(request: Request, call_next):
-    # Khong dem request thu thap metrics
-    if request.url.path == "/metrics":
+    # Khong dem request monitoring va health probes
+    if request.url.path in ("/metrics", "/health", "/ready"):
         return await call_next(request)
 
     start = time.perf_counter()
@@ -96,13 +108,13 @@ def readiness():
 
 
 @app.get("/products")
-async def get_products():
+async def get_products(request: Request):
     url = f"{CATALOGUE_BASE_URL.rstrip('/')}/products"
 
     try:
-        async with httpx.AsyncClient(timeout=3.0) as client:
-            response = await client.get(url)
-            response.raise_for_status()
+        client = request.app.state.http_client
+        response = await client.get(url)
+        response.raise_for_status()
 
         logger.info(
             "Catalogue Service responded with HTTP %s",
