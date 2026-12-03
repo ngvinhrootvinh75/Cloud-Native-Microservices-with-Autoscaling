@@ -3,8 +3,6 @@ import httpx
 from fastapi.testclient import TestClient
 import main
 
-client = TestClient(main.app)
-
 
 def mock_catalogue(monkeypatch, handler):
     original_client = httpx.AsyncClient
@@ -18,7 +16,8 @@ def mock_catalogue(monkeypatch, handler):
 
 # Test 1: Health check
 def test_health():
-    response = client.get("/health")
+    with TestClient(main.app) as client:
+        response = client.get("/health")
 
     assert response.status_code == 200
     assert response.json()["status"] == "ok"
@@ -35,7 +34,8 @@ def test_products_success(monkeypatch):
 
     mock_catalogue(monkeypatch, handler)
 
-    response = client.get("/products")
+    with TestClient(main.app) as client:
+        response = client.get("/products")
 
     assert response.status_code == 200
     assert response.json() == products
@@ -51,7 +51,8 @@ def test_products_unavailable(monkeypatch):
 
     mock_catalogue(monkeypatch, handler)
 
-    response = client.get("/products")
+    with TestClient(main.app) as client:
+        response = client.get("/products")
 
     assert response.status_code == 503
 
@@ -66,18 +67,22 @@ def test_products_timeout(monkeypatch):
 
     mock_catalogue(monkeypatch, handler)
 
-    response = client.get("/products")
+    with TestClient(main.app) as client:
+        response = client.get("/products")
 
     assert response.status_code == 504
 
+
 # Test 5: Readiness check
 def test_readiness():
-    response = client.get("/ready")
+    with TestClient(main.app) as client:
+        response = client.get("/ready")
 
     assert response.status_code == 200
     assert response.json()["status"] == "ready"
-    assert response.json()["service"] == "api-service"   
-     
+    assert response.json()["service"] == "api-service"
+
+
 def test_products_catalogue_http_500(monkeypatch):
     import httpx
     import main
