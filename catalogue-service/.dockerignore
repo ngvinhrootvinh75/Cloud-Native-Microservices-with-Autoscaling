@@ -5,3 +5,7 @@ __pycache__/
 .git/
 k8s/
 README.md
+tests/
+pytest.ini
+requirements-dev.txt
+.pytest_cache/
