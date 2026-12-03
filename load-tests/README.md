@@ -34,16 +34,14 @@ kubectl describe node minikube      # xem mục "Allocated resources", ghi lại
 ## 1. Cửa sổ A: bật ghi số liệu (làm trước, chờ 1 đến 2 phút để có mốc lúc nhàn rỗi)
 
 ```bash
-bash load-tests/w4-catalogue-hpa/record_hpa.sh w4-run1.csv 5
+bash load-tests/record_hpa.sh w4-run1.csv 5
 ```
 Giữ cửa sổ này chạy suốt bài test.
 
 ## 2. Cửa sổ B: bắn tải
 
 ```bash
-kubectl create configmap k6-hpa-script --from-file=hpa-test.js=load-tests/w4-catalogue-hpa/hpa-test.js --dry-run=client -o yaml | kubectl apply -f -
-kubectl apply -f load-tests/w4-catalogue-hpa/k6-job.yaml
-kubectl logs -f job/k6-hpa-test
+kubectl create configmap k6-hpa-script --from-file=hpa-test.js=load-tests/hpa-test.js --dry-run=client -o yaml | kubectl apply -f - && kubectl apply -f load-tests/k6-job.yaml && kubectl logs -f job/k6-hpa-test
 ```
 Tải kéo dài khoảng 8,5 phút (1m warm-up, 2m tăng dần, 5m giữ đỉnh, 30s giảm). Dòng đầu và cuối của log ghi giờ UTC bắt đầu và kết thúc, dùng để đối chiếu với cột `time_utc` trong CSV. Có thể mở thêm cửa sổ C chạy `kubectl get hpa -w` để xem trực tiếp.
 
@@ -77,8 +75,7 @@ Lệnh trên đổi mục tiêu sang catalogue và đặt `QUERY=?limit=500` đ�
 ## 6. Chạy lại và dọn dẹp
 
 ```bash
-kubectl delete job k6-hpa-test
-kubectl delete configmap k6-hpa-script
+kubectl delete job k6-hpa-test && kubectl delete configmap k6-hpa-script
 ```
 Chờ HPA giảm về 2 Pod rồi mới chạy lần sau, để mỗi lần đo bắt đầu từ cùng một trạng thái. Đổi mức tải bằng cách sửa `PEAK_VUS`, `HOLD`... trong `env` của `k6-job.yaml`.
 
