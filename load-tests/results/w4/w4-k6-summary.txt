@@ -1,0 +1,2271 @@
+
+          /\      |‾‾| /‾‾/   /‾‾/   
+     /\  /  \     |  |/  /   /  /    
+    /  \/    \    |     (   /   ‾‾\  
+   /          \   |  |\  \ |  (‾)  | 
+  / __________ \  |__| \__\ \_____/ .io
+
+     execution: local
+        script: /scripts/hpa-test.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 30 max VUs, 9m0s max duration (incl. graceful stop):
+              * default: Up to 30 looping VUs for 8m30s over 4 stages (gracefulRampDown: 30s, gracefulStop: 30s)
+
+time="2026-11-25T08:18:45Z" level=info msg="BASE_URL=http://api-service:8000 QUERY=\"\" PEAK_VUS=30 WARMUP=1m RAMP=2m HOLD=5m" source=console
+time="2026-11-25T08:18:45Z" level=info msg="Bắt đầu lúc 2026-11-25T08:18:45.317Z (UTC). Ghi lại mốc này để đối chiếu với CSV." source=console
+
+running (0m00.9s), 01/30 VUs, 8 complete and 0 interrupted iterations
+default   [   0% ] 01/30 VUs  0m00.9s/8m30.0s
+
+running (0m01.9s), 01/30 VUs, 18 complete and 0 interrupted iterations
+default   [   0% ] 01/30 VUs  0m01.9s/8m30.0s
+
+running (0m02.9s), 01/30 VUs, 31 complete and 0 interrupted iterations
+default   [   1% ] 01/30 VUs  0m02.9s/8m30.0s
+
+running (0m03.9s), 01/30 VUs, 44 complete and 0 interrupted iterations
+default   [   1% ] 01/30 VUs  0m03.9s/8m30.0s
+
+running (0m04.9s), 01/30 VUs, 56 complete and 0 interrupted iterations
+default   [   1% ] 01/30 VUs  0m04.9s/8m30.0s
+
+running (0m05.9s), 01/30 VUs, 70 complete and 0 interrupted iterations
+default   [   1% ] 01/30 VUs  0m05.9s/8m30.0s
+
+running (0m06.9s), 01/30 VUs, 82 complete and 0 interrupted iterations
+default   [   1% ] 01/30 VUs  0m06.9s/8m30.0s
+
+running (0m07.9s), 01/30 VUs, 96 complete and 0 interrupted iterations
+default   [   2% ] 01/30 VUs  0m07.9s/8m30.0s
+
+running (0m08.9s), 01/30 VUs, 111 complete and 0 interrupted iterations
+default   [   2% ] 01/30 VUs  0m08.9s/8m30.0s
+
+running (0m09.9s), 01/30 VUs, 125 complete and 0 interrupted iterations
+default   [   2% ] 01/30 VUs  0m09.9s/8m30.0s
+
+running (0m10.9s), 01/30 VUs, 139 complete and 0 interrupted iterations
+default   [   2% ] 01/30 VUs  0m10.9s/8m30.0s
+
+running (0m11.9s), 01/30 VUs, 151 complete and 0 interrupted iterations
+default   [   2% ] 01/30 VUs  0m11.9s/8m30.0s
+
+running (0m12.9s), 01/30 VUs, 165 complete and 0 interrupted iterations
+default   [   3% ] 01/30 VUs  0m12.9s/8m30.0s
+
+running (0m13.9s), 01/30 VUs, 180 complete and 0 interrupted iterations
+default   [   3% ] 01/30 VUs  0m13.9s/8m30.0s
+
+running (0m14.9s), 01/30 VUs, 191 complete and 0 interrupted iterations
+default   [   3% ] 01/30 VUs  0m14.9s/8m30.0s
+
+running (0m15.9s), 01/30 VUs, 206 complete and 0 interrupted iterations
+default   [   3% ] 01/30 VUs  0m15.9s/8m30.0s
+
+running (0m16.9s), 01/30 VUs, 220 complete and 0 interrupted iterations
+default   [   3% ] 01/30 VUs  0m16.9s/8m30.0s
+
+running (0m17.9s), 01/30 VUs, 234 complete and 0 interrupted iterations
+default   [   4% ] 01/30 VUs  0m17.9s/8m30.0s
+
+running (0m18.9s), 01/30 VUs, 249 complete and 0 interrupted iterations
+default   [   4% ] 01/30 VUs  0m18.9s/8m30.0s
+
+running (0m19.9s), 01/30 VUs, 261 complete and 0 interrupted iterations
+default   [   4% ] 01/30 VUs  0m19.9s/8m30.0s
+
+running (0m20.9s), 01/30 VUs, 273 complete and 0 interrupted iterations
+default   [   4% ] 01/30 VUs  0m20.9s/8m30.0s
+
+running (0m21.9s), 01/30 VUs, 287 complete and 0 interrupted iterations
+default   [   4% ] 01/30 VUs  0m21.9s/8m30.0s
+
+running (0m22.9s), 01/30 VUs, 299 complete and 0 interrupted iterations
+default   [   4% ] 01/30 VUs  0m22.9s/8m30.0s
+
+running (0m23.9s), 01/30 VUs, 315 complete and 0 interrupted iterations
+default   [   5% ] 01/30 VUs  0m23.9s/8m30.0s
+
+running (0m24.9s), 01/30 VUs, 329 complete and 0 interrupted iterations
+default   [   5% ] 01/30 VUs  0m24.9s/8m30.0s
+
+running (0m25.9s), 01/30 VUs, 344 complete and 0 interrupted iterations
+default   [   5% ] 01/30 VUs  0m25.9s/8m30.0s
+
+running (0m26.9s), 01/30 VUs, 360 complete and 0 interrupted iterations
+default   [   5% ] 01/30 VUs  0m26.9s/8m30.0s
+
+running (0m27.9s), 01/30 VUs, 372 complete and 0 interrupted iterations
+default   [   5% ] 01/30 VUs  0m27.9s/8m30.0s
+
+running (0m28.9s), 01/30 VUs, 386 complete and 0 interrupted iterations
+default   [   6% ] 01/30 VUs  0m28.9s/8m30.0s
+
+running (0m29.9s), 01/30 VUs, 398 complete and 0 interrupted iterations
+default   [   6% ] 01/30 VUs  0m29.9s/8m30.0s
+
+running (0m30.9s), 02/30 VUs, 408 complete and 0 interrupted iterations
+default   [   6% ] 02/30 VUs  0m30.9s/8m30.0s
+
+running (0m31.9s), 02/30 VUs, 422 complete and 0 interrupted iterations
+default   [   6% ] 02/30 VUs  0m31.9s/8m30.0s
+
+running (0m32.9s), 02/30 VUs, 435 complete and 0 interrupted iterations
+default   [   6% ] 02/30 VUs  0m32.9s/8m30.0s
+
+running (0m33.9s), 02/30 VUs, 450 complete and 0 interrupted iterations
+default   [   7% ] 02/30 VUs  0m33.9s/8m30.0s
+
+running (0m34.9s), 02/30 VUs, 464 complete and 0 interrupted iterations
+default   [   7% ] 02/30 VUs  0m34.9s/8m30.0s
+
+running (0m35.9s), 02/30 VUs, 478 complete and 0 interrupted iterations
+default   [   7% ] 02/30 VUs  0m35.9s/8m30.0s
+
+running (0m36.9s), 02/30 VUs, 492 complete and 0 interrupted iterations
+default   [   7% ] 02/30 VUs  0m36.9s/8m30.0s
+
+running (0m37.9s), 02/30 VUs, 504 complete and 0 interrupted iterations
+default   [   7% ] 02/30 VUs  0m37.9s/8m30.0s
+
+running (0m38.9s), 02/30 VUs, 518 complete and 0 interrupted iterations
+default   [   8% ] 02/30 VUs  0m38.9s/8m30.0s
+
+running (0m39.9s), 02/30 VUs, 530 complete and 0 interrupted iterations
+default   [   8% ] 02/30 VUs  0m39.9s/8m30.0s
+
+running (0m40.9s), 02/30 VUs, 543 complete and 0 interrupted iterations
+default   [   8% ] 02/30 VUs  0m40.9s/8m30.0s
+
+running (0m41.9s), 02/30 VUs, 557 complete and 0 interrupted iterations
+default   [   8% ] 02/30 VUs  0m41.9s/8m30.0s
+
+running (0m42.9s), 02/30 VUs, 570 complete and 0 interrupted iterations
+default   [   8% ] 02/30 VUs  0m42.9s/8m30.0s
+
+running (0m43.9s), 02/30 VUs, 586 complete and 0 interrupted iterations
+default   [   9% ] 02/30 VUs  0m43.9s/8m30.0s
+
+running (0m44.9s), 02/30 VUs, 601 complete and 0 interrupted iterations
+default   [   9% ] 02/30 VUs  0m44.9s/8m30.0s
+
+running (0m45.9s), 02/30 VUs, 617 complete and 0 interrupted iterations
+default   [   9% ] 02/30 VUs  0m45.9s/8m30.0s
+
+running (0m46.9s), 02/30 VUs, 629 complete and 0 interrupted iterations
+default   [   9% ] 02/30 VUs  0m46.9s/8m30.0s
+
+running (0m47.9s), 02/30 VUs, 641 complete and 0 interrupted iterations
+default   [   9% ] 02/30 VUs  0m47.9s/8m30.0s
+
+running (0m48.9s), 02/30 VUs, 655 complete and 0 interrupted iterations
+default   [  10% ] 02/30 VUs  0m48.9s/8m30.0s
+
+running (0m49.9s), 02/30 VUs, 669 complete and 0 interrupted iterations
+default   [  10% ] 02/30 VUs  0m49.9s/8m30.0s
+
+running (0m50.9s), 02/30 VUs, 680 complete and 0 interrupted iterations
+default   [  10% ] 02/30 VUs  0m50.9s/8m30.0s
+
+running (0m51.9s), 02/30 VUs, 694 complete and 0 interrupted iterations
+default   [  10% ] 02/30 VUs  0m51.9s/8m30.0s
+
+running (0m52.9s), 02/30 VUs, 710 complete and 0 interrupted iterations
+default   [  10% ] 02/30 VUs  0m52.9s/8m30.0s
+
+running (0m53.9s), 02/30 VUs, 727 complete and 0 interrupted iterations
+default   [  11% ] 02/30 VUs  0m53.9s/8m30.0s
+
+running (0m54.9s), 02/30 VUs, 741 complete and 0 interrupted iterations
+default   [  11% ] 02/30 VUs  0m54.9s/8m30.0s
+
+running (0m55.9s), 02/30 VUs, 755 complete and 0 interrupted iterations
+default   [  11% ] 02/30 VUs  0m55.9s/8m30.0s
+
+running (0m56.9s), 02/30 VUs, 767 complete and 0 interrupted iterations
+default   [  11% ] 02/30 VUs  0m56.9s/8m30.0s
+
+running (0m57.9s), 02/30 VUs, 779 complete and 0 interrupted iterations
+default   [  11% ] 02/30 VUs  0m57.9s/8m30.0s
+
+running (0m58.9s), 02/30 VUs, 791 complete and 0 interrupted iterations
+default   [  12% ] 02/30 VUs  0m58.9s/8m30.0s
+
+running (0m59.9s), 02/30 VUs, 804 complete and 0 interrupted iterations
+default   [  12% ] 02/30 VUs  0m59.9s/8m30.0s
+
+running (1m00.9s), 03/30 VUs, 817 complete and 0 interrupted iterations
+default   [  12% ] 03/30 VUs  1m00.9s/8m30.0s
+
+running (1m01.9s), 03/30 VUs, 833 complete and 0 interrupted iterations
+default   [  12% ] 03/30 VUs  1m01.9s/8m30.0s
+
+running (1m02.9s), 03/30 VUs, 850 complete and 0 interrupted iterations
+default   [  12% ] 03/30 VUs  1m02.9s/8m30.0s
+
+running (1m03.9s), 03/30 VUs, 862 complete and 0 interrupted iterations
+default   [  13% ] 03/30 VUs  1m03.9s/8m30.0s
+
+running (1m04.9s), 04/30 VUs, 875 complete and 0 interrupted iterations
+default   [  13% ] 04/30 VUs  1m04.9s/8m30.0s
+
+running (1m05.9s), 04/30 VUs, 887 complete and 0 interrupted iterations
+default   [  13% ] 04/30 VUs  1m05.9s/8m30.0s
+
+running (1m06.9s), 04/30 VUs, 899 complete and 0 interrupted iterations
+default   [  13% ] 04/30 VUs  1m06.9s/8m30.0s
+
+running (1m07.9s), 04/30 VUs, 911 complete and 0 interrupted iterations
+default   [  13% ] 04/30 VUs  1m07.9s/8m30.0s
+
+running (1m08.9s), 05/30 VUs, 923 complete and 0 interrupted iterations
+default   [  14% ] 05/30 VUs  1m08.9s/8m30.0s
+
+running (1m09.9s), 05/30 VUs, 936 complete and 0 interrupted iterations
+default   [  14% ] 05/30 VUs  1m09.9s/8m30.0s
+
+running (1m10.9s), 05/30 VUs, 946 complete and 0 interrupted iterations
+default   [  14% ] 05/30 VUs  1m10.9s/8m30.0s
+
+running (1m11.9s), 05/30 VUs, 961 complete and 0 interrupted iterations
+default   [  14% ] 05/30 VUs  1m11.9s/8m30.0s
+
+running (1m12.9s), 05/30 VUs, 976 complete and 0 interrupted iterations
+default   [  14% ] 05/30 VUs  1m12.9s/8m30.0s
+
+running (1m13.9s), 06/30 VUs, 990 complete and 0 interrupted iterations
+default   [  14% ] 06/30 VUs  1m13.9s/8m30.0s
+
+running (1m14.9s), 06/30 VUs, 1005 complete and 0 interrupted iterations
+default   [  15% ] 06/30 VUs  1m14.9s/8m30.0s
+
+running (1m15.9s), 06/30 VUs, 1017 complete and 0 interrupted iterations
+default   [  15% ] 06/30 VUs  1m15.9s/8m30.0s
+
+running (1m17.0s), 06/30 VUs, 1024 complete and 0 interrupted iterations
+default   [  15% ] 06/30 VUs  1m17.0s/8m30.0s
+
+running (1m17.9s), 07/30 VUs, 1030 complete and 0 interrupted iterations
+default   [  15% ] 07/30 VUs  1m17.9s/8m30.0s
+
+running (1m19.0s), 07/30 VUs, 1039 complete and 0 interrupted iterations
+default   [  15% ] 07/30 VUs  1m19.0s/8m30.0s
+
+running (1m20.0s), 07/30 VUs, 1048 complete and 0 interrupted iterations
+default   [  16% ] 07/30 VUs  1m20.0s/8m30.0s
+
+running (1m21.0s), 07/30 VUs, 1052 complete and 0 interrupted iterations
+default   [  16% ] 07/30 VUs  1m21.0s/8m30.0s
+
+running (1m21.9s), 07/30 VUs, 1060 complete and 0 interrupted iterations
+default   [  16% ] 07/30 VUs  1m21.9s/8m30.0s
+
+running (1m23.0s), 08/30 VUs, 1067 complete and 0 interrupted iterations
+default   [  16% ] 08/30 VUs  1m23.0s/8m30.0s
+
+running (1m24.0s), 08/30 VUs, 1075 complete and 0 interrupted iterations
+default   [  16% ] 08/30 VUs  1m24.0s/8m30.0s
+
+running (1m24.9s), 08/30 VUs, 1082 complete and 0 interrupted iterations
+default   [  17% ] 08/30 VUs  1m24.9s/8m30.0s
+
+running (1m25.9s), 08/30 VUs, 1089 complete and 0 interrupted iterations
+default   [  17% ] 08/30 VUs  1m25.9s/8m30.0s
+
+running (1m27.0s), 09/30 VUs, 1094 complete and 0 interrupted iterations
+default   [  17% ] 09/30 VUs  1m27.0s/8m30.0s
+
+running (1m27.9s), 09/30 VUs, 1102 complete and 0 interrupted iterations
+default   [  17% ] 09/30 VUs  1m27.9s/8m30.0s
+
+running (1m28.9s), 09/30 VUs, 1111 complete and 0 interrupted iterations
+default   [  17% ] 09/30 VUs  1m28.9s/8m30.0s
+
+running (1m29.9s), 09/30 VUs, 1123 complete and 0 interrupted iterations
+default   [  18% ] 09/30 VUs  1m29.9s/8m30.0s
+
+running (1m30.9s), 09/30 VUs, 1139 complete and 0 interrupted iterations
+default   [  18% ] 09/30 VUs  1m30.9s/8m30.0s
+
+running (1m32.0s), 10/30 VUs, 1151 complete and 0 interrupted iterations
+default   [  18% ] 10/30 VUs  1m32.0s/8m30.0s
+
+running (1m32.9s), 10/30 VUs, 1158 complete and 0 interrupted iterations
+default   [  18% ] 10/30 VUs  1m32.9s/8m30.0s
+
+running (1m33.9s), 10/30 VUs, 1170 complete and 0 interrupted iterations
+default   [  18% ] 10/30 VUs  1m33.9s/8m30.0s
+
+running (1m35.0s), 10/30 VUs, 1180 complete and 0 interrupted iterations
+default   [  19% ] 10/30 VUs  1m35.0s/8m30.0s
+
+running (1m36.0s), 11/30 VUs, 1190 complete and 0 interrupted iterations
+default   [  19% ] 11/30 VUs  1m36.0s/8m30.0s
+
+running (1m37.0s), 11/30 VUs, 1197 complete and 0 interrupted iterations
+default   [  19% ] 11/30 VUs  1m37.0s/8m30.0s
+
+running (1m38.0s), 11/30 VUs, 1207 complete and 0 interrupted iterations
+default   [  19% ] 11/30 VUs  1m38.0s/8m30.0s
+
+running (1m39.0s), 11/30 VUs, 1216 complete and 0 interrupted iterations
+default   [  19% ] 11/30 VUs  1m39.0s/8m30.0s
+
+running (1m40.0s), 11/30 VUs, 1222 complete and 0 interrupted iterations
+default   [  20% ] 11/30 VUs  1m40.0s/8m30.0s
+
+running (1m40.9s), 12/30 VUs, 1230 complete and 0 interrupted iterations
+default   [  20% ] 12/30 VUs  1m40.9s/8m30.0s
+
+running (1m42.0s), 12/30 VUs, 1239 complete and 0 interrupted iterations
+default   [  20% ] 12/30 VUs  1m42.0s/8m30.0s
+
+running (1m43.0s), 12/30 VUs, 1252 complete and 0 interrupted iterations
+default   [  20% ] 12/30 VUs  1m43.0s/8m30.0s
+
+running (1m44.0s), 12/30 VUs, 1264 complete and 0 interrupted iterations
+default   [  20% ] 12/30 VUs  1m44.0s/8m30.0s
+
+running (1m45.0s), 13/30 VUs, 1269 complete and 0 interrupted iterations
+default   [  21% ] 13/30 VUs  1m45.0s/8m30.0s
+
+running (1m46.0s), 13/30 VUs, 1276 complete and 0 interrupted iterations
+default   [  21% ] 13/30 VUs  1m46.0s/8m30.0s
+
+running (1m47.0s), 13/30 VUs, 1286 complete and 0 interrupted iterations
+default   [  21% ] 13/30 VUs  1m47.0s/8m30.0s
+
+running (1m48.0s), 13/30 VUs, 1297 complete and 0 interrupted iterations
+default   [  21% ] 13/30 VUs  1m48.0s/8m30.0s
+
+running (1m49.0s), 14/30 VUs, 1310 complete and 0 interrupted iterations
+default   [  21% ] 14/30 VUs  1m49.0s/8m30.0s
+
+running (1m49.9s), 14/30 VUs, 1320 complete and 0 interrupted iterations
+default   [  22% ] 14/30 VUs  1m49.9s/8m30.0s
+
+running (1m51.0s), 14/30 VUs, 1329 complete and 0 interrupted iterations
+default   [  22% ] 14/30 VUs  1m51.0s/8m30.0s
+
+running (1m51.9s), 14/30 VUs, 1337 complete and 0 interrupted iterations
+default   [  22% ] 14/30 VUs  1m51.9s/8m30.0s
+
+running (1m52.9s), 14/30 VUs, 1350 complete and 0 interrupted iterations
+default   [  22% ] 14/30 VUs  1m53.0s/8m30.0s
+
+running (1m53.9s), 15/30 VUs, 1361 complete and 0 interrupted iterations
+default   [  22% ] 15/30 VUs  1m53.9s/8m30.0s
+
+running (1m55.0s), 15/30 VUs, 1376 complete and 0 interrupted iterations
+default   [  23% ] 15/30 VUs  1m55.0s/8m30.0s
+
+running (1m56.1s), 15/30 VUs, 1382 complete and 0 interrupted iterations
+default   [  23% ] 15/30 VUs  1m56.1s/8m30.0s
+
+running (1m57.0s), 15/30 VUs, 1393 complete and 0 interrupted iterations
+default   [  23% ] 15/30 VUs  1m57.0s/8m30.0s
+
+running (1m58.0s), 16/30 VUs, 1412 complete and 0 interrupted iterations
+default   [  23% ] 16/30 VUs  1m58.0s/8m30.0s
+
+running (1m59.0s), 16/30 VUs, 1432 complete and 0 interrupted iterations
+default   [  23% ] 16/30 VUs  1m59.0s/8m30.0s
+
+running (2m00.0s), 16/30 VUs, 1444 complete and 0 interrupted iterations
+default   [  24% ] 16/30 VUs  2m00.0s/8m30.0s
+
+running (2m00.9s), 16/30 VUs, 1463 complete and 0 interrupted iterations
+default   [  24% ] 16/30 VUs  2m00.9s/8m30.0s
+
+running (2m01.9s), 16/30 VUs, 1480 complete and 0 interrupted iterations
+default   [  24% ] 16/30 VUs  2m02.0s/8m30.0s
+
+running (2m02.9s), 17/30 VUs, 1499 complete and 0 interrupted iterations
+default   [  24% ] 17/30 VUs  2m02.9s/8m30.0s
+
+running (2m03.9s), 17/30 VUs, 1515 complete and 0 interrupted iterations
+default   [  24% ] 17/30 VUs  2m03.9s/8m30.0s
+
+running (2m04.9s), 17/30 VUs, 1532 complete and 0 interrupted iterations
+default   [  25% ] 17/30 VUs  2m05.0s/8m30.0s
+
+running (2m05.9s), 17/30 VUs, 1545 complete and 0 interrupted iterations
+default   [  25% ] 17/30 VUs  2m05.9s/8m30.0s
+
+running (2m06.9s), 18/30 VUs, 1564 complete and 0 interrupted iterations
+default   [  25% ] 18/30 VUs  2m06.9s/8m30.0s
+
+running (2m07.9s), 18/30 VUs, 1587 complete and 0 interrupted iterations
+default   [  25% ] 18/30 VUs  2m08.0s/8m30.0s
+
+running (2m09.0s), 18/30 VUs, 1607 complete and 0 interrupted iterations
+default   [  25% ] 18/30 VUs  2m09.0s/8m30.0s
+
+running (2m09.9s), 18/30 VUs, 1626 complete and 0 interrupted iterations
+default   [  25% ] 18/30 VUs  2m10.0s/8m30.0s
+
+running (2m10.9s), 18/30 VUs, 1643 complete and 0 interrupted iterations
+default   [  26% ] 18/30 VUs  2m10.9s/8m30.0s
+
+running (2m11.9s), 19/30 VUs, 1662 complete and 0 interrupted iterations
+default   [  26% ] 19/30 VUs  2m11.9s/8m30.0s
+
+running (2m13.0s), 19/30 VUs, 1684 complete and 0 interrupted iterations
+default   [  26% ] 19/30 VUs  2m13.0s/8m30.0s
+
+running (2m14.0s), 19/30 VUs, 1700 complete and 0 interrupted iterations
+default   [  26% ] 19/30 VUs  2m14.0s/8m30.0s
+
+running (2m14.9s), 19/30 VUs, 1720 complete and 0 interrupted iterations
+default   [  26% ] 19/30 VUs  2m15.0s/8m30.0s
+
+running (2m15.9s), 20/30 VUs, 1731 complete and 0 interrupted iterations
+default   [  27% ] 20/30 VUs  2m15.9s/8m30.0s
+
+running (2m17.0s), 20/30 VUs, 1750 complete and 0 interrupted iterations
+default   [  27% ] 20/30 VUs  2m17.0s/8m30.0s
+
+running (2m18.0s), 20/30 VUs, 1767 complete and 0 interrupted iterations
+default   [  27% ] 20/30 VUs  2m18.0s/8m30.0s
+
+running (2m19.0s), 20/30 VUs, 1779 complete and 0 interrupted iterations
+default   [  27% ] 20/30 VUs  2m19.0s/8m30.0s
+
+running (2m20.0s), 20/30 VUs, 1796 complete and 0 interrupted iterations
+default   [  27% ] 20/30 VUs  2m20.0s/8m30.0s
+
+running (2m20.9s), 21/30 VUs, 1808 complete and 0 interrupted iterations
+default   [  28% ] 21/30 VUs  2m21.0s/8m30.0s
+
+running (2m22.1s), 21/30 VUs, 1828 complete and 0 interrupted iterations
+default   [  28% ] 21/30 VUs  2m22.1s/8m30.0s
+
+running (2m22.9s), 21/30 VUs, 1840 complete and 0 interrupted iterations
+default   [  28% ] 21/30 VUs  2m23.0s/8m30.0s
+
+running (2m24.0s), 21/30 VUs, 1855 complete and 0 interrupted iterations
+default   [  28% ] 21/30 VUs  2m24.0s/8m30.0s
+
+running (2m24.9s), 22/30 VUs, 1865 complete and 0 interrupted iterations
+default   [  28% ] 22/30 VUs  2m25.0s/8m30.0s
+
+running (2m25.9s), 22/30 VUs, 1876 complete and 0 interrupted iterations
+default   [  29% ] 22/30 VUs  2m26.0s/8m30.0s
+
+running (2m26.9s), 22/30 VUs, 1880 complete and 0 interrupted iterations
+default   [  29% ] 22/30 VUs  2m27.0s/8m30.0s
+
+running (2m28.0s), 22/30 VUs, 1894 complete and 0 interrupted iterations
+default   [  29% ] 22/30 VUs  2m28.0s/8m30.0s
+
+running (2m29.0s), 23/30 VUs, 1904 complete and 0 interrupted iterations
+default   [  29% ] 23/30 VUs  2m29.0s/8m30.0s
+
+running (2m29.9s), 23/30 VUs, 1921 complete and 0 interrupted iterations
+default   [  29% ] 23/30 VUs  2m30.0s/8m30.0s
+
+running (2m31.0s), 23/30 VUs, 1937 complete and 0 interrupted iterations
+default   [  30% ] 23/30 VUs  2m31.0s/8m30.0s
+
+running (2m32.0s), 23/30 VUs, 1948 complete and 0 interrupted iterations
+default   [  30% ] 23/30 VUs  2m32.0s/8m30.0s
+
+running (2m33.0s), 23/30 VUs, 1962 complete and 0 interrupted iterations
+default   [  30% ] 23/30 VUs  2m33.1s/8m30.0s
+
+running (2m33.9s), 24/30 VUs, 1970 complete and 0 interrupted iterations
+default   [  30% ] 24/30 VUs  2m34.0s/8m30.0s
+
+running (2m35.0s), 24/30 VUs, 1978 complete and 0 interrupted iterations
+default   [  30% ] 24/30 VUs  2m35.0s/8m30.0s
+
+running (2m36.0s), 24/30 VUs, 1987 complete and 0 interrupted iterations
+default   [  31% ] 24/30 VUs  2m36.0s/8m30.0s
+
+running (2m37.0s), 24/30 VUs, 1990 complete and 0 interrupted iterations
+default   [  31% ] 24/30 VUs  2m37.1s/8m30.0s
+time="2026-11-25T08:21:23Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (2m37.9s), 25/30 VUs, 1997 complete and 0 interrupted iterations
+default   [  31% ] 25/30 VUs  2m38.0s/8m30.0s
+time="2026-11-25T08:21:24Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (2m38.9s), 25/30 VUs, 2003 complete and 0 interrupted iterations
+default   [  31% ] 25/30 VUs  2m39.0s/8m30.0s
+
+running (2m39.9s), 25/30 VUs, 2008 complete and 0 interrupted iterations
+default   [  31% ] 25/30 VUs  2m40.0s/8m30.0s
+
+running (2m40.9s), 25/30 VUs, 2009 complete and 0 interrupted iterations
+default   [  32% ] 25/30 VUs  2m41.0s/8m30.0s
+
+running (2m42.0s), 25/30 VUs, 2009 complete and 0 interrupted iterations
+default   [  32% ] 25/30 VUs  2m42.0s/8m30.0s
+
+running (2m43.0s), 26/30 VUs, 2009 complete and 0 interrupted iterations
+default   [  32% ] 26/30 VUs  2m43.0s/8m30.0s
+
+running (2m44.0s), 26/30 VUs, 2009 complete and 0 interrupted iterations
+default   [  32% ] 26/30 VUs  2m44.0s/8m30.0s
+
+running (2m45.0s), 26/30 VUs, 2017 complete and 0 interrupted iterations
+default   [  32% ] 26/30 VUs  2m45.0s/8m30.0s
+
+running (2m45.9s), 26/30 VUs, 2019 complete and 0 interrupted iterations
+default   [  33% ] 26/30 VUs  2m45.9s/8m30.0s
+
+running (2m47.0s), 27/30 VUs, 2023 complete and 0 interrupted iterations
+default   [  33% ] 27/30 VUs  2m47.0s/8m30.0s
+
+running (2m48.0s), 27/30 VUs, 2036 complete and 0 interrupted iterations
+default   [  33% ] 27/30 VUs  2m48.0s/8m30.0s
+
+running (2m48.9s), 27/30 VUs, 2040 complete and 0 interrupted iterations
+default   [  33% ] 27/30 VUs  2m49.0s/8m30.0s
+
+running (2m50.0s), 27/30 VUs, 2046 complete and 0 interrupted iterations
+default   [  33% ] 27/30 VUs  2m50.0s/8m30.0s
+
+running (2m50.9s), 27/30 VUs, 2050 complete and 0 interrupted iterations
+default   [  34% ] 27/30 VUs  2m51.0s/8m30.0s
+
+running (2m52.1s), 28/30 VUs, 2058 complete and 0 interrupted iterations
+default   [  34% ] 28/30 VUs  2m52.2s/8m30.0s
+
+running (2m53.0s), 28/30 VUs, 2064 complete and 0 interrupted iterations
+default   [  34% ] 28/30 VUs  2m53.0s/8m30.0s
+
+running (2m53.9s), 28/30 VUs, 2069 complete and 0 interrupted iterations
+default   [  34% ] 28/30 VUs  2m53.9s/8m30.0s
+
+running (2m55.0s), 28/30 VUs, 2073 complete and 0 interrupted iterations
+default   [  34% ] 28/30 VUs  2m55.0s/8m30.0s
+time="2026-11-25T08:21:40Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (2m56.0s), 29/30 VUs, 2080 complete and 0 interrupted iterations
+default   [  35% ] 29/30 VUs  2m56.0s/8m30.0s
+
+running (2m57.0s), 29/30 VUs, 2088 complete and 0 interrupted iterations
+default   [  35% ] 29/30 VUs  2m57.0s/8m30.0s
+
+running (2m58.0s), 29/30 VUs, 2095 complete and 0 interrupted iterations
+default   [  35% ] 29/30 VUs  2m58.1s/8m30.0s
+
+running (2m59.1s), 29/30 VUs, 2097 complete and 0 interrupted iterations
+default   [  35% ] 29/30 VUs  2m59.1s/8m30.0s
+
+running (3m00.0s), 29/30 VUs, 2099 complete and 0 interrupted iterations
+default   [  35% ] 29/30 VUs  3m00.1s/8m30.0s
+time="2026-11-25T08:21:45Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:45Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (3m00.9s), 30/30 VUs, 2121 complete and 0 interrupted iterations
+default   [  35% ] 30/30 VUs  3m01.0s/8m30.0s
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:46Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (3m01.9s), 30/30 VUs, 2319 complete and 0 interrupted iterations
+default   [  36% ] 30/30 VUs  3m02.0s/8m30.0s
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:48Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:48Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:48Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:48Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:48Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:48Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:48Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:48Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:48Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:48Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:48Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:48Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (3m03.2s), 30/30 VUs, 2458 complete and 0 interrupted iterations
+default   [  36% ] 30/30 VUs  3m03.2s/8m30.0s
+
+running (3m03.9s), 30/30 VUs, 2459 complete and 0 interrupted iterations
+default   [  36% ] 30/30 VUs  3m04.0s/8m30.0s
+time="2026-11-25T08:21:49Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:49Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:49Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:49Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:49Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:49Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:49Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:49Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:21:50Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (3m05.0s), 30/30 VUs, 2478 complete and 0 interrupted iterations
+default   [  36% ] 30/30 VUs  3m05.0s/8m30.0s
+
+running (3m05.9s), 30/30 VUs, 2481 complete and 0 interrupted iterations
+default   [  36% ] 30/30 VUs  3m06.0s/8m30.0s
+
+running (3m06.9s), 30/30 VUs, 2484 complete and 0 interrupted iterations
+default   [  37% ] 30/30 VUs  3m07.0s/8m30.0s
+
+running (3m08.0s), 30/30 VUs, 2491 complete and 0 interrupted iterations
+default   [  37% ] 30/30 VUs  3m08.0s/8m30.0s
+
+running (3m08.9s), 30/30 VUs, 2494 complete and 0 interrupted iterations
+default   [  37% ] 30/30 VUs  3m09.0s/8m30.0s
+
+running (3m09.9s), 30/30 VUs, 2497 complete and 0 interrupted iterations
+default   [  37% ] 30/30 VUs  3m10.0s/8m30.0s
+
+running (3m10.9s), 30/30 VUs, 2514 complete and 0 interrupted iterations
+default   [  37% ] 30/30 VUs  3m11.0s/8m30.0s
+
+running (3m12.0s), 30/30 VUs, 2517 complete and 0 interrupted iterations
+default   [  38% ] 30/30 VUs  3m12.0s/8m30.0s
+
+running (3m12.9s), 30/30 VUs, 2526 complete and 0 interrupted iterations
+default   [  38% ] 30/30 VUs  3m13.0s/8m30.0s
+
+running (3m14.0s), 30/30 VUs, 2533 complete and 0 interrupted iterations
+default   [  38% ] 30/30 VUs  3m14.0s/8m30.0s
+
+running (3m14.9s), 30/30 VUs, 2543 complete and 0 interrupted iterations
+default   [  38% ] 30/30 VUs  3m15.0s/8m30.0s
+
+running (3m15.9s), 30/30 VUs, 2550 complete and 0 interrupted iterations
+default   [  38% ] 30/30 VUs  3m16.0s/8m30.0s
+
+running (3m16.9s), 30/30 VUs, 2552 complete and 0 interrupted iterations
+default   [  39% ] 30/30 VUs  3m17.0s/8m30.0s
+
+running (3m18.0s), 30/30 VUs, 2563 complete and 0 interrupted iterations
+default   [  39% ] 30/30 VUs  3m18.0s/8m30.0s
+
+running (3m18.9s), 30/30 VUs, 2573 complete and 0 interrupted iterations
+default   [  39% ] 30/30 VUs  3m19.0s/8m30.0s
+
+running (3m19.9s), 30/30 VUs, 2575 complete and 0 interrupted iterations
+default   [  39% ] 30/30 VUs  3m20.0s/8m30.0s
+
+running (3m20.9s), 30/30 VUs, 2590 complete and 0 interrupted iterations
+default   [  39% ] 30/30 VUs  3m21.0s/8m30.0s
+
+running (3m22.0s), 30/30 VUs, 2595 complete and 0 interrupted iterations
+default   [  40% ] 30/30 VUs  3m22.0s/8m30.0s
+
+running (3m22.9s), 30/30 VUs, 2604 complete and 0 interrupted iterations
+default   [  40% ] 30/30 VUs  3m23.0s/8m30.0s
+
+running (3m23.9s), 30/30 VUs, 2611 complete and 0 interrupted iterations
+default   [  40% ] 30/30 VUs  3m24.0s/8m30.0s
+
+running (3m24.9s), 30/30 VUs, 2624 complete and 0 interrupted iterations
+default   [  40% ] 30/30 VUs  3m25.0s/8m30.0s
+
+running (3m25.9s), 30/30 VUs, 2630 complete and 0 interrupted iterations
+default   [  40% ] 30/30 VUs  3m26.0s/8m30.0s
+
+running (3m26.9s), 30/30 VUs, 2640 complete and 0 interrupted iterations
+default   [  41% ] 30/30 VUs  3m27.0s/8m30.0s
+
+running (3m27.9s), 30/30 VUs, 2646 complete and 0 interrupted iterations
+default   [  41% ] 30/30 VUs  3m28.0s/8m30.0s
+
+running (3m29.0s), 30/30 VUs, 2661 complete and 0 interrupted iterations
+default   [  41% ] 30/30 VUs  3m29.0s/8m30.0s
+
+running (3m29.9s), 30/30 VUs, 2674 complete and 0 interrupted iterations
+default   [  41% ] 30/30 VUs  3m30.0s/8m30.0s
+
+running (3m30.9s), 30/30 VUs, 2681 complete and 0 interrupted iterations
+default   [  41% ] 30/30 VUs  3m30.9s/8m30.0s
+
+running (3m31.9s), 30/30 VUs, 2684 complete and 0 interrupted iterations
+default   [  42% ] 30/30 VUs  3m32.0s/8m30.0s
+
+running (3m32.9s), 30/30 VUs, 2688 complete and 0 interrupted iterations
+default   [  42% ] 30/30 VUs  3m33.0s/8m30.0s
+
+running (3m33.9s), 30/30 VUs, 2697 complete and 0 interrupted iterations
+default   [  42% ] 30/30 VUs  3m34.0s/8m30.0s
+
+running (3m34.9s), 30/30 VUs, 2705 complete and 0 interrupted iterations
+default   [  42% ] 30/30 VUs  3m35.0s/8m30.0s
+
+running (3m35.9s), 30/30 VUs, 2710 complete and 0 interrupted iterations
+default   [  42% ] 30/30 VUs  3m36.0s/8m30.0s
+
+running (3m36.9s), 30/30 VUs, 2716 complete and 0 interrupted iterations
+default   [  43% ] 30/30 VUs  3m37.0s/8m30.0s
+
+running (3m37.9s), 30/30 VUs, 2728 complete and 0 interrupted iterations
+default   [  43% ] 30/30 VUs  3m38.0s/8m30.0s
+
+running (3m38.9s), 30/30 VUs, 2736 complete and 0 interrupted iterations
+default   [  43% ] 30/30 VUs  3m38.9s/8m30.0s
+
+running (3m39.9s), 30/30 VUs, 2751 complete and 0 interrupted iterations
+default   [  43% ] 30/30 VUs  3m40.0s/8m30.0s
+
+running (3m40.9s), 30/30 VUs, 2763 complete and 0 interrupted iterations
+default   [  43% ] 30/30 VUs  3m41.0s/8m30.0s
+
+running (3m41.9s), 30/30 VUs, 2777 complete and 0 interrupted iterations
+default   [  44% ] 30/30 VUs  3m42.0s/8m30.0s
+
+running (3m43.0s), 30/30 VUs, 2787 complete and 0 interrupted iterations
+default   [  44% ] 30/30 VUs  3m43.0s/8m30.0s
+
+running (3m43.9s), 30/30 VUs, 2795 complete and 0 interrupted iterations
+default   [  44% ] 30/30 VUs  3m44.0s/8m30.0s
+
+running (3m45.0s), 30/30 VUs, 2803 complete and 0 interrupted iterations
+default   [  44% ] 30/30 VUs  3m45.0s/8m30.0s
+
+running (3m45.9s), 30/30 VUs, 2807 complete and 0 interrupted iterations
+default   [  44% ] 30/30 VUs  3m46.0s/8m30.0s
+
+running (3m46.9s), 30/30 VUs, 2824 complete and 0 interrupted iterations
+default   [  45% ] 30/30 VUs  3m47.0s/8m30.0s
+
+running (3m47.9s), 30/30 VUs, 2829 complete and 0 interrupted iterations
+default   [  45% ] 30/30 VUs  3m48.0s/8m30.0s
+
+running (3m48.9s), 30/30 VUs, 2845 complete and 0 interrupted iterations
+default   [  45% ] 30/30 VUs  3m49.0s/8m30.0s
+
+running (3m49.9s), 30/30 VUs, 2850 complete and 0 interrupted iterations
+default   [  45% ] 30/30 VUs  3m50.0s/8m30.0s
+
+running (3m50.9s), 30/30 VUs, 2862 complete and 0 interrupted iterations
+default   [  45% ] 30/30 VUs  3m51.0s/8m30.0s
+
+running (3m51.9s), 30/30 VUs, 2880 complete and 0 interrupted iterations
+default   [  45% ] 30/30 VUs  3m52.0s/8m30.0s
+time="2026-11-25T08:22:37Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (3m52.9s), 30/30 VUs, 2888 complete and 0 interrupted iterations
+default   [  46% ] 30/30 VUs  3m53.0s/8m30.0s
+
+running (3m53.9s), 30/30 VUs, 2891 complete and 0 interrupted iterations
+default   [  46% ] 30/30 VUs  3m54.0s/8m30.0s
+
+running (3m54.9s), 30/30 VUs, 2897 complete and 0 interrupted iterations
+default   [  46% ] 30/30 VUs  3m55.0s/8m30.0s
+time="2026-11-25T08:22:40Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:22:40Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (3m55.9s), 30/30 VUs, 2914 complete and 0 interrupted iterations
+default   [  46% ] 30/30 VUs  3m56.0s/8m30.0s
+
+running (3m56.9s), 30/30 VUs, 2921 complete and 0 interrupted iterations
+default   [  46% ] 30/30 VUs  3m57.0s/8m30.0s
+
+running (3m58.0s), 30/30 VUs, 2934 complete and 0 interrupted iterations
+default   [  47% ] 30/30 VUs  3m58.0s/8m30.0s
+
+running (3m59.0s), 30/30 VUs, 2936 complete and 0 interrupted iterations
+default   [  47% ] 30/30 VUs  3m59.0s/8m30.0s
+
+running (3m59.9s), 30/30 VUs, 2948 complete and 0 interrupted iterations
+default   [  47% ] 30/30 VUs  4m00.0s/8m30.0s
+
+running (4m00.9s), 30/30 VUs, 2957 complete and 0 interrupted iterations
+default   [  47% ] 30/30 VUs  4m00.9s/8m30.0s
+
+running (4m01.9s), 30/30 VUs, 2974 complete and 0 interrupted iterations
+default   [  47% ] 30/30 VUs  4m02.0s/8m30.0s
+
+running (4m02.9s), 30/30 VUs, 2987 complete and 0 interrupted iterations
+default   [  48% ] 30/30 VUs  4m03.0s/8m30.0s
+
+running (4m03.9s), 30/30 VUs, 2996 complete and 0 interrupted iterations
+default   [  48% ] 30/30 VUs  4m04.0s/8m30.0s
+
+running (4m04.9s), 30/30 VUs, 3004 complete and 0 interrupted iterations
+default   [  48% ] 30/30 VUs  4m05.0s/8m30.0s
+
+running (4m05.9s), 30/30 VUs, 3014 complete and 0 interrupted iterations
+default   [  48% ] 30/30 VUs  4m06.0s/8m30.0s
+
+running (4m06.9s), 30/30 VUs, 3031 complete and 0 interrupted iterations
+default   [  48% ] 30/30 VUs  4m07.0s/8m30.0s
+
+running (4m07.9s), 30/30 VUs, 3043 complete and 0 interrupted iterations
+default   [  49% ] 30/30 VUs  4m07.9s/8m30.0s
+
+running (4m08.9s), 30/30 VUs, 3054 complete and 0 interrupted iterations
+default   [  49% ] 30/30 VUs  4m09.0s/8m30.0s
+
+running (4m09.9s), 30/30 VUs, 3068 complete and 0 interrupted iterations
+default   [  49% ] 30/30 VUs  4m10.0s/8m30.0s
+
+running (4m10.9s), 30/30 VUs, 3075 complete and 0 interrupted iterations
+default   [  49% ] 30/30 VUs  4m11.0s/8m30.0s
+
+running (4m11.9s), 30/30 VUs, 3091 complete and 0 interrupted iterations
+default   [  49% ] 30/30 VUs  4m11.9s/8m30.0s
+
+running (4m12.9s), 30/30 VUs, 3105 complete and 0 interrupted iterations
+default   [  50% ] 30/30 VUs  4m13.0s/8m30.0s
+
+running (4m13.9s), 30/30 VUs, 3117 complete and 0 interrupted iterations
+default   [  50% ] 30/30 VUs  4m14.0s/8m30.0s
+
+running (4m14.9s), 30/30 VUs, 3123 complete and 0 interrupted iterations
+default   [  50% ] 30/30 VUs  4m15.0s/8m30.0s
+
+running (4m15.9s), 30/30 VUs, 3135 complete and 0 interrupted iterations
+default   [  50% ] 30/30 VUs  4m15.9s/8m30.0s
+
+running (4m16.9s), 30/30 VUs, 3150 complete and 0 interrupted iterations
+default   [  50% ] 30/30 VUs  4m16.9s/8m30.0s
+
+running (4m17.9s), 30/30 VUs, 3160 complete and 0 interrupted iterations
+default   [  51% ] 30/30 VUs  4m18.0s/8m30.0s
+
+running (4m18.9s), 30/30 VUs, 3169 complete and 0 interrupted iterations
+default   [  51% ] 30/30 VUs  4m19.0s/8m30.0s
+
+running (4m19.9s), 30/30 VUs, 3179 complete and 0 interrupted iterations
+default   [  51% ] 30/30 VUs  4m19.9s/8m30.0s
+
+running (4m20.9s), 30/30 VUs, 3192 complete and 0 interrupted iterations
+default   [  51% ] 30/30 VUs  4m21.0s/8m30.0s
+
+running (4m22.0s), 30/30 VUs, 3203 complete and 0 interrupted iterations
+default   [  51% ] 30/30 VUs  4m22.0s/8m30.0s
+
+running (4m22.9s), 30/30 VUs, 3212 complete and 0 interrupted iterations
+default   [  52% ] 30/30 VUs  4m22.9s/8m30.0s
+
+running (4m23.9s), 30/30 VUs, 3236 complete and 0 interrupted iterations
+default   [  52% ] 30/30 VUs  4m24.0s/8m30.0s
+
+running (4m24.9s), 30/30 VUs, 3238 complete and 0 interrupted iterations
+default   [  52% ] 30/30 VUs  4m25.0s/8m30.0s
+
+running (4m25.9s), 30/30 VUs, 3246 complete and 0 interrupted iterations
+default   [  52% ] 30/30 VUs  4m26.0s/8m30.0s
+
+running (4m26.9s), 30/30 VUs, 3262 complete and 0 interrupted iterations
+default   [  52% ] 30/30 VUs  4m27.0s/8m30.0s
+time="2026-11-25T08:23:12Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:23:12Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (4m27.9s), 30/30 VUs, 3276 complete and 0 interrupted iterations
+default   [  53% ] 30/30 VUs  4m28.0s/8m30.0s
+
+running (4m28.9s), 30/30 VUs, 3288 complete and 0 interrupted iterations
+default   [  53% ] 30/30 VUs  4m29.0s/8m30.0s
+
+running (4m29.9s), 30/30 VUs, 3302 complete and 0 interrupted iterations
+default   [  53% ] 30/30 VUs  4m30.0s/8m30.0s
+
+running (4m30.9s), 30/30 VUs, 3312 complete and 0 interrupted iterations
+default   [  53% ] 30/30 VUs  4m31.0s/8m30.0s
+
+running (4m31.9s), 30/30 VUs, 3326 complete and 0 interrupted iterations
+default   [  53% ] 30/30 VUs  4m32.0s/8m30.0s
+
+running (4m33.0s), 30/30 VUs, 3338 complete and 0 interrupted iterations
+default   [  54% ] 30/30 VUs  4m33.0s/8m30.0s
+
+running (4m34.0s), 30/30 VUs, 3346 complete and 0 interrupted iterations
+default   [  54% ] 30/30 VUs  4m34.0s/8m30.0s
+
+running (4m34.9s), 30/30 VUs, 3351 complete and 0 interrupted iterations
+default   [  54% ] 30/30 VUs  4m35.0s/8m30.0s
+
+running (4m35.9s), 30/30 VUs, 3360 complete and 0 interrupted iterations
+default   [  54% ] 30/30 VUs  4m36.0s/8m30.0s
+
+running (4m36.9s), 30/30 VUs, 3366 complete and 0 interrupted iterations
+default   [  54% ] 30/30 VUs  4m37.0s/8m30.0s
+
+running (4m37.9s), 30/30 VUs, 3366 complete and 0 interrupted iterations
+default   [  55% ] 30/30 VUs  4m38.0s/8m30.0s
+
+running (4m39.0s), 30/30 VUs, 3377 complete and 0 interrupted iterations
+default   [  55% ] 30/30 VUs  4m39.2s/8m30.0s
+
+running (4m39.9s), 30/30 VUs, 3383 complete and 0 interrupted iterations
+default   [  55% ] 30/30 VUs  4m40.0s/8m30.0s
+
+running (4m41.1s), 30/30 VUs, 3392 complete and 0 interrupted iterations
+default   [  55% ] 30/30 VUs  4m41.3s/8m30.0s
+
+running (4m41.9s), 30/30 VUs, 3394 complete and 0 interrupted iterations
+default   [  55% ] 30/30 VUs  4m42.0s/8m30.0s
+
+running (4m43.0s), 30/30 VUs, 3401 complete and 0 interrupted iterations
+default   [  56% ] 30/30 VUs  4m43.1s/8m30.0s
+
+running (4m44.0s), 30/30 VUs, 3408 complete and 0 interrupted iterations
+default   [  56% ] 30/30 VUs  4m44.1s/8m30.0s
+
+running (4m44.9s), 30/30 VUs, 3413 complete and 0 interrupted iterations
+default   [  56% ] 30/30 VUs  4m45.0s/8m30.0s
+
+running (4m45.9s), 30/30 VUs, 3421 complete and 0 interrupted iterations
+default   [  56% ] 30/30 VUs  4m46.0s/8m30.0s
+
+running (4m46.9s), 30/30 VUs, 3434 complete and 0 interrupted iterations
+default   [  56% ] 30/30 VUs  4m47.0s/8m30.0s
+
+running (4m48.5s), 30/30 VUs, 3441 complete and 0 interrupted iterations
+default   [  57% ] 30/30 VUs  4m48.6s/8m30.0s
+
+running (4m48.9s), 30/30 VUs, 3446 complete and 0 interrupted iterations
+default   [  57% ] 30/30 VUs  4m49.0s/8m30.0s
+time="2026-11-25T08:23:34Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:23:34Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:23:34Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (4m49.9s), 30/30 VUs, 3459 complete and 0 interrupted iterations
+default   [  57% ] 30/30 VUs  4m50.0s/8m30.0s
+
+running (4m50.9s), 30/30 VUs, 3464 complete and 0 interrupted iterations
+default   [  57% ] 30/30 VUs  4m51.0s/8m30.0s
+time="2026-11-25T08:23:36Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": read tcp 10.244.0.19:54104->10.105.192.200:8000: read: connection reset by peer"
+
+running (4m52.1s), 30/30 VUs, 3477 complete and 0 interrupted iterations
+default   [  57% ] 30/30 VUs  4m52.4s/8m30.0s
+time="2026-11-25T08:23:37Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (4m52.9s), 30/30 VUs, 3479 complete and 0 interrupted iterations
+default   [  57% ] 30/30 VUs  4m53.0s/8m30.0s
+time="2026-11-25T08:23:38Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (4m54.4s), 30/30 VUs, 3482 complete and 0 interrupted iterations
+default   [  58% ] 30/30 VUs  4m54.5s/8m30.0s
+
+running (4m54.9s), 30/30 VUs, 3483 complete and 0 interrupted iterations
+default   [  58% ] 30/30 VUs  4m55.0s/8m30.0s
+
+running (4m55.9s), 30/30 VUs, 3483 complete and 0 interrupted iterations
+default   [  58% ] 30/30 VUs  4m56.0s/8m30.0s
+time="2026-11-25T08:23:41Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:23:41Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:23:42Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (4m56.9s), 30/30 VUs, 3487 complete and 0 interrupted iterations
+default   [  58% ] 30/30 VUs  4m57.0s/8m30.0s
+
+running (4m57.9s), 30/30 VUs, 3494 complete and 0 interrupted iterations
+default   [  58% ] 30/30 VUs  4m58.0s/8m30.0s
+
+running (4m58.9s), 30/30 VUs, 3495 complete and 0 interrupted iterations
+default   [  59% ] 30/30 VUs  4m59.0s/8m30.0s
+
+running (4m59.9s), 30/30 VUs, 3496 complete and 0 interrupted iterations
+default   [  59% ] 30/30 VUs  5m00.0s/8m30.0s
+
+running (5m01.0s), 30/30 VUs, 3505 complete and 0 interrupted iterations
+default   [  59% ] 30/30 VUs  5m01.1s/8m30.0s
+
+running (5m01.9s), 30/30 VUs, 3521 complete and 0 interrupted iterations
+default   [  59% ] 30/30 VUs  5m02.0s/8m30.0s
+time="2026-11-25T08:23:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:23:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:23:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:23:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:23:47Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (5m02.9s), 30/30 VUs, 3531 complete and 0 interrupted iterations
+default   [  59% ] 30/30 VUs  5m03.0s/8m30.0s
+time="2026-11-25T08:23:48Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:23:48Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:23:48Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:23:48Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:23:48Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:23:48Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:23:48Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:23:48Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:23:48Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:23:48Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (5m03.9s), 30/30 VUs, 3547 complete and 0 interrupted iterations
+default   [  60% ] 30/30 VUs  5m04.0s/8m30.0s
+
+running (5m04.9s), 30/30 VUs, 3551 complete and 0 interrupted iterations
+default   [  60% ] 30/30 VUs  5m05.0s/8m30.0s
+
+running (5m05.9s), 30/30 VUs, 3553 complete and 0 interrupted iterations
+default   [  60% ] 30/30 VUs  5m06.0s/8m30.0s
+
+running (5m06.9s), 30/30 VUs, 3561 complete and 0 interrupted iterations
+default   [  60% ] 30/30 VUs  5m07.0s/8m30.0s
+
+running (5m07.9s), 30/30 VUs, 3563 complete and 0 interrupted iterations
+default   [  60% ] 30/30 VUs  5m08.0s/8m30.0s
+
+running (5m08.9s), 30/30 VUs, 3573 complete and 0 interrupted iterations
+default   [  61% ] 30/30 VUs  5m09.0s/8m30.0s
+
+running (5m10.8s), 30/30 VUs, 3575 complete and 0 interrupted iterations
+default   [  61% ] 30/30 VUs  5m10.9s/8m30.0s
+
+running (5m10.9s), 30/30 VUs, 3577 complete and 0 interrupted iterations
+default   [  61% ] 30/30 VUs  5m11.0s/8m30.0s
+
+running (5m11.9s), 30/30 VUs, 3577 complete and 0 interrupted iterations
+default   [  61% ] 30/30 VUs  5m12.0s/8m30.0s
+
+running (5m12.9s), 30/30 VUs, 3577 complete and 0 interrupted iterations
+default   [  61% ] 30/30 VUs  5m13.0s/8m30.0s
+
+running (5m13.9s), 30/30 VUs, 3578 complete and 0 interrupted iterations
+default   [  62% ] 30/30 VUs  5m14.0s/8m30.0s
+
+running (5m14.9s), 30/30 VUs, 3587 complete and 0 interrupted iterations
+default   [  62% ] 30/30 VUs  5m15.0s/8m30.0s
+
+running (5m15.9s), 30/30 VUs, 3588 complete and 0 interrupted iterations
+default   [  62% ] 30/30 VUs  5m16.0s/8m30.0s
+
+running (5m16.9s), 30/30 VUs, 3592 complete and 0 interrupted iterations
+default   [  62% ] 30/30 VUs  5m17.0s/8m30.0s
+
+running (5m17.9s), 30/30 VUs, 3598 complete and 0 interrupted iterations
+default   [  62% ] 30/30 VUs  5m18.0s/8m30.0s
+
+running (5m18.9s), 30/30 VUs, 3606 complete and 0 interrupted iterations
+default   [  63% ] 30/30 VUs  5m19.0s/8m30.0s
+
+running (5m19.9s), 30/30 VUs, 3610 complete and 0 interrupted iterations
+default   [  63% ] 30/30 VUs  5m20.0s/8m30.0s
+
+running (5m20.9s), 30/30 VUs, 3616 complete and 0 interrupted iterations
+default   [  63% ] 30/30 VUs  5m20.9s/8m30.0s
+
+running (5m21.9s), 30/30 VUs, 3626 complete and 0 interrupted iterations
+default   [  63% ] 30/30 VUs  5m22.0s/8m30.0s
+
+running (5m22.9s), 30/30 VUs, 3626 complete and 0 interrupted iterations
+default   [  63% ] 30/30 VUs  5m23.0s/8m30.0s
+
+running (5m23.9s), 30/30 VUs, 3626 complete and 0 interrupted iterations
+default   [  64% ] 30/30 VUs  5m24.0s/8m30.0s
+
+running (5m24.9s), 30/30 VUs, 3626 complete and 0 interrupted iterations
+default   [  64% ] 30/30 VUs  5m25.0s/8m30.0s
+
+running (5m26.0s), 30/30 VUs, 3628 complete and 0 interrupted iterations
+default   [  64% ] 30/30 VUs  5m26.1s/8m30.0s
+
+running (5m26.9s), 30/30 VUs, 3635 complete and 0 interrupted iterations
+default   [  64% ] 30/30 VUs  5m27.0s/8m30.0s
+
+running (5m27.9s), 30/30 VUs, 3638 complete and 0 interrupted iterations
+default   [  64% ] 30/30 VUs  5m28.0s/8m30.0s
+
+running (5m28.9s), 30/30 VUs, 3646 complete and 0 interrupted iterations
+default   [  65% ] 30/30 VUs  5m29.0s/8m30.0s
+
+running (5m29.9s), 30/30 VUs, 3652 complete and 0 interrupted iterations
+default   [  65% ] 30/30 VUs  5m30.0s/8m30.0s
+
+running (5m30.9s), 30/30 VUs, 3657 complete and 0 interrupted iterations
+default   [  65% ] 30/30 VUs  5m31.0s/8m30.0s
+
+running (5m31.9s), 30/30 VUs, 3659 complete and 0 interrupted iterations
+default   [  65% ] 30/30 VUs  5m32.0s/8m30.0s
+
+running (5m32.9s), 30/30 VUs, 3661 complete and 0 interrupted iterations
+default   [  65% ] 30/30 VUs  5m33.0s/8m30.0s
+
+running (5m33.9s), 30/30 VUs, 3675 complete and 0 interrupted iterations
+default   [  65% ] 30/30 VUs  5m34.0s/8m30.0s
+time="2026-11-25T08:24:19Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:24:19Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:24:19Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:24:19Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:24:19Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:24:19Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (5m35.0s), 30/30 VUs, 3693 complete and 0 interrupted iterations
+default   [  66% ] 30/30 VUs  5m35.1s/8m30.0s
+time="2026-11-25T08:24:20Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (5m35.9s), 30/30 VUs, 3696 complete and 0 interrupted iterations
+default   [  66% ] 30/30 VUs  5m36.0s/8m30.0s
+time="2026-11-25T08:24:21Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (5m36.9s), 30/30 VUs, 3697 complete and 0 interrupted iterations
+default   [  66% ] 30/30 VUs  5m37.0s/8m30.0s
+time="2026-11-25T08:24:22Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (5m37.9s), 30/30 VUs, 3698 complete and 0 interrupted iterations
+default   [  66% ] 30/30 VUs  5m38.0s/8m30.0s
+
+running (5m38.9s), 30/30 VUs, 3700 complete and 0 interrupted iterations
+default   [  66% ] 30/30 VUs  5m39.0s/8m30.0s
+
+running (5m39.9s), 30/30 VUs, 3700 complete and 0 interrupted iterations
+default   [  67% ] 30/30 VUs  5m40.0s/8m30.0s
+
+running (5m40.9s), 30/30 VUs, 3712 complete and 0 interrupted iterations
+default   [  67% ] 30/30 VUs  5m41.0s/8m30.0s
+
+running (5m41.9s), 30/30 VUs, 3712 complete and 0 interrupted iterations
+default   [  67% ] 30/30 VUs  5m41.9s/8m30.0s
+
+running (5m42.9s), 30/30 VUs, 3714 complete and 0 interrupted iterations
+default   [  67% ] 30/30 VUs  5m43.0s/8m30.0s
+
+running (5m43.9s), 30/30 VUs, 3725 complete and 0 interrupted iterations
+default   [  67% ] 30/30 VUs  5m44.0s/8m30.0s
+
+running (5m44.9s), 30/30 VUs, 3734 complete and 0 interrupted iterations
+default   [  68% ] 30/30 VUs  5m45.0s/8m30.0s
+
+running (5m45.9s), 30/30 VUs, 3735 complete and 0 interrupted iterations
+default   [  68% ] 30/30 VUs  5m46.0s/8m30.0s
+
+running (5m46.9s), 30/30 VUs, 3736 complete and 0 interrupted iterations
+default   [  68% ] 30/30 VUs  5m47.0s/8m30.0s
+
+running (5m48.0s), 30/30 VUs, 3736 complete and 0 interrupted iterations
+default   [  68% ] 30/30 VUs  5m48.0s/8m30.0s
+
+running (5m48.9s), 30/30 VUs, 3736 complete and 0 interrupted iterations
+default   [  68% ] 30/30 VUs  5m49.0s/8m30.0s
+
+running (5m49.9s), 30/30 VUs, 3736 complete and 0 interrupted iterations
+default   [  69% ] 30/30 VUs  5m50.0s/8m30.0s
+
+running (5m50.9s), 30/30 VUs, 3738 complete and 0 interrupted iterations
+default   [  69% ] 30/30 VUs  5m51.0s/8m30.0s
+
+running (5m51.9s), 30/30 VUs, 3753 complete and 0 interrupted iterations
+default   [  69% ] 30/30 VUs  5m51.9s/8m30.0s
+
+running (5m52.9s), 30/30 VUs, 3753 complete and 0 interrupted iterations
+default   [  69% ] 30/30 VUs  5m52.9s/8m30.0s
+
+running (5m53.9s), 30/30 VUs, 3763 complete and 0 interrupted iterations
+default   [  69% ] 30/30 VUs  5m54.0s/8m30.0s
+
+running (5m54.9s), 30/30 VUs, 3763 complete and 0 interrupted iterations
+default   [  70% ] 30/30 VUs  5m55.0s/8m30.0s
+
+running (5m55.9s), 30/30 VUs, 3774 complete and 0 interrupted iterations
+default   [  70% ] 30/30 VUs  5m56.0s/8m30.0s
+
+running (5m56.9s), 30/30 VUs, 3780 complete and 0 interrupted iterations
+default   [  70% ] 30/30 VUs  5m57.0s/8m30.0s
+
+running (5m57.9s), 30/30 VUs, 3790 complete and 0 interrupted iterations
+default   [  70% ] 30/30 VUs  5m58.0s/8m30.0s
+
+running (5m58.9s), 30/30 VUs, 3807 complete and 0 interrupted iterations
+default   [  70% ] 30/30 VUs  5m58.9s/8m30.0s
+time="2026-11-25T08:24:44Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:24:44Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:24:44Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (5m59.9s), 30/30 VUs, 3818 complete and 0 interrupted iterations
+default   [  71% ] 30/30 VUs  6m00.0s/8m30.0s
+
+running (6m00.9s), 30/30 VUs, 3837 complete and 0 interrupted iterations
+default   [  71% ] 30/30 VUs  6m00.9s/8m30.0s
+
+running (6m01.9s), 30/30 VUs, 3852 complete and 0 interrupted iterations
+default   [  71% ] 30/30 VUs  6m01.9s/8m30.0s
+
+running (6m02.9s), 30/30 VUs, 3877 complete and 0 interrupted iterations
+default   [  71% ] 30/30 VUs  6m02.9s/8m30.0s
+
+running (6m03.9s), 30/30 VUs, 3889 complete and 0 interrupted iterations
+default   [  71% ] 30/30 VUs  6m03.9s/8m30.0s
+
+running (6m04.9s), 30/30 VUs, 3908 complete and 0 interrupted iterations
+default   [  72% ] 30/30 VUs  6m05.0s/8m30.0s
+
+running (6m05.9s), 30/30 VUs, 3914 complete and 0 interrupted iterations
+default   [  72% ] 30/30 VUs  6m06.0s/8m30.0s
+
+running (6m06.9s), 30/30 VUs, 3919 complete and 0 interrupted iterations
+default   [  72% ] 30/30 VUs  6m07.0s/8m30.0s
+
+running (6m07.9s), 30/30 VUs, 3939 complete and 0 interrupted iterations
+default   [  72% ] 30/30 VUs  6m07.9s/8m30.0s
+
+running (6m08.9s), 30/30 VUs, 3945 complete and 0 interrupted iterations
+default   [  72% ] 30/30 VUs  6m09.0s/8m30.0s
+
+running (6m09.9s), 30/30 VUs, 3954 complete and 0 interrupted iterations
+default   [  73% ] 30/30 VUs  6m10.0s/8m30.0s
+
+running (6m10.9s), 30/30 VUs, 3963 complete and 0 interrupted iterations
+default   [  73% ] 30/30 VUs  6m11.0s/8m30.0s
+
+running (6m11.9s), 30/30 VUs, 3981 complete and 0 interrupted iterations
+default   [  73% ] 30/30 VUs  6m11.9s/8m30.0s
+
+running (6m12.9s), 30/30 VUs, 3995 complete and 0 interrupted iterations
+default   [  73% ] 30/30 VUs  6m12.9s/8m30.0s
+
+running (6m13.9s), 30/30 VUs, 4001 complete and 0 interrupted iterations
+default   [  73% ] 30/30 VUs  6m14.0s/8m30.0s
+
+running (6m14.9s), 30/30 VUs, 4004 complete and 0 interrupted iterations
+default   [  74% ] 30/30 VUs  6m15.0s/8m30.0s
+
+running (6m15.9s), 30/30 VUs, 4015 complete and 0 interrupted iterations
+default   [  74% ] 30/30 VUs  6m16.0s/8m30.0s
+
+running (6m16.9s), 30/30 VUs, 4021 complete and 0 interrupted iterations
+default   [  74% ] 30/30 VUs  6m17.0s/8m30.0s
+
+running (6m17.9s), 30/30 VUs, 4030 complete and 0 interrupted iterations
+default   [  74% ] 30/30 VUs  6m18.0s/8m30.0s
+
+running (6m18.9s), 30/30 VUs, 4044 complete and 0 interrupted iterations
+default   [  74% ] 30/30 VUs  6m19.0s/8m30.0s
+
+running (6m19.9s), 30/30 VUs, 4066 complete and 0 interrupted iterations
+default   [  74% ] 30/30 VUs  6m19.9s/8m30.0s
+
+running (6m20.9s), 30/30 VUs, 4075 complete and 0 interrupted iterations
+default   [  75% ] 30/30 VUs  6m21.0s/8m30.0s
+
+running (6m22.0s), 30/30 VUs, 4076 complete and 0 interrupted iterations
+default   [  75% ] 30/30 VUs  6m22.1s/8m30.0s
+
+running (6m23.0s), 30/30 VUs, 4078 complete and 0 interrupted iterations
+default   [  75% ] 30/30 VUs  6m23.1s/8m30.0s
+
+running (6m23.9s), 30/30 VUs, 4083 complete and 0 interrupted iterations
+default   [  75% ] 30/30 VUs  6m24.0s/8m30.0s
+
+running (6m24.9s), 30/30 VUs, 4095 complete and 0 interrupted iterations
+default   [  75% ] 30/30 VUs  6m25.0s/8m30.0s
+
+running (6m25.9s), 30/30 VUs, 4104 complete and 0 interrupted iterations
+default   [  76% ] 30/30 VUs  6m26.1s/8m30.0s
+
+running (6m26.9s), 30/30 VUs, 4106 complete and 0 interrupted iterations
+default   [  76% ] 30/30 VUs  6m27.0s/8m30.0s
+
+running (6m28.0s), 30/30 VUs, 4115 complete and 0 interrupted iterations
+default   [  76% ] 30/30 VUs  6m28.0s/8m30.0s
+
+running (6m28.9s), 30/30 VUs, 4119 complete and 0 interrupted iterations
+default   [  76% ] 30/30 VUs  6m29.0s/8m30.0s
+
+running (6m29.9s), 30/30 VUs, 4126 complete and 0 interrupted iterations
+default   [  76% ] 30/30 VUs  6m29.9s/8m30.0s
+
+running (6m30.9s), 30/30 VUs, 4141 complete and 0 interrupted iterations
+default   [  77% ] 30/30 VUs  6m31.0s/8m30.0s
+
+running (6m32.0s), 30/30 VUs, 4150 complete and 0 interrupted iterations
+default   [  77% ] 30/30 VUs  6m32.1s/8m30.0s
+
+running (6m33.0s), 30/30 VUs, 4154 complete and 0 interrupted iterations
+default   [  77% ] 30/30 VUs  6m33.1s/8m30.0s
+
+running (6m33.9s), 30/30 VUs, 4167 complete and 0 interrupted iterations
+default   [  77% ] 30/30 VUs  6m34.0s/8m30.0s
+
+running (6m35.1s), 30/30 VUs, 4178 complete and 0 interrupted iterations
+default   [  77% ] 30/30 VUs  6m35.2s/8m30.0s
+
+running (6m36.2s), 30/30 VUs, 4187 complete and 0 interrupted iterations
+default   [  78% ] 30/30 VUs  6m36.2s/8m30.0s
+
+running (6m37.5s), 30/30 VUs, 4194 complete and 0 interrupted iterations
+default   [  78% ] 30/30 VUs  6m37.6s/8m30.0s
+
+running (6m37.9s), 30/30 VUs, 4195 complete and 0 interrupted iterations
+default   [  78% ] 30/30 VUs  6m38.0s/8m30.0s
+
+running (6m38.9s), 30/30 VUs, 4205 complete and 0 interrupted iterations
+default   [  78% ] 30/30 VUs  6m39.0s/8m30.0s
+
+running (6m39.9s), 30/30 VUs, 4221 complete and 0 interrupted iterations
+default   [  78% ] 30/30 VUs  6m40.0s/8m30.0s
+
+running (6m40.9s), 30/30 VUs, 4231 complete and 0 interrupted iterations
+default   [  79% ] 30/30 VUs  6m41.0s/8m30.0s
+
+running (6m41.9s), 30/30 VUs, 4241 complete and 0 interrupted iterations
+default   [  79% ] 30/30 VUs  6m42.0s/8m30.0s
+time="2026-11-25T08:25:27Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:27Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:27Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (6m42.9s), 30/30 VUs, 4257 complete and 0 interrupted iterations
+default   [  79% ] 30/30 VUs  6m43.0s/8m30.0s
+time="2026-11-25T08:25:29Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (6m43.9s), 30/30 VUs, 4261 complete and 0 interrupted iterations
+default   [  79% ] 30/30 VUs  6m44.0s/8m30.0s
+
+running (6m44.9s), 30/30 VUs, 4267 complete and 0 interrupted iterations
+default   [  79% ] 30/30 VUs  6m45.0s/8m30.0s
+time="2026-11-25T08:25:30Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:30Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:31Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (6m45.9s), 30/30 VUs, 4277 complete and 0 interrupted iterations
+default   [  80% ] 30/30 VUs  6m46.0s/8m30.0s
+time="2026-11-25T08:25:31Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:31Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:31Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:31Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:31Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:31Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:31Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:31Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:31Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (6m47.0s), 30/30 VUs, 4293 complete and 0 interrupted iterations
+default   [  80% ] 30/30 VUs  6m47.1s/8m30.0s
+time="2026-11-25T08:25:32Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:32Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:32Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:32Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:32Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (6m47.9s), 30/30 VUs, 4306 complete and 0 interrupted iterations
+default   [  80% ] 30/30 VUs  6m48.0s/8m30.0s
+time="2026-11-25T08:25:33Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:34Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:34Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:34Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:34Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:34Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:34Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (6m48.9s), 30/30 VUs, 4319 complete and 0 interrupted iterations
+default   [  80% ] 30/30 VUs  6m49.0s/8m30.0s
+time="2026-11-25T08:25:34Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:34Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:34Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:34Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (6m49.9s), 30/30 VUs, 4337 complete and 0 interrupted iterations
+default   [  80% ] 30/30 VUs  6m50.0s/8m30.0s
+
+running (6m50.9s), 30/30 VUs, 4346 complete and 0 interrupted iterations
+default   [  81% ] 30/30 VUs  6m50.9s/8m30.0s
+
+running (6m51.9s), 30/30 VUs, 4351 complete and 0 interrupted iterations
+default   [  81% ] 30/30 VUs  6m52.0s/8m30.0s
+
+running (6m52.9s), 30/30 VUs, 4363 complete and 0 interrupted iterations
+default   [  81% ] 30/30 VUs  6m53.0s/8m30.0s
+
+running (6m54.0s), 30/30 VUs, 4368 complete and 0 interrupted iterations
+default   [  81% ] 30/30 VUs  6m54.1s/8m30.0s
+
+running (6m54.9s), 30/30 VUs, 4374 complete and 0 interrupted iterations
+default   [  81% ] 30/30 VUs  6m55.0s/8m30.0s
+
+running (6m55.9s), 30/30 VUs, 4381 complete and 0 interrupted iterations
+default   [  82% ] 30/30 VUs  6m56.0s/8m30.0s
+
+running (6m56.9s), 30/30 VUs, 4388 complete and 0 interrupted iterations
+default   [  82% ] 30/30 VUs  6m57.0s/8m30.0s
+
+running (6m57.9s), 30/30 VUs, 4392 complete and 0 interrupted iterations
+default   [  82% ] 30/30 VUs  6m58.0s/8m30.0s
+
+running (6m58.9s), 30/30 VUs, 4403 complete and 0 interrupted iterations
+default   [  82% ] 30/30 VUs  6m58.9s/8m30.0s
+
+running (6m59.9s), 30/30 VUs, 4410 complete and 0 interrupted iterations
+default   [  82% ] 30/30 VUs  7m00.0s/8m30.0s
+
+running (7m00.9s), 30/30 VUs, 4417 complete and 0 interrupted iterations
+default   [  83% ] 30/30 VUs  7m01.0s/8m30.0s
+
+running (7m01.9s), 30/30 VUs, 4417 complete and 0 interrupted iterations
+default   [  83% ] 30/30 VUs  7m02.0s/8m30.0s
+
+running (7m03.0s), 30/30 VUs, 4420 complete and 0 interrupted iterations
+default   [  83% ] 30/30 VUs  7m03.1s/8m30.0s
+
+running (7m03.9s), 30/30 VUs, 4421 complete and 0 interrupted iterations
+default   [  83% ] 30/30 VUs  7m04.0s/8m30.0s
+
+running (7m04.9s), 30/30 VUs, 4426 complete and 0 interrupted iterations
+default   [  83% ] 30/30 VUs  7m05.0s/8m30.0s
+
+running (7m05.9s), 30/30 VUs, 4427 complete and 0 interrupted iterations
+default   [  84% ] 30/30 VUs  7m06.0s/8m30.0s
+time="2026-11-25T08:25:51Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:51Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:51Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:51Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:51Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:51Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:51Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:51Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:52Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:52Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:52Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:52Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:52Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:52Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:52Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:52Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:52Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:52Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:52Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (7m07.6s), 30/30 VUs, 4468 complete and 0 interrupted iterations
+default   [  84% ] 30/30 VUs  7m08.0s/8m30.0s
+
+running (7m07.9s), 30/30 VUs, 4468 complete and 0 interrupted iterations
+default   [  84% ] 30/30 VUs  7m08.0s/8m30.0s
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:52Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:52Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (7m08.9s), 30/30 VUs, 4511 complete and 0 interrupted iterations
+default   [  84% ] 30/30 VUs  7m09.0s/8m30.0s
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:25:54Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (7m09.9s), 30/30 VUs, 4715 complete and 0 interrupted iterations
+default   [  84% ] 30/30 VUs  7m10.0s/8m30.0s
+time="2026-11-25T08:25:55Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (7m10.9s), 30/30 VUs, 4718 complete and 0 interrupted iterations
+default   [  85% ] 30/30 VUs  7m11.0s/8m30.0s
+time="2026-11-25T08:25:56Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (7m11.9s), 30/30 VUs, 4720 complete and 0 interrupted iterations
+default   [  85% ] 30/30 VUs  7m12.0s/8m30.0s
+time="2026-11-25T08:25:58Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (7m12.9s), 30/30 VUs, 4723 complete and 0 interrupted iterations
+default   [  85% ] 30/30 VUs  7m13.0s/8m30.0s
+
+running (7m13.9s), 30/30 VUs, 4728 complete and 0 interrupted iterations
+default   [  85% ] 30/30 VUs  7m14.0s/8m30.0s
+
+running (7m14.9s), 30/30 VUs, 4730 complete and 0 interrupted iterations
+default   [  85% ] 30/30 VUs  7m15.0s/8m30.0s
+
+running (7m15.9s), 30/30 VUs, 4737 complete and 0 interrupted iterations
+default   [  85% ] 30/30 VUs  7m16.0s/8m30.0s
+
+running (7m16.9s), 30/30 VUs, 4737 complete and 0 interrupted iterations
+default   [  86% ] 30/30 VUs  7m17.0s/8m30.0s
+
+running (7m17.9s), 30/30 VUs, 4737 complete and 0 interrupted iterations
+default   [  86% ] 30/30 VUs  7m18.0s/8m30.0s
+
+running (7m18.9s), 30/30 VUs, 4737 complete and 0 interrupted iterations
+default   [  86% ] 30/30 VUs  7m19.0s/8m30.0s
+
+running (7m19.9s), 30/30 VUs, 4737 complete and 0 interrupted iterations
+default   [  86% ] 30/30 VUs  7m20.0s/8m30.0s
+
+running (7m20.9s), 30/30 VUs, 4737 complete and 0 interrupted iterations
+default   [  86% ] 30/30 VUs  7m21.0s/8m30.0s
+
+running (7m21.9s), 30/30 VUs, 4737 complete and 0 interrupted iterations
+default   [  87% ] 30/30 VUs  7m22.0s/8m30.0s
+
+running (7m22.9s), 30/30 VUs, 4737 complete and 0 interrupted iterations
+default   [  87% ] 30/30 VUs  7m23.0s/8m30.0s
+
+running (7m23.9s), 30/30 VUs, 4737 complete and 0 interrupted iterations
+default   [  87% ] 30/30 VUs  7m24.0s/8m30.0s
+
+running (7m24.9s), 30/30 VUs, 4737 complete and 0 interrupted iterations
+default   [  87% ] 30/30 VUs  7m25.0s/8m30.0s
+
+running (7m25.9s), 30/30 VUs, 4737 complete and 0 interrupted iterations
+default   [  87% ] 30/30 VUs  7m26.0s/8m30.0s
+
+running (7m27.0s), 30/30 VUs, 4737 complete and 0 interrupted iterations
+default   [  88% ] 30/30 VUs  7m27.1s/8m30.0s
+
+running (7m27.9s), 30/30 VUs, 4737 complete and 0 interrupted iterations
+default   [  88% ] 30/30 VUs  7m28.0s/8m30.0s
+
+running (7m28.9s), 30/30 VUs, 4737 complete and 0 interrupted iterations
+default   [  88% ] 30/30 VUs  7m29.0s/8m30.0s
+
+running (7m30.0s), 30/30 VUs, 4739 complete and 0 interrupted iterations
+default   [  88% ] 30/30 VUs  7m30.1s/8m30.0s
+
+running (7m31.0s), 30/30 VUs, 4746 complete and 0 interrupted iterations
+default   [  88% ] 30/30 VUs  7m31.1s/8m30.0s
+
+running (7m31.9s), 30/30 VUs, 4746 complete and 0 interrupted iterations
+default   [  89% ] 30/30 VUs  7m32.0s/8m30.0s
+
+running (7m33.1s), 30/30 VUs, 4758 complete and 0 interrupted iterations
+default   [  89% ] 30/30 VUs  7m33.2s/8m30.0s
+
+running (7m34.0s), 30/30 VUs, 4766 complete and 0 interrupted iterations
+default   [  89% ] 30/30 VUs  7m34.1s/8m30.0s
+
+running (7m35.0s), 30/30 VUs, 4766 complete and 0 interrupted iterations
+default   [  89% ] 30/30 VUs  7m35.1s/8m30.0s
+
+running (7m35.9s), 30/30 VUs, 4766 complete and 0 interrupted iterations
+default   [  89% ] 30/30 VUs  7m36.0s/8m30.0s
+
+running (7m36.9s), 30/30 VUs, 4766 complete and 0 interrupted iterations
+default   [  90% ] 30/30 VUs  7m37.0s/8m30.0s
+
+running (7m37.9s), 30/30 VUs, 4766 complete and 0 interrupted iterations
+default   [  90% ] 30/30 VUs  7m38.0s/8m30.0s
+
+running (7m38.9s), 30/30 VUs, 4767 complete and 0 interrupted iterations
+default   [  90% ] 30/30 VUs  7m39.0s/8m30.0s
+
+running (7m39.9s), 30/30 VUs, 4767 complete and 0 interrupted iterations
+default   [  90% ] 30/30 VUs  7m40.0s/8m30.0s
+
+running (7m41.0s), 30/30 VUs, 4767 complete and 0 interrupted iterations
+default   [  90% ] 30/30 VUs  7m41.3s/8m30.0s
+
+running (7m42.0s), 30/30 VUs, 4767 complete and 0 interrupted iterations
+default   [  91% ] 30/30 VUs  7m42.1s/8m30.0s
+
+running (7m43.1s), 30/30 VUs, 4767 complete and 0 interrupted iterations
+default   [  91% ] 30/30 VUs  7m43.2s/8m30.0s
+
+running (7m44.0s), 30/30 VUs, 4767 complete and 0 interrupted iterations
+default   [  91% ] 30/30 VUs  7m44.1s/8m30.0s
+
+running (7m44.9s), 30/30 VUs, 4776 complete and 0 interrupted iterations
+default   [  91% ] 30/30 VUs  7m45.0s/8m30.0s
+
+running (7m45.9s), 30/30 VUs, 4795 complete and 0 interrupted iterations
+default   [  91% ] 30/30 VUs  7m46.0s/8m30.0s
+
+running (7m47.0s), 30/30 VUs, 4796 complete and 0 interrupted iterations
+default   [  92% ] 30/30 VUs  7m47.1s/8m30.0s
+
+running (7m48.0s), 30/30 VUs, 4796 complete and 0 interrupted iterations
+default   [  92% ] 30/30 VUs  7m48.1s/8m30.0s
+
+running (7m48.9s), 30/30 VUs, 4796 complete and 0 interrupted iterations
+default   [  92% ] 30/30 VUs  7m49.0s/8m30.0s
+
+running (7m49.9s), 30/30 VUs, 4796 complete and 0 interrupted iterations
+default   [  92% ] 30/30 VUs  7m50.0s/8m30.0s
+
+running (7m50.9s), 30/30 VUs, 4796 complete and 0 interrupted iterations
+default   [  92% ] 30/30 VUs  7m51.0s/8m30.0s
+
+running (7m52.0s), 30/30 VUs, 4796 complete and 0 interrupted iterations
+default   [  93% ] 30/30 VUs  7m52.1s/8m30.0s
+
+running (7m53.0s), 30/30 VUs, 4796 complete and 0 interrupted iterations
+default   [  93% ] 30/30 VUs  7m53.1s/8m30.0s
+
+running (7m54.0s), 30/30 VUs, 4796 complete and 0 interrupted iterations
+default   [  93% ] 30/30 VUs  7m54.1s/8m30.0s
+
+running (7m54.9s), 30/30 VUs, 4796 complete and 0 interrupted iterations
+default   [  93% ] 30/30 VUs  7m55.0s/8m30.0s
+
+running (7m55.9s), 30/30 VUs, 4797 complete and 0 interrupted iterations
+default   [  93% ] 30/30 VUs  7m56.0s/8m30.0s
+
+running (7m57.0s), 30/30 VUs, 4798 complete and 0 interrupted iterations
+default   [  94% ] 30/30 VUs  7m57.1s/8m30.0s
+
+running (7m57.9s), 30/30 VUs, 4801 complete and 0 interrupted iterations
+default   [  94% ] 30/30 VUs  7m58.0s/8m30.0s
+
+running (7m58.9s), 30/30 VUs, 4814 complete and 0 interrupted iterations
+default   [  94% ] 30/30 VUs  7m59.0s/8m30.0s
+
+running (7m59.9s), 30/30 VUs, 4827 complete and 0 interrupted iterations
+default   [  94% ] 30/30 VUs  8m00.0s/8m30.0s
+
+running (8m00.9s), 30/30 VUs, 4827 complete and 0 interrupted iterations
+default   [  94% ] 30/30 VUs  8m01.0s/8m30.0s
+
+running (8m01.9s), 30/30 VUs, 4828 complete and 0 interrupted iterations
+default   [  94% ] 30/30 VUs  8m01.9s/8m30.0s
+
+running (8m02.9s), 30/30 VUs, 4839 complete and 0 interrupted iterations
+default   [  95% ] 30/30 VUs  8m03.0s/8m30.0s
+
+running (8m03.9s), 29/30 VUs, 4843 complete and 0 interrupted iterations
+default   [  95% ] 29/30 VUs  8m04.0s/8m30.0s
+
+running (8m04.9s), 28/30 VUs, 4855 complete and 0 interrupted iterations
+default   [  95% ] 28/30 VUs  8m05.0s/8m30.0s
+
+running (8m05.9s), 28/30 VUs, 4856 complete and 0 interrupted iterations
+default   [  95% ] 28/30 VUs  8m06.0s/8m30.0s
+
+running (8m06.9s), 25/30 VUs, 4860 complete and 0 interrupted iterations
+default   [  95% ] 25/30 VUs  8m07.0s/8m30.0s
+time="2026-11-25T08:26:52Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+time="2026-11-25T08:26:52Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (8m07.9s), 24/30 VUs, 4875 complete and 0 interrupted iterations
+default   [  96% ] 24/30 VUs  8m08.0s/8m30.0s
+time="2026-11-25T08:26:53Z" level=warning msg="Request Failed" error="Get \"http://api-service:8000/products\": dial tcp 10.105.192.200:8000: connect: connection refused"
+
+running (8m08.9s), 24/30 VUs, 4886 complete and 0 interrupted iterations
+default   [  96% ] 24/30 VUs  8m09.0s/8m30.0s
+
+running (8m10.0s), 23/30 VUs, 4891 complete and 0 interrupted iterations
+default   [  96% ] 23/30 VUs  8m10.1s/8m30.0s
+
+running (8m11.0s), 20/30 VUs, 4901 complete and 0 interrupted iterations
+default   [  96% ] 20/30 VUs  8m11.1s/8m30.0s
+
+running (8m11.9s), 20/30 VUs, 4906 complete and 0 interrupted iterations
+default   [  96% ] 20/30 VUs  8m12.0s/8m30.0s
+
+running (8m12.9s), 19/30 VUs, 4914 complete and 0 interrupted iterations
+default   [  97% ] 19/30 VUs  8m13.0s/8m30.0s
+
+running (8m13.9s), 19/30 VUs, 4919 complete and 0 interrupted iterations
+default   [  97% ] 19/30 VUs  8m14.0s/8m30.0s
+
+running (8m14.9s), 16/30 VUs, 4932 complete and 0 interrupted iterations
+default   [  97% ] 16/30 VUs  8m15.0s/8m30.0s
+
+running (8m16.0s), 15/30 VUs, 4942 complete and 0 interrupted iterations
+default   [  97% ] 15/30 VUs  8m16.1s/8m30.0s
+
+running (8m16.9s), 14/30 VUs, 4952 complete and 0 interrupted iterations
+default   [  97% ] 14/30 VUs  8m16.9s/8m30.0s
+
+running (8m17.9s), 14/30 VUs, 4957 complete and 0 interrupted iterations
+default   [  98% ] 14/30 VUs  8m18.0s/8m30.0s
+
+running (8m18.9s), 12/30 VUs, 4971 complete and 0 interrupted iterations
+default   [  98% ] 12/30 VUs  8m19.0s/8m30.0s
+
+running (8m20.0s), 12/30 VUs, 4976 complete and 0 interrupted iterations
+default   [  98% ] 12/30 VUs  8m20.2s/8m30.0s
+
+running (8m20.9s), 10/30 VUs, 4986 complete and 0 interrupted iterations
+default   [  98% ] 10/30 VUs  8m21.0s/8m30.0s
+
+running (8m21.9s), 10/30 VUs, 4994 complete and 0 interrupted iterations
+default   [  98% ] 10/30 VUs  8m22.0s/8m30.0s
+
+running (8m22.9s), 08/30 VUs, 5004 complete and 0 interrupted iterations
+default   [  99% ] 08/30 VUs  8m23.0s/8m30.0s
+
+running (8m23.9s), 07/30 VUs, 5011 complete and 0 interrupted iterations
+default   [  99% ] 07/30 VUs  8m24.0s/8m30.0s
+
+running (8m25.0s), 06/30 VUs, 5014 complete and 0 interrupted iterations
+default   [  99% ] 06/30 VUs  8m25.1s/8m30.0s
+
+running (8m25.9s), 05/30 VUs, 5019 complete and 0 interrupted iterations
+default   [  99% ] 05/30 VUs  8m26.0s/8m30.0s
+
+running (8m26.9s), 04/30 VUs, 5022 complete and 0 interrupted iterations
+default   [  99% ] 04/30 VUs  8m27.0s/8m30.0s
+
+running (8m27.9s), 03/30 VUs, 5028 complete and 0 interrupted iterations
+default   [ 100% ] 03/30 VUs  8m28.0s/8m30.0s
+
+running (8m28.9s), 02/30 VUs, 5039 complete and 0 interrupted iterations
+default   [ 100% ] 02/30 VUs  8m28.9s/8m30.0s
+
+running (8m29.9s), 01/30 VUs, 5048 complete and 0 interrupted iterations
+default   [ 100% ] 01/30 VUs  8m29.9s/8m30.0s
+time="2026-11-25T08:27:15Z" level=info msg="Kết thúc lúc 2026-11-25T08:27:15.306Z (UTC)." source=console
+
+     ✗ status 200
+      ↳  81% — ✓ 4109 / ✗ 941
+
+     █ setup
+
+     █ teardown
+
+     checks.........................: 81.36% ✓ 4109     ✗ 941 
+     data_received..................: 49 MB  96 kB/s
+     data_sent......................: 407 kB 798 B/s
+     http_req_blocked...............: avg=22.06ms min=0s         med=6.72µs  p(90)=11.99µs  p(95)=518.31µs p(99)=108.41ms max=4.29s 
+     http_req_connecting............: avg=16.46ms min=0s         med=0s      p(90)=0s       p(95)=0s       p(99)=74.96ms  max=4.22s 
+   ✗ http_req_duration..............: avg=2.22s   min=0s         med=1.09s   p(90)=6s       p(95)=8.08s    p(99)=13.6s    max=22.98s
+       { expected_response:true }...: avg=2.17s   min=30.96ms    med=1.38s   p(90)=5.4s     p(95)=7.09s    p(99)=11.87s   max=15.08s
+   ✗ http_req_failed................: 18.63% ✓ 941      ✗ 4109
+     http_req_receiving.............: avg=68.63ms min=-3118085ns med=1.24ms  p(90)=194.89ms p(95)=312.52ms p(99)=998.83ms max=5s    
+     http_req_sending...............: avg=12.04ms min=0s         med=30.05µs p(90)=85.95µs  p(95)=140.66µs p(99)=191.77ms max=4.2s  
+     http_req_tls_handshaking.......: avg=0s      min=0s         med=0s      p(90)=0s       p(95)=0s       p(99)=0s       max=0s    
+     http_req_waiting...............: avg=2.14s   min=0s         med=1.02s   p(90)=5.7s     p(95)=7.69s    p(99)=13.4s    max=20.59s
+     http_reqs......................: 5050   9.902133/s
+     iteration_duration.............: avg=2.27s   min=141.68µs   med=1.09s   p(90)=6.17s    p(95)=8.29s    p(99)=13.71s   max=24.12s
+     iterations.....................: 5050   9.902133/s
+     vus............................: 1      min=1      max=30
+     vus_max........................: 30     min=30     max=30
+
+
+running (8m30.0s), 00/30 VUs, 5050 complete and 0 interrupted iterations
+default ✓ [ 100% ] 00/30 VUs  8m30s
+time="2026-11-25T08:27:17Z" level=error msg="thresholds on metrics 'http_req_duration, http_req_failed' have been crossed"

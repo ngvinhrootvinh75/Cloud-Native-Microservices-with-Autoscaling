@@ -1,0 +1,7 @@
+NAME                                 READY   STATUS    RESTARTS      AGE    IP            NODE       NOMINATED NODE   READINESS GATES
+api-service-855dd7d895-78s8d         1/1     Running   8 (14m ago)   55m    10.244.0.13   minikube   <none>           <none>
+api-service-855dd7d895-gnjdc         1/1     Running   3 (14m ago)   19m    10.244.0.24   minikube   <none>           <none>
+catalogue-service-6597ccf964-rsgtk   1/1     Running   0             53m    10.244.0.18   minikube   <none>           <none>
+catalogue-service-6597ccf964-tv7hc   1/1     Running   2 (77m ago)   3d     10.244.0.5    minikube   <none>           <none>
+k6-hpa-test-lvbsj                    0/1     Error     0             21m    10.244.0.19   minikube   <none>           <none>
+postgres-0                           1/1     Running   2 (77m ago)   3d1h   10.244.0.8    minikube   <none>           <none>
