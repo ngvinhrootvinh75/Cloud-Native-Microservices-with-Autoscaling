@@ -16,8 +16,11 @@ Sử dụng chuẩn **Semantic Versioning (SemVer)**: `vMAJOR.MINOR.PATCH`
 - **`v1.1.0`**: Thêm tính năng mới (endpoint mới, query mới) nhưng tương thích ngược.
 - **`v2.0.0`**: Thay đổi lớn, phá vỡ tương thích (đổi cấu trúc bảng, đổi format response).
 
-Đối với các bản build tự động từ GitHub Actions trên từng commit, nên gắn mã Git commit SHA ngắn:
-`v1.0.0-<short_commit_sha>` (ví dụ: `v1.0.0-95997aa`).
+Đối với các bản build tự động từ GitHub Actions trên từng commit, gắn mã Git commit SHA ngắn để truy vết:
+- `v1.0.0-<short_commit_sha>` (ví dụ: `v1.0.0-95997aa`).
+- `sha-<short_commit_sha>` (ví dụ: `sha-bcbc767`): do `catalogue-ci.yml` tự gắn cho mọi lần push vào `main`.
+
+Tag `sha-*` chỉ dùng để truy vết. Manifest và rollback luôn dùng tag SemVer `vX.Y.Z`.
 
 ### 1.2. Quy tắc bắt buộc
 > **TUYỆT ĐỐI KHÔNG DÙNG TAG `:latest` TRONG KUBERNETES MANIFEST.**
@@ -26,6 +29,35 @@ Lý do kỹ thuật:
 1. **Không kích hoạt được Rolling Update:** Kubernetes so sánh tên image trong Deployment. Nếu dùng `:latest`, tên image không đổi giữa các lần cập nhật nên Kubernetes không nhận diện được phiên bản mới để tự động thay thế Pod.
 2. **Không thể Rollback:** Khi triển khai bản mới bị lỗi, lệnh `kubectl rollout undo` sẽ không có tác dụng vì cả bản cũ và bản mới đều mang tên `:latest`.
 3. **Mất dấu vết (Audit trail):** Không thể xác định Pod đang chạy trên cụm tương ứng với commit nào trong mã nguồn.
+
+### 1.3. Image và phiên bản đã phát hành
+
+| Service | Docker image | Workflow CI | Git tag phát hành |
+|---|---|---|---|
+| API | `thanhfelix/nt533-api-service` | `.github/workflows/api-ci.yml` | `api-vX.Y.Z` |
+| Catalogue | `thanhfelix/nt533-catalogue-service` | `.github/workflows/catalogue-ci.yml` | `catalogue-vX.Y.Z` |
+
+Ví dụ phát hành Catalogue: `git tag catalogue-v1.0.2 && git push origin catalogue-v1.0.2`
+→ CI test, build và push image `thanhfelix/nt533-catalogue-service:v1.0.2`. CI không deploy (deploy xem mục 5.2).
+Trước khi gắn tag phải sửa `APP_VERSION` trong `catalogue-service/app/main.py` cho khớp.
+
+| Service | Tag | Commit | Ghi chú |
+|---|---|---|---|
+| API | `v1.0.0` | `f491a45` | Đang ghi trong `k8s/api-deployment.yaml` |
+| API | `v1.0.1` | `d2db180` | |
+| Catalogue | `v1.0.0` | `ba36107` | Đang ghi trong `k8s/catalogue-deployment.yaml`, bản an toàn để rollback |
+| Catalogue | `v1.0.1` | `bcbc767` | |
+
+Cập nhật bảng này mỗi khi phát hành tag mới.
+
+Xem phiên bản đang chạy trên cụm:
+```bash
+# Tag image của Deployment
+kubectl get deploy catalogue-service -o jsonpath="{.spec.template.spec.containers[0].image}"
+# Phiên bản ứng dụng tự báo (info.version trong /openapi.json); image không có curl nên dùng python
+kubectl exec deploy/catalogue-service -- python -c "import json,urllib.request;print(json.load(urllib.request.urlopen('http://localhost:8001/openapi.json'))['info']['version'])"
+```
+Tag của image và `info.version` phải khớp nhau (image `v1.0.1` thì `info.version` = `1.0.1`).
 
 ---
 
@@ -39,24 +71,25 @@ Lý do kỹ thuật:
 1. Không commit mật khẩu dạng plain text lên GitHub.
 2. Khi cập nhật ứng dụng, file Secret và ConfigMap phải được `kubectl apply` **trước** khi cập nhật Deployment của API hay Catalogue.
 3. Trong Deployment, tham chiếu mật khẩu qua `secretKeyRef`:
-   ```yaml
+```yaml
    env:
      - name: DB_PASSWORD
        valueFrom:
          secretKeyRef:
            name: postgres-secret
            key: POSTGRES_PASSWORD
-   ```
+```
 
 ---
 
 ## 3. Tính bền vững Dữ liệu (Persistence) khi Rolling Update
 
 - **Kiến trúc phân tách:** Database PostgreSQL chạy độc lập dưới dạng `StatefulSet` 1 replica gắn với PVC 1Gi (`ReadWriteOnce`).
-- Khi thực hiện Rolling Update ứng dụng (`catalogue-service` từ `v1` lên `v2`):
+- Khi thực hiện Rolling Update ứng dụng (`catalogue-service` từ `v1.0.0` lên `v1.0.1`):
   1. Pod DB `postgres-0` **không bị khởi động lại**.
   2. Toàn bộ dữ liệu trong volume PVC được giữ nguyên vẹn.
   3. Để tránh rò rỉ kết nối trong DB, mỗi Pod Catalogue có cấu hình `terminationGracePeriodSeconds: 30`. Khi Pod cũ nhận tín hiệu dừng (`SIGTERM`), connection pool sẽ đóng các kết nối hiện thời trong 30 giây trước khi Pod bị xoá.
+  4. Hook `preStop` (chờ 5 giây) giúp Pod được gỡ khỏi Service trước khi nhận `SIGTERM`, tránh rơi request khi rolling update.
 
 ---
 
@@ -67,26 +100,34 @@ Khi quá trình triển khai phiên bản mới gặp sự cố trên cụm, là
 ### Kịch bản 1: Ứng dụng mới gặp lỗi (Crash, lỗi code, lỗi cấu hình, không kéo được image)
 
 - [ ] **Bước 1: Kiểm tra lịch sử các lần rollout của Deployment**
-  ```bash
+```bash
   kubectl rollout history deployment/catalogue-service
-  ```
+```
 - [ ] **Bước 2: Xem chi tiết revision trước đó**
-  ```bash
+```bash
   kubectl rollout history deployment/catalogue-service --revision=1
-  ```
+```
 - [ ] **Bước 3: Thực hiện lệnh Rollback về phiên bản ổn định gần nhất**
-  ```bash
+```bash
   kubectl rollout undo deployment/catalogue-service
-  ```
+```
   *(Hoặc quay về một revision cụ thể: `kubectl rollout undo deployment/catalogue-service --to-revision=1`)*
+
+  Hoặc quay về đúng một tag cũ (chỉ dùng tag `vX.Y.Z` trong bảng mục 1.3, không dùng `sha-*`):
+```bash
+  kubectl set image deployment/catalogue-service catalogue-service=thanhfelix/nt533-catalogue-service:v1.0.0
+```
 - [ ] **Bước 4: Theo dõi quá trình khôi phục hoàn tất**
-  ```bash
+```bash
   kubectl rollout status deployment/catalogue-service
-  ```
+```
 - [ ] **Bước 5: Kiểm tra Pods đã quay về trạng thái 1/1 Running**
-  ```bash
+```bash
   kubectl get pods -l app=catalogue-service
-  ```
+```
+- [ ] **Bước 6: Xác nhận phiên bản và đồng bộ manifest**
+  Kiểm tra image và `info.version` (mục 1.3) đúng tag cũ. Sửa dòng `image:` trong
+  `k8s/catalogue-deployment.yaml` cho khớp, nếu không lần `kubectl apply` sau sẽ đưa cụm về tag trong file.
 
 ---
 
@@ -96,32 +137,32 @@ Nếu mã nguồn mới thực hiện sai truy vấn hoặc ghi đè dữ liệu
 
 - [ ] **Bước 1: Tạm thời cô lập ứng dụng (ngắt ghi xuống DB)**
   Scale ứng dụng về 0 bản sao để ngăn client tiếp tục ghi lỗi:
-  ```bash
+```bash
   kubectl scale deployment/catalogue-service --replicas=0
-  ```
+```
 - [ ] **Bước 2: Phục hồi dữ liệu DB từ bản backup an toàn gần nhất**
   Sử dụng script khôi phục có sẵn:
-  ```bash
+```bash
   bash k8s/backup-restore.sh restore
-  ```
+```
   *(Lệnh sẽ nạp lại dữ liệu từ `k8s/backup.sql` vào `catalogue_db`).*
 - [ ] **Bước 3: Xác minh lại số lượng bản ghi trong database**
-  ```bash
+```bash
   kubectl exec postgres-0 -- psql -U postgres -d catalogue_db -c "SELECT count(*) FROM products;"
-  ```
+```
   *(Đảm bảo số lượng sản phẩm quay lại đúng mốc 504).*
 - [ ] **Bước 4: Rollback ứng dụng về bản mã nguồn an toàn**
-  ```bash
+```bash
   kubectl rollout undo deployment/catalogue-service
-  ```
+```
 - [ ] **Bước 5: Mở lại bản sao ứng dụng để phục vụ người dùng**
-  ```bash
+```bash
   kubectl scale deployment/catalogue-service --replicas=2
-  ```
+```
   Kiểm tra kết nối: `kubectl exec postgres-0 -- psql -U postgres -d catalogue_db -c "SELECT count(*) FROM pg_stat_activity;"`
 ---
 
-## 5. CD và Rolling Update cho API Service (TV4)
+## 5. CD và Rolling Update cho API Service 
 
 ### 5.1. Cấu hình Rolling Update
 
@@ -161,23 +202,23 @@ Script thực hiện:
 Áp dụng Kịch bản 1 (mục 4) cho `api-service`:
 
 - [ ] **Bước 1: Xem lịch sử phiên bản**
-  ```bash
+```bash
   kubectl rollout history deployment/api-service
-  ```
+```
 - [ ] **Bước 2: Rollback về phiên bản trước**
-  ```bash
+```bash
   kubectl rollout undo deployment/api-service
-  ```
+```
   *(Hoặc về revision cụ thể: `kubectl rollout undo deployment/api-service --to-revision=<số>`)*
 - [ ] **Bước 3: Theo dõi đến khi hoàn tất**
-  ```bash
+```bash
   kubectl rollout status deployment/api-service
-  ```
+```
 - [ ] **Bước 4: Kiểm tra image và Pod**
-  ```bash
+```bash
   kubectl get deploy api-service -o jsonpath="{.spec.template.spec.containers[0].image}"
   kubectl get pods -l app=api-service
-  ```
+```
 
 Ghi chú:
 - Khi rollback, Kubernetes dùng lại ReplicaSet cũ (cùng `pod-template-hash` trong tên Pod) nên rollback nhanh.
@@ -229,6 +270,3 @@ lifecycle:
     exec:
       command: ["sleep", "5"]
 ```
-
-Thời gian chờ này nằm trong `terminationGracePeriodSeconds` (mặc định 30 giây) nên không ảnh hưởng mục 3.
-Sau khi TV1, TV2 thêm `preStop`, chạy lại 2 bài kiểm thử trên để so sánh trước/sau.
