@@ -10,6 +10,11 @@ metadata:
 
 spec:
   replicas: 2
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxUnavailable: 0
+      maxSurge: 1
 
   selector:
     matchLabels:
@@ -21,9 +26,11 @@ spec:
         app: api-service
 
     spec:
+      terminationGracePeriodSeconds: 30
+
       containers:
         - name: api-service
-          image: nt533-api-service:v1
+          image: thanhfelix/nt533-api-service:v1.0.0
           imagePullPolicy: IfNotPresent
 
           ports:
@@ -41,12 +48,18 @@ spec:
               cpu: "500m"
               memory: "256Mi"
 
+          lifecycle:
+            preStop:
+              exec:
+                command: ["sleep", "5"]
+
           livenessProbe:
             httpGet:
               path: /health
               port: 8000
             initialDelaySeconds: 15
             periodSeconds: 10
+            timeoutSeconds: 3
 
           readinessProbe:
             httpGet:
@@ -54,3 +67,4 @@ spec:
               port: 8000
             initialDelaySeconds: 5
             periodSeconds: 5
+            timeoutSeconds: 3
