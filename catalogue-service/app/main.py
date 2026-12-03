@@ -22,6 +22,7 @@ logging.basicConfig(
 log = logging.getLogger("catalogue")
 
 SERVICE_NAME = "catalogue-service"
+APP_VERSION = "1.0.0"  # SemVer; đổi cùng lúc với git tag catalogue-v<version>. Xem qua /openapi.json
 
 
 @asynccontextmanager
@@ -33,7 +34,7 @@ async def lifespan(_: FastAPI):
     db.close_pool()
 
 
-app = FastAPI(title="Catalogue Service", version="1.0", lifespan=lifespan)
+app = FastAPI(title="Catalogue Service", version=APP_VERSION, lifespan=lifespan)
 app.middleware("http")(metrics_middleware)
 
 _ERRORS = {

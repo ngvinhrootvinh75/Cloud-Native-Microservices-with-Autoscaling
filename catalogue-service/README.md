@@ -113,3 +113,21 @@ kubectl exec deploy/catalogue-service -- python scripts/seed.py --count 500 --re
 2. Mục 2: PostgreSQL ghi 15 (đúng `postgres:15-alpine` của TV3).
 3. Mục 8: ghi chú catalogue dùng cùng bộ metric và loại `/health`, `/ready` khỏi thống kê.
 4. Ghi rõ namespace chung là `default`.
+
+## 9. CI/CD (W5)
+
+Workflow `.github/workflows/catalogue-ci.yml`:
+
+| Sự kiện | Chạy gì |
+|---|---|
+| Pull request sửa `catalogue-service/**` | pytest (unit + tích hợp với PostgreSQL) rồi thử build image, **không push** |
+| Push vào `main` | như trên, rồi push `thanhfelix/nt533-catalogue-service:sha-<7 ký tự commit>` |
+| Push git tag `catalogue-vX.Y.Z` | như trên, rồi push image tag `vX.Y.Z` (và `sha-...`) |
+
+- Test đỏ thì job build/push **không chạy**, nên không có image mới để deploy. Workflow không deploy, CD là phần của TV4.
+- Quy ước tag giống api-service: SemVer có chữ `v`, không dùng `latest`. Hai service dùng chung repo nên git tag của catalogue có tiền tố `catalogue-`.
+- Secret cần có: `DOCKERHUB_USERNAME`, `DOCKERHUB_TOKEN` (token quyền Read & Write).
+- Phát hành: tăng `APP_VERSION` trong `app/main.py`, merge, rồi `git tag catalogue-v1.0.1 && git push origin catalogue-v1.0.1`.
+- Xem phiên bản đang chạy: `kubectl port-forward deploy/catalogue-service 8001:8001`, rồi mở `http://localhost:8001/openapi.json` và xem `info.version`.
+- Rollback: `kubectl rollout undo deploy/catalogue-service`, hoặc `kubectl set image deploy/catalogue-service catalogue-service=thanhfelix/nt533-catalogue-service:<tag-cũ>` (tag cũ vẫn còn trên Docker Hub).
+- Chạy test ở máy: `pip install -r requirements-dev.txt` rồi `python -m pytest`.

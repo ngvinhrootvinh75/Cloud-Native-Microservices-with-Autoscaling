@@ -1,9 +1,11 @@
 # Catalogue Service (stateless): Deployment + Service. Namespace `default`, giống các file khác trong thư mục k8s/.
 #
 # Điều kiện: k8s/database-statefulset.yaml (TV3) đã được apply, Service `postgres-service` đã chạy.
-# Trước khi apply: thay DOCKERHUB_USER bằng nơi chứa image của nhóm, ví dụ
-#   Docker Hub:  <tai-khoan>/catalogue-service:v0.1
-#   GHCR:        ghcr.io/<owner-viet-thuong>/catalogue-service:v0.1
+# Image do CI (.github/workflows/catalogue-ci.yml) build và push lên Docker Hub của nhóm.
+# Tag theo SemVer có chữ v, không dùng latest. Tag v1.0.0 chỉ tồn tại SAU KHI push git tag catalogue-v1.0.0.
+# Nâng/hạ phiên bản (TV4 làm trong CD, hoặc làm tay):
+#   kubectl set image deploy/catalogue-service catalogue-service=thanhfelix/nt533-catalogue-service:v1.0.1
+#   kubectl rollout undo deploy/catalogue-service        # quay lại bản trước
 # Test local không cần registry: xem catalogue-service/README.md mục 7 (minikube image load).
 apiVersion: apps/v1
 kind: Deployment
@@ -38,8 +40,12 @@ spec:
         runAsUser: 10001
       containers:
         - name: catalogue-service
-          image: nt533-catalogue-service:v1
+          image: thanhfelix/nt533-catalogue-service:v1.0.0
           imagePullPolicy: IfNotPresent
+          lifecycle:
+            preStop:
+              exec:
+                command: ["sleep", "5"]   # chờ endpoint được gỡ khỏi Service rồi mới tắt, tránh rơi request khi rolling update
           ports:
             - name: http
               containerPort: 8001
@@ -89,14 +95,14 @@ spec:
               path: /health      # không chạm DB: mất DB thì Pod không bị restart
               port: http
             periodSeconds: 10
-            timeoutSeconds: 2
+            timeoutSeconds: 3
             failureThreshold: 3
           readinessProbe:
             httpGet:
               path: /ready       # có kiểm tra DB: mất DB thì Pod bị rút khỏi Service
               port: http
             periodSeconds: 5
-            timeoutSeconds: 2
+            timeoutSeconds: 3
             failureThreshold: 2
 ---
 # Chỉ truy cập nội bộ trong cụm (ClusterIP). KHÔNG đưa catalogue-service ra Ingress:
