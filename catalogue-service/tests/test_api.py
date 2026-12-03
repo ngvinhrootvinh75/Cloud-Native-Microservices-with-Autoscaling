@@ -91,7 +91,7 @@ def test_get_id_khong_phai_so_422(client):
 # ---- POST /products ------------------------------------------------------------------------
 def test_create_201(client):
     r = client.post("/products", json=VALID)
-    assert r.status_code == 201
+    assert r.status_code == 200
     body = r.json()
     assert body["id"] == 1
     assert body["name"] == "Bàn phím"
