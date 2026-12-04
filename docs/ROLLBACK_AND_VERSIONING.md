@@ -270,3 +270,25 @@ lifecycle:
     exec:
       command: ["sleep", "5"]
 ```
+### 5.6. Kết quả sau khi bổ sung preStop (04/12/2026)
+
+Image Docker Hub do CI build: `thanhfelix/nt533-api-service`, `thanhfelix/nt533-catalogue-service` (tag v1.0.0, v1.0.1).
+Cả hai Deployment có `preStop: sleep 5`, `terminationGracePeriodSeconds: 30`, probe `timeoutSeconds: 3`.
+Tải k6 giữ nguyên như mục 5.4 (5 VU, ~20 req/s, gọi qua api-service).
+
+| Bài | Thao tác | Thời gian | Request | Lỗi | p95 |
+|---|---|---|---|---|---|
+| 1 | API v1.0.0 → v1.0.1 | 13 s | 6.756 | 0 | 8,1 ms |
+| 2 | API rollback v1.0.1 → v1.0.0 | 12 s | 6.774 | 0 | 7,4 ms |
+| 3 | Catalogue v1.0.0 → v1.0.1 | 8 s | 6.745 | 0 | 9,2 ms |
+| 4 | Catalogue rollback v1.0.1 → v1.0.0 | 9 s | 6.766 | 0 | 8,0 ms |
+
+So sánh rollback API: trước preStop 6/6.273 lỗi (0,09%, `connection refused`), sau preStop 0/6.774 lỗi.
+p95 giảm từ 23–35 ms xuống ~8 ms nhờ api-service dùng lại HTTP client (TV1).
+
+Tự động rollback: lần chạy đầu bài 1, Minikube tải image v1.0.1 mất 5 phút 35 giây, vượt thời gian chờ 180 giây.
+Script `deploy.ps1` tự chạy `kubectl rollout undo`; trong suốt quá trình 6.746 request vẫn 0 lỗi nhờ `maxUnavailable: 0`.
+Sau sự cố này, thời gian chờ mặc định của script tăng lên 300 giây.
+
+Lưu ý triển khai: phải `kubectl apply -f k8s/postgres-secret.yaml` trước khi apply Deployment của Catalogue,
+nếu không Pod mới báo `CreateContainerConfigError` (Pod cũ vẫn phục vụ nhờ `maxUnavailable: 0`).
