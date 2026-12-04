@@ -11,8 +11,9 @@ param(
 if ($Tag -notmatch '^v\d+\.\d+\.\d+(-[0-9a-f]{7,40})?$') {
     Write-Host "Tag '$Tag' sai quy uoc (vX.Y.Z hoac vX.Y.Z-<sha>). Khong deploy." -ForegroundColor Red
     exit 2
+    exit 2
 }
-if ($ImageName -eq "") { $ImageName = "nt533-$Service" }
+if ($ImageName -eq "") { $ImageName = "thanhfelix/nt533-$Service" }
 $image = "${ImageName}:${Tag}"
 
 $current = kubectl get deployment $Service -o jsonpath="{.spec.template.spec.containers[0].image}"
