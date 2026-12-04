@@ -4,7 +4,7 @@ param(
     [Parameter(Mandatory = $true)][string]$Tag,
     [string]$Service = "api-service",
     [string]$ImageName = "",          # de trong = nt533-<Service>; sau nay doi thanh <dockerhub>/<Service>
-    [int]$TimeoutSec = 180
+    [int]$TimeoutSec = 300
 )
 
 # Quy uoc cua TV3: vX.Y.Z hoac vX.Y.Z-<short_sha>, cam :latest
