@@ -59,7 +59,6 @@ spec:
             - secretRef:
                 name: postgres-secret
           env:
-  
             - name: PGDATA
               value: /var/lib/postgresql/data/pgdata
           resources:
@@ -103,6 +102,7 @@ spec:
           app: postgres
       spec:
         accessModes: ["ReadWriteOnce"]
+        storageClassName: managed-csi
         resources:
           requests:
-            storage: 1Gi
+            storage: 5Gi
