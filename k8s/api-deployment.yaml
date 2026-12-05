@@ -28,6 +28,14 @@ spec:
     spec:
       terminationGracePeriodSeconds: 30
 
+      topologySpreadConstraints:
+        - maxSkew: 1
+          topologyKey: kubernetes.io/hostname
+          whenUnsatisfiable: ScheduleAnyway
+          labelSelector:
+            matchLabels:
+              app: api-service
+
       containers:
         - name: api-service
           image: thanhfelix/nt533-api-service:v1.0.0
