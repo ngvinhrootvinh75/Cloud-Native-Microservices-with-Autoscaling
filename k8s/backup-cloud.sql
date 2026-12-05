@@ -1,8 +1,8 @@
-﻿--
+--
 -- PostgreSQL database dump
 --
 
-\restrict u9ucqZ5itAjjtlBkViuf53ll8bdZ1ZV5D7P6w146GLNfe16te1RKiHANeVZGhkp
+\restrict U66pglULPBAFhjN6E4l2BBnEcBW6gsB7pVqZOy4r1T7HBCI9fEyBBmmhsjZbtDG
 
 -- Dumped from database version 15.20
 -- Dumped by pg_dump version 15.20
@@ -72,10 +72,10 @@ ALTER TABLE ONLY public.products ALTER COLUMN id SET DEFAULT nextval('public.pro
 --
 
 COPY public.products (id, name, description, price, stock, created_at) FROM stdin;
-1	Laptop Dell XPS 15	Laptop cao cß║Ñp cho lß║¡p tr├¼nh vi├¬n	1500.00	10	2026-12-05 14:53:17.66651
-2	B├án ph├¡m c╞í Keychron K2	B├án ph├¡m c╞í kh├┤ng d├óy Bluetooth	99.99	50	2026-12-05 14:53:17.66651
-3	Chuß╗Öt Logitech MX Master 3S	Chuß╗Öt c├┤ng th├íi hß╗ìc cao cß║Ñp	119.00	30	2026-12-05 14:53:17.66651
-4	M├án h├¼nh Dell UltraSharp 27	M├án h├¼nh 4K hiß╗ân thß╗ï sß║»c n├⌐t	450.00	15	2026-12-05 14:53:17.66651
+1	Laptop Dell XPS 15	Laptop cao cấp cho lập trình viên	1500.00	10	2026-12-05 14:53:17.66651
+2	Bàn phím cơ Keychron K2	Bàn phím cơ không dây Bluetooth	99.99	50	2026-12-05 14:53:17.66651
+3	Chuột Logitech MX Master 3S	Chuột công thái học cao cấp	119.00	30	2026-12-05 14:53:17.66651
+4	Màn hình Dell UltraSharp 27	Màn hình 4K hiển thị sắc nét	450.00	15	2026-12-05 14:53:17.66651
 \.
 
 
@@ -98,5 +98,5 @@ ALTER TABLE ONLY public.products
 -- PostgreSQL database dump complete
 --
 
-\unrestrict u9ucqZ5itAjjtlBkViuf53ll8bdZ1ZV5D7P6w146GLNfe16te1RKiHANeVZGhkp
+\unrestrict U66pglULPBAFhjN6E4l2BBnEcBW6gsB7pVqZOy4r1T7HBCI9fEyBBmmhsjZbtDG
 
