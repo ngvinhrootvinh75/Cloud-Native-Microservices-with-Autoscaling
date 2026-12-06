@@ -1,0 +1,35 @@
+Kiem thu DB tren AKS (06/12/2026)
+Cluster: nt533-aks, 2 node (vmss000000, vmss000001), Kubernetes v1.36.5, khong dung Availability Zone
+
+Storage
+PVC postgres-persistent-storage-postgres-0   Bound   5Gi   RWO   managed-csi
+PV  pvc-4fa780de-95a6-40f7-9d9f-f3e7fe560b3d   Reclaim: Delete   Zone: (khong co)
+
+Test 1: Xoa Pod DB
+Truoc:            count = 4
+Sau INSERT thu:   count = 5
+kubectl delete pod postgres-0  ->  pod/postgres-0 condition met
+Sau khi tao lai:  count = 5   (Pod Ready sau 24s)
+Node: vmss000000 -> vmss000001 (Azure Disk tu gan sang node moi)
+DELETE ban ghi thu -> count = 4
+
+Test 2: Drain node chua DB
+kubectl drain aks-nodepool1-62006069-vmss000001 --ignore-daemonsets --delete-emptydir-data
+  pod/postgres-0 evicted, api-service va catalogue-service evicted
+  node/aks-nodepool1-62006069-vmss000001 drained
+postgres-0 tao lai tren vmss000000, 1/1 Running sau 25s
+Catalogue tam 0/1 roi tu ve 1/1, RESTARTS = 0
+Log catalogue: /ready, /health tra 200 OK, khong loi ket noi DB
+Sau drain: count = 4 (du lieu nguyen ven)
+kubectl uncordon aks-nodepool1-62006069-vmss000001 -> 2 node Ready
+
+Test 3: Backup truoc seed va seed 1000 san pham
+Backup truoc seed: k8s/backup-cloud-before-seed.sql (2707 bytes, bang products co 4 san pham)
+python scripts/seed.py --count 1000 --reset  ->  1000 san pham
+SELECT count(*), min(id), max(id) FROM products  ->  1000 | 1 | 1000
+API /products tra ve du lieu, id bat dau 1, 2, 3
+Xem truc tiep bang products bang DBeaver (port-forward): 1000 dong
+
+Ket luan: PASS, Database giu du lieu khi xoa
+Pod va khi drain node. Seed 1000 san pham
+end-to-end API -> Catalogue -> Database hoat dong
