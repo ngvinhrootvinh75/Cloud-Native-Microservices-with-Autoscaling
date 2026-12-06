@@ -84,7 +84,7 @@ Tag của image và `info.version` phải khớp nhau (image `v1.0.1` thì `info
 
 ## 3. Tính bền vững Dữ liệu (Persistence) khi Rolling Update
 
-- **Kiến trúc phân tách:** Database PostgreSQL chạy độc lập dưới dạng `StatefulSet` 1 replica gắn với PVC 1Gi (`ReadWriteOnce`).
+- **Kiến trúc phân tách:** Database PostgreSQL chạy độc lập dưới dạng `StatefulSet` 1 replica gắn với PVC `ReadWriteOnce` (1Gi trên Minikube, 5Gi `managed-csi` trên AKS).
 - Khi thực hiện Rolling Update ứng dụng (`catalogue-service` từ `v1.0.0` lên `v1.0.1`):
   1. Pod DB `postgres-0` **không bị khởi động lại**.
   2. Toàn bộ dữ liệu trong volume PVC được giữ nguyên vẹn.
@@ -145,12 +145,12 @@ Nếu mã nguồn mới thực hiện sai truy vấn hoặc ghi đè dữ liệu
 ```bash
   bash k8s/backup-restore.sh restore
 ```
-  *(Lệnh sẽ nạp lại dữ liệu từ `k8s/backup.sql` vào `catalogue_db`).*
+  *(Lệnh sẽ nạp lại dữ liệu từ `k8s/backup.sql` vào `catalogue_db`; trên AKS dùng `bash k8s/backup-restore.sh restore k8s/backup-cloud.sql`).*
 - [ ] **Bước 3: Xác minh lại số lượng bản ghi trong database**
 ```bash
   kubectl exec postgres-0 -- psql -U postgres -d catalogue_db -c "SELECT count(*) FROM products;"
 ```
-  *(Đảm bảo số lượng sản phẩm quay lại đúng mốc 504).*
+  *(Đảm bảo số lượng sản phẩm quay lại đúng số lúc backup. Hiện tại: 1000 trên AKS, 504 trên Minikube).*
 - [ ] **Bước 4: Rollback ứng dụng về bản mã nguồn an toàn**
 ```bash
   kubectl rollout undo deployment/catalogue-service
@@ -160,9 +160,10 @@ Nếu mã nguồn mới thực hiện sai truy vấn hoặc ghi đè dữ liệu
   kubectl scale deployment/catalogue-service --replicas=2
 ```
   Kiểm tra kết nối: `kubectl exec postgres-0 -- psql -U postgres -d catalogue_db -c "SELECT count(*) FROM pg_stat_activity;"`
+
 ---
 
-## 5. CD và Rolling Update cho API Service 
+## 5. CD và Rolling Update cho API Service
 
 ### 5.1. Cấu hình Rolling Update
 
@@ -187,14 +188,14 @@ Script: `deploy/deploy.ps1`
 ```powershell
 powershell -ExecutionPolicy Bypass -File deploy\deploy.ps1 -Tag v1.0.1
 # Service khác:              -Service catalogue-service
-# Image từ Docker Hub (CI):  -ImageName <dockerhub_user>/api-service
+# Image mặc định:            thanhfelix/nt533-<service> (Docker Hub, do CI build)
 ```
 
 Script thực hiện:
 1. Kiểm tra tag đúng quy ước mục 1 (`vX.Y.Z` hoặc `vX.Y.Z-<sha>`), từ chối `:latest`.
 2. `kubectl set image` sang image mới.
 3. Ghi `kubernetes.io/change-cause` để `kubectl rollout history` hiển thị phiên bản và thời điểm deploy.
-4. Chờ `kubectl rollout status` (tối đa 180 giây).
+4. Chờ `kubectl rollout status` (tối đa 300 giây).
 5. Nếu rollout thất bại hoặc quá thời gian: **tự động `kubectl rollout undo`** về phiên bản trước.
 
 ### 5.3. Rollback Checklist cho API Service
@@ -270,6 +271,10 @@ lifecycle:
     exec:
       command: ["sleep", "5"]
 ```
+
+Thời gian chờ này nằm trong `terminationGracePeriodSeconds` (mặc định 30 giây) nên không ảnh hưởng mục 3.
+Sau khi TV1, TV2 thêm `preStop`, chạy lại 2 bài kiểm thử trên để so sánh trước/sau (kết quả ở mục 5.6).
+
 ### 5.6. Kết quả sau khi bổ sung preStop (04/12/2026)
 
 Image Docker Hub do CI build: `thanhfelix/nt533-api-service`, `thanhfelix/nt533-catalogue-service` (tag v1.0.0, v1.0.1).
