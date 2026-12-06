@@ -38,6 +38,13 @@ spec:
       securityContext:
         runAsNonRoot: true
         runAsUser: 10001
+      topologySpreadConstraints:
+       - maxSkew: 1
+         topologyKey: kubernetes.io/hostname
+         whenUnsatisfiable: ScheduleAnyway
+         labelSelector:
+           matchLabels:
+             app: catalogue-service
       containers:
         - name: catalogue-service
           image: thanhfelix/nt533-catalogue-service:v1.0.0
