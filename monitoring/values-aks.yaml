@@ -1,0 +1,22 @@
+prometheus:
+  prometheusSpec:
+    retention: 7d
+    serviceMonitorSelectorNilUsesHelmValues: false
+    storageSpec:
+      volumeClaimTemplate:
+        spec:
+          storageClassName: managed-csi
+          accessModes: ["ReadWriteOnce"]
+          resources:
+            requests:
+              storage: 10Gi
+
+grafana:
+  persistence:
+    enabled: true
+    type: pvc
+    storageClassName: managed-csi
+    accessModes: ["ReadWriteOnce"]
+    size: 2Gi
+  deploymentStrategy:
+    type: Recreate
