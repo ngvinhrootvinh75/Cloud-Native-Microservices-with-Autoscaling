@@ -1,0 +1,43 @@
+Phan tich DB khi autoscaling (09/12/2026)
+
+Moi truong
+Cluster nt533-aks, node pool pool8gb, 2 node Standard_B2as_v2 (2 vCPU, 8GB)
+HPA API va Catalogue: CPU 70%, min 2, max 10
+Catalogue: DB_POOL_MIN=1, DB_POOL_MAX=8, requests 100m CPU 128Mi RAM
+Postgres: requests 250m CPU 256Mi, limits 1 CPU 512Mi
+DB: 1000 san pham
+
+Gioi han do truoc khi chay tai
+max_connections = 100, superuser_reserved_connections = 3 -> 97 cho ung dung
+CPU requests: node 06 da giu 555m (29%), node 07 da giu 1557m (81%), con trong khoang 1700m
+Luc ranh: 2 ket noi DB, Postgres CPU 7m RAM 25Mi, node CPU 6% va 12%
+
+Bai test
+k6 60 VU trong cluster, 8,5 phut, goi api-service (khong qua Ingress)
+139709 request, loi 0%, 274 request/giay
+Thoi gian phan hoi: trung binh 164ms, p95 547ms, p99 1,43s, max 4,88s
+
+Ket qua
+API len 10 Pod sau khoang 2 phut. Catalogue len 9 Pod, Pod thu 10 bi Pending 5 phut (06:51:50 den 06:56:58) vi het CPU requests, chi chay duoc khi job k6 ket thuc.
+Ca hai HPA bao ScalingLimited TooManyReplicas: so Pod mong muon lon hon 10.
+CPU thuc te 2 node len 105% va 104% khi tai dinh.
+Ket noi DB cao nhat 46/97 (47%), gan nhu luon 0 dang chay truy van.
+CPU Postgres cao nhat 208m/1000m (21%), RAM cao nhat 102Mi/512Mi (20%).
+Het tai: HPA giam ve 2 Pod sau khoang 6 phut (07:03:38). Ket noi DB giam 46 -> 28 -> 16.
+2 Pod Catalogue con lai giu du 8 ket noi moi Pod (16 = 2 x 8): Pod da chiu tai giu toan bo pool.
+
+Nut that
+1. CPU cua 2 node (105%). Them Pod khong tang duoc nang luc khi node da bao hoa.
+2. CPU requests cua cluster: toi da khoang 19 den 20 Pod API + Catalogue khi co them job khac.
+3. DB khong phai nut that trong bai test nay.
+
+Khuyen nghi
+Catalogue maxReplicas: giu 10. Ly do: 8 x (10 + 1 Pod rolling update) + 5 du phong = 93 <= 97.
+API maxReplicas: giu 10. O 10 Pod node da 105% CPU.
+Khong tang maxReplicas neu chua them node.
+Muon Catalogue hon 10 Pod: them node va giam DB_POOL_MAX xuong 6 (6 x (N + 1) + 5 <= 97 -> N <= 14).
+Postgres: giu nguyen resources, dinh moi dung 21% CPU va 20% RAM.
+HPA theo RPS: de xuat nguong khoang 20 request/giay moi Pod API (dinh do duoc 27 request/giay moi Pod khi node da bao hoa).
+Muc tai muc tieu voi cau hinh hien tai: khong qua khoang 270 request/giay.
+
+Ket luan: PASS. DB khong qua tai trong bai test muc tieu, co ly do dinh luong cho maxReplicas.

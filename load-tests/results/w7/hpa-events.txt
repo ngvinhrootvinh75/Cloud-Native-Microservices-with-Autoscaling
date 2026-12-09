@@ -1,0 +1,56 @@
+Chay ngay sau khi k6 ket thuc (khoang 06:57 UTC, 09/12/2026).
+
+kubectl describe hpa catalogue-service-hpa | tail -15
+Min replicas:                                          2
+Max replicas:                                          10
+Deployment pods:                                       10 current / 10 desired
+Conditions:
+  Type            Status  Reason               Message
+  AbleToScale     True    ScaleDownStabilized  recent recommendations were higher than current one, applying the highest recent recommendation
+  ScalingActive   True    ValidMetricFound     the HPA was able to successfully calculate a replica count from cpu resource utilization (percentage of request)
+  ScalingLimited  True    TooManyReplicas      the desired replica count is more than the maximum replica count
+Events:
+  Normal  SuccessfulRescale  8m42s  horizontal-pod-autoscaler  New size: 4; reason: cpu resource utilization (percentage of request) above target
+  Normal  SuccessfulRescale  8m27s  horizontal-pod-autoscaler  New size: 8; reason: cpu resource utilization (percentage of request) above target
+  Normal  SuccessfulRescale  6m41s  horizontal-pod-autoscaler  New size: 10; reason: cpu resource utilization (percentage of request) above target
+
+kubectl describe hpa api-service-hpa | tail -15
+Min replicas:                                          2
+Max replicas:                                          10
+Deployment pods:                                       10 current / 10 desired
+Conditions:
+  Type            Status  Reason               Message
+  AbleToScale     True    ScaleDownStabilized  recent recommendations were higher than current one, applying the highest recent recommendation
+  ScalingActive   True    ValidMetricFound     the HPA was able to successfully calculate a replica count from cpu resource utilization (percentage of request)
+  ScalingLimited  True    TooManyReplicas      the desired replica count is more than the maximum replica count
+Events:
+  Normal  SuccessfulRescale  8m48s  horizontal-pod-autoscaler  New size: 4; reason: cpu resource utilization (percentage of request) above target
+  Normal  SuccessfulRescale  8m33s  horizontal-pod-autoscaler  New size: 8; reason: cpu resource utilization (percentage of request) above target
+  Normal  SuccessfulRescale  8m18s  horizontal-pod-autoscaler  New size: 10; reason: cpu resource utilization (percentage of request) above target
+
+kubectl get pods -o wide
+NAME                                 READY   STATUS      RESTARTS   AGE     NODE
+api-service-7cd8758bbf-59889         1/1     Running     0          8m39s   vmss000006
+api-service-7cd8758bbf-jg26t         1/1     Running     0          4h17m   vmss000006
+api-service-7cd8758bbf-lbndc         1/1     Running     0          4h15m   vmss000007
+api-service-7cd8758bbf-mf6mq         1/1     Running     0          9m10s   vmss000007
+api-service-7cd8758bbf-mhj88         1/1     Running     0          8m54s   vmss000006
+api-service-7cd8758bbf-ndcrm         1/1     Running     0          8m40s   vmss000006
+api-service-7cd8758bbf-p4kfs         1/1     Running     0          8m55s   vmss000006
+api-service-7cd8758bbf-r77n8         1/1     Running     0          8m55s   vmss000006
+api-service-7cd8758bbf-vsxpl         1/1     Running     0          9m10s   vmss000006
+api-service-7cd8758bbf-xgzbg         1/1     Running     0          8m55s   vmss000006
+catalogue-service-7b4dcd7f75-4xgv5   1/1     Running     0          9m10s   vmss000007
+catalogue-service-7b4dcd7f75-bx49v   1/1     Running     0          8m55s   vmss000006
+catalogue-service-7b4dcd7f75-fg52t   1/1     Running     0          9m10s   vmss000006
+catalogue-service-7b4dcd7f75-nptts   1/1     Running     0          4h17m   vmss000006
+catalogue-service-7b4dcd7f75-sxmc7   1/1     Running     0          8m54s   vmss000006
+catalogue-service-7b4dcd7f75-tvnst   1/1     Running     0          7m9s    vmss000006
+catalogue-service-7b4dcd7f75-v82b7   1/1     Running     0          7m9s    vmss000006
+catalogue-service-7b4dcd7f75-wqpsp   1/1     Running     0          8m55s   vmss000007
+catalogue-service-7b4dcd7f75-x7f52   1/1     Running     0          8m55s   vmss000006
+catalogue-service-7b4dcd7f75-x7tc4   1/1     Running     0          4h15m   vmss000007
+k6-hpa-test-bczfx                    0/1     Completed   0          10m     vmss000006
+postgres-0                           1/1     Running     0          36h     vmss000007
+
+Node 06: 8 API + 7 Catalogue = 15 Pod. Node 07: 2 API + 3 Catalogue + Postgres.

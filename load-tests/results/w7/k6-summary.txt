@@ -1,0 +1,23 @@
+k6 chay trong cluster: BASE_URL=http://api-service:8000, PEAK_VUS=60, WARMUP=1m, RAMP=2m, HOLD=5m.
+Bat dau 2026-12-09T06:48:22Z, ket thuc 2026-12-09T06:56:52Z.
+
+     checks.........................: 100.00% ✓ 139709     ✗ 0
+     data_received..................: 1.7 GB  3.2 MB/s
+     data_sent......................: 13 MB   25 kB/s
+     http_req_blocked...............: avg=10.53µs  min=772ns   med=2.07µs   p(90)=2.79µs   p(95)=3.46µs   p(99)=20.01µs max=84.41ms
+     http_req_connecting............: avg=1.14µs   min=0s      med=0s       p(90)=0s       p(95)=0s       p(99)=0s      max=63.56ms
+   ✓ http_req_duration..............: avg=164.19ms min=6.51ms  med=105.23ms p(90)=256.02ms p(95)=546.64ms p(99)=1.43s   max=4.88s
+       { expected_response:true }...: avg=164.19ms min=6.51ms  med=105.23ms p(90)=256.02ms p(95)=546.64ms p(99)=1.43s   max=4.88s
+   ✓ http_req_failed................: 0.00%   ✓ 0          ✗ 139709
+     http_req_receiving.............: avg=5.61ms   min=20.74µs med=845.64µs p(90)=16.8ms   p(95)=26.46ms  p(99)=52.12ms max=242.27ms
+     http_req_sending...............: avg=123.34µs min=4.32µs  med=9.63µs   p(90)=20.7µs   p(95)=43.51µs  p(99)=1.17ms  max=126.08ms
+     http_req_tls_handshaking.......: avg=0s       min=0s      med=0s       p(90)=0s       p(95)=0s       p(99)=0s      max=0s
+     http_req_waiting...............: avg=158.45ms min=6.31ms  med=101.14ms p(90)=247.95ms p(95)=520.51ms p(99)=1.4s    max=4.84s
+     http_reqs......................: 139709  273.932246/s
+     iteration_duration.............: avg=164.57ms min=54.38µs med=105.63ms p(90)=256.5ms  p(95)=546.97ms p(99)=1.43s   max=4.88s
+     iterations.....................: 139709  273.932246/s
+     vus............................: 1       min=1        max=60
+     vus_max........................: 60      min=60       max=60
+
+running (8m30.0s), 00/60 VUs, 139709 complete and 0 interrupted iterations
+default ✓ [ 100% ] 00/60 VUs  8m30s
