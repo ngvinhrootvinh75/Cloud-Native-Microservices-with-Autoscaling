@@ -3,7 +3,7 @@
 # Cach chay (tu thu muc goc repo, trong Git Bash hoac Cloud Shell):
 #   export SUBSCRIPTION_ID=<id>
 #   bash infra/aks-setup.sh
-# Bien tuy chon: RG, CLUSTER, LOCATION, NODE_COUNT, NODE_SIZE, CREATE_CLUSTER=false
+# Bien tuy chon: RG, CLUSTER, LOCATION, NODE_COUNT, NODE_SIZE, NODEPOOL_NAME, CREATE_CLUSTER=false
 set -euo pipefail
 
 SUBSCRIPTION_ID="${SUBSCRIPTION_ID:?Can dat bien SUBSCRIPTION_ID}"
@@ -11,7 +11,8 @@ RG="${RG:-rg-cloud-native-project}"
 CLUSTER="${CLUSTER:-nt533-aks}"
 LOCATION="${LOCATION:-southeastasia}"
 NODE_COUNT="${NODE_COUNT:-2}"
-NODE_SIZE="${NODE_SIZE:-Standard_B2als_v2}"
+NODE_SIZE="${NODE_SIZE:-Standard_B2as_v2}"
+NODEPOOL_NAME="${NODEPOOL_NAME:-pool8gb}"
 CREATE_CLUSTER="${CREATE_CLUSTER:-true}"
 
 echo ">> 1. Chon subscription"
@@ -22,6 +23,7 @@ if [ "$CREATE_CLUSTER" = "true" ]; then
   az group create -n "$RG" -l "$LOCATION" -o none
   if ! az aks show -g "$RG" -n "$CLUSTER" -o none 2>/dev/null; then
     az aks create -g "$RG" -n "$CLUSTER" -l "$LOCATION" \
+      --nodepool-name "$NODEPOOL_NAME" \
       --node-count "$NODE_COUNT" --node-vm-size "$NODE_SIZE" \
       --generate-ssh-keys -o none
   fi
@@ -47,13 +49,18 @@ helm upgrade --install prometheus prometheus-community/kube-prometheus-stack \
   -f monitoring/values-aks.yaml
 kubectl apply -f monitoring/servicemonitor.yaml
 
-echo ">> 6. Trien khai PostgreSQL"
+echo ">> 6. Cai Prometheus Adapter (custom metric http_requests_per_second cho HPA)"
+helm upgrade --install prometheus-adapter prometheus-community/prometheus-adapter \
+  --version 5.4.2 --namespace monitoring \
+  -f monitoring/prometheus-adapter-values.yaml
+
+echo ">> 7. Trien khai PostgreSQL"
 kubectl apply -f k8s/postgres-secret.yaml
 kubectl apply -f k8s/postgres-init-configmap.yaml
 kubectl apply -f k8s/database-statefulset.yaml
 kubectl rollout status statefulset/postgres --timeout=300s
 
-echo ">> 7. Trien khai API Service va Catalogue Service"
+echo ">> 8. Trien khai API Service va Catalogue Service"
 kubectl apply -f k8s/catalogue-deployment.yaml
 kubectl apply -f k8s/api-deployment.yaml
 kubectl apply -f k8s/api-service.yaml
@@ -62,10 +69,10 @@ kubectl apply -f k8s/catalogue-hpa.yaml
 kubectl rollout status deployment/catalogue-service --timeout=300s
 kubectl rollout status deployment/api-service --timeout=300s
 
-echo ">> 8. Ingress rule"
+echo ">> 9. Ingress rule"
 kubectl apply -f k8s/ingress.yaml
 
-echo ">> 9. Ket qua"
+echo ">> 10. Ket qua"
 kubectl get pods -A -o wide
 kubectl get pvc -A
 kubectl get hpa
