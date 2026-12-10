@@ -1,0 +1,50 @@
+# Job k6 cho W7 (chạy TRONG cụm, gọi thẳng catalogue-service). Script lấy từ ConfigMap `k6-w7-script`.
+# Chạy lại: kubectl delete job k6-w7-steps rồi apply lại.
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: k6-w7-steps
+  namespace: default
+  labels:
+    app: k6-w7-steps
+spec:
+  backoffLimit: 0
+  ttlSecondsAfterFinished: 7200
+  template:
+    metadata:
+      labels:
+        app: k6-w7-steps
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: k6
+          image: grafana/k6:0.49.0
+          args: ["run", "/scripts/steps-test.js"]
+          env:
+            - name: BASE_URL
+              value: "http://catalogue-service:8001"
+            - name: QUERY
+              value: "?limit=20"
+            - name: RATES
+              value: "20,60,100"
+            - name: HOLD
+              value: "3m"
+            - name: RAMP
+              value: "10s"
+            - name: COOLDOWN
+              value: "1m"
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi
+            limits:
+              cpu: 700m
+              memory: 384Mi
+          volumeMounts:
+            - name: script
+              mountPath: /scripts
+              readOnly: true
+      volumes:
+        - name: script
+          configMap:
+            name: k6-w7-script
