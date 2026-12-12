@@ -1,0 +1,110 @@
+NAME                    REFERENCE                      TARGETS             MINPODS   MAXPODS   REPLICAS   AGE
+api-service-hpa         Deployment/api-service         cpu: 2%/70%, 0/20   2         10        2          172m
+catalogue-service-hpa   Deployment/catalogue-service   cpu: 2%/70%         2         10        2          26m
+api-service-hpa         Deployment/api-service         cpu: 2%/70%, 4509m/20   2         10        2          173m
+api-service-hpa         Deployment/api-service         cpu: 2%/70%, 15366m/20   2         10        2          173m
+api-service-hpa         Deployment/api-service         cpu: 2%/70%, 26009m/20   2         10        2          173m
+catalogue-service-hpa   Deployment/catalogue-service   cpu: 164%/70%            2         10        2          27m
+api-service-hpa         Deployment/api-service         cpu: 277%/70%, 36752m/20   2         10        3          173m
+catalogue-service-hpa   Deployment/catalogue-service   cpu: 164%/70%              2         10        4          27m
+api-service-hpa         Deployment/api-service         cpu: 277%/70%, 45775m/20   2         10        6          174m
+catalogue-service-hpa   Deployment/catalogue-service   cpu: 194%/70%              2         10        5          27m
+api-service-hpa         Deployment/api-service         cpu: 277%/70%, 28669m/20   2         10        8          174m
+catalogue-service-hpa   Deployment/catalogue-service   cpu: 164%/70%              2         10        5          28m
+api-service-hpa         Deployment/api-service         cpu: 277%/70%, 33937m/20   2         10        8          174m
+catalogue-service-hpa   Deployment/catalogue-service   cpu: 247%/70%              2         10        5          28m
+api-service-hpa         Deployment/api-service         cpu: 416%/70%, 29586m/20   2         10        8          174m
+catalogue-service-hpa   Deployment/catalogue-service   cpu: 247%/70%              2         10        7          28m
+api-service-hpa         Deployment/api-service         cpu: 416%/70%, 29441m/20   2         10        10         175m
+api-service-hpa         Deployment/api-service         cpu: 416%/70%, 29449m/20   2         10        10         175m
+api-service-hpa         Deployment/api-service         cpu: 416%/70%, 29379m/20   2         10        10         175m
+catalogue-service-hpa   Deployment/catalogue-service   cpu: 99%/70%               2         10        7          29m
+api-service-hpa         Deployment/api-service         cpu: 107%/70%, 30039m/20   2         10        10         175m
+api-service-hpa         Deployment/api-service         cpu: 107%/70%, 29948m/20   2         10        10         176m
+api-service-hpa         Deployment/api-service         cpu: 107%/70%, 30005m/20   2         10        10         176m
+api-service-hpa         Deployment/api-service         cpu: 107%/70%, 29961m/20   2         10        10         176m
+catalogue-service-hpa   Deployment/catalogue-service   cpu: 72%/70%               2         10        7          30m
+api-service-hpa         Deployment/api-service         cpu: 88%/70%, 30030m/20    2         10        10         176m
+api-service-hpa         Deployment/api-service         cpu: 88%/70%, 29988m/20    2         10        10         177m
+api-service-hpa         Deployment/api-service         cpu: 88%/70%, 30007m/20    2         10        10         177m
+api-service-hpa         Deployment/api-service         cpu: 88%/70%, 29933m/20    2         10        10         177m
+catalogue-service-hpa   Deployment/catalogue-service   cpu: 73%/70%               2         10        7          31m
+api-service-hpa         Deployment/api-service         cpu: 89%/70%, 30051m/20    2         10        10         177m
+api-service-hpa         Deployment/api-service         cpu: 89%/70%, 29976m/20    2         10        10         178m
+api-service-hpa         Deployment/api-service         cpu: 89%/70%, 30031m/20    2         10        10         178m
+api-service-hpa         Deployment/api-service         cpu: 89%/70%, 29970m/20    2         10        10         178m
+api-service-hpa         Deployment/api-service         cpu: 88%/70%, 30009m/20    2         10        10         178m
+api-service-hpa         Deployment/api-service         cpu: 88%/70%, 29933m/20    2         10        10         179m
+api-service-hpa         Deployment/api-service         cpu: 88%/70%, 30072m/20    2         10        10         179m
+api-service-hpa         Deployment/api-service         cpu: 88%/70%, 29997m/20    2         10        10         179m
+api-service-hpa         Deployment/api-service         cpu: 88%/70%, 30022m/20    2         10        10         179m
+api-service-hpa         Deployment/api-service         cpu: 88%/70%, 29993m/20    2         10        10         3h
+api-service-hpa         Deployment/api-service         cpu: 88%/70%, 30030m/20    2         10        10         3h
+api-service-hpa         Deployment/api-service         cpu: 88%/70%, 29973m/20    2         10        10         3h
+catalogue-service-hpa   Deployment/catalogue-service   cpu: 72%/70%               2         10        7          34m
+api-service-hpa         Deployment/api-service         cpu: 88%/70%, 30064m/20    2         10        10         3h
+catalogue-service-hpa   Deployment/catalogue-service   cpu: 71%/70%               2         10        7          34m
+api-service-hpa         Deployment/api-service         cpu: 88%/70%, 29986m/20    2         10        10         3h1m
+api-service-hpa         Deployment/api-service         cpu: 88%/70%, 30001m/20    2         10        10         3h1m
+catalogue-service-hpa   Deployment/catalogue-service   cpu: 72%/70%               2         10        7          35m
+api-service-hpa         Deployment/api-service         cpu: 88%/70%, 29887m/20    2         10        10         3h1m
+api-service-hpa         Deployment/api-service         cpu: 87%/70%, 29986m/20    2         10        10         3h1m
+api-service-hpa         Deployment/api-service         cpu: 87%/70%, 29982m/20    2         10        10         3h2m
+api-service-hpa         Deployment/api-service         cpu: 87%/70%, 30020m/20    2         10        10         3h2m
+api-service-hpa         Deployment/api-service         cpu: 87%/70%, 29976m/20    2         10        10         3h2m
+catalogue-service-hpa   Deployment/catalogue-service   cpu: 76%/70%               2         10        7          36m
+api-service-hpa         Deployment/api-service         cpu: 90%/70%, 29995m/20    2         10        10         3h2m
+api-service-hpa         Deployment/api-service         cpu: 90%/70%, 29973m/20    2         10        10         3h3m
+api-service-hpa         Deployment/api-service         cpu: 90%/70%, 30104m/20    2         10        10         3h3m
+api-service-hpa         Deployment/api-service         cpu: 90%/70%, 30011m/20    2         10        10         3h3m
+catalogue-service-hpa   Deployment/catalogue-service   cpu: 73%/70%               2         10        7          37m
+api-service-hpa         Deployment/api-service         cpu: 89%/70%, 30018m/20    2         10        10         3h3m
+api-service-hpa         Deployment/api-service         cpu: 89%/70%, 29908m/20    2         10        10         3h4m
+catalogue-service-hpa   Deployment/catalogue-service   cpu: 74%/70%               2         10        7          37m
+api-service-hpa         Deployment/api-service         cpu: 89%/70%, 30016m/20    2         10        10         3h4m
+catalogue-service-hpa   Deployment/catalogue-service   cpu: 73%/70%               2         10        7          38m
+api-service-hpa         Deployment/api-service         cpu: 89%/70%, 29978m/20    2         10        10         3h4m
+api-service-hpa         Deployment/api-service         cpu: 88%/70%, 30022m/20    2         10        10         3h4m
+api-service-hpa         Deployment/api-service         cpu: 88%/70%, 30001m/20    2         10        10         3h5m
+api-service-hpa         Deployment/api-service         cpu: 88%/70%, 29999m/20    2         10        10         3h5m
+api-service-hpa         Deployment/api-service         cpu: 88%/70%, 29995m/20    2         10        10         3h5m
+api-service-hpa         Deployment/api-service         cpu: 89%/70%, 30092m/20    2         10        10         3h5m
+api-service-hpa         Deployment/api-service         cpu: 89%/70%, 29988m/20    2         10        10         3h6m
+api-service-hpa         Deployment/api-service         cpu: 89%/70%, 30022m/20    2         10        10         3h6m
+api-service-hpa         Deployment/api-service         cpu: 89%/70%, 29902m/20    2         10        10         3h6m
+catalogue-service-hpa   Deployment/catalogue-service   cpu: 74%/70%               2         10        7          40m
+api-service-hpa         Deployment/api-service         cpu: 89%/70%, 29999m/20    2         10        10         3h6m
+api-service-hpa         Deployment/api-service         cpu: 89%/70%, 29994m/20    2         10        10         3h7m
+api-service-hpa         Deployment/api-service         cpu: 89%/70%, 30001m/20    2         10        10         3h7m
+api-service-hpa         Deployment/api-service         cpu: 89%/70%, 29942m/20    2         10        10         3h7m
+catalogue-service-hpa   Deployment/catalogue-service   cpu: 72%/70%               2         10        7          41m
+api-service-hpa         Deployment/api-service         cpu: 89%/70%, 30010m/20    2         10        10         3h7m
+api-service-hpa         Deployment/api-service         cpu: 89%/70%, 29923m/20    2         10        10         3h8m
+api-service-hpa         Deployment/api-service         cpu: 89%/70%, 28192m/20    2         10        10         3h8m
+api-service-hpa         Deployment/api-service         cpu: 61%/70%, 23811m/20    2         10        10         3h8m
+catalogue-service-hpa   Deployment/catalogue-service   cpu: 41%/70%               2         10        7          42m
+api-service-hpa         Deployment/api-service         cpu: 57%/70%, 19534m/20    2         10        10         3h8m
+api-service-hpa         Deployment/api-service         cpu: 61%/70%, 15233m/20    2         10        10         3h9m
+api-service-hpa         Deployment/api-service         cpu: 61%/70%, 11011m/20    2         10        10         3h9m
+api-service-hpa         Deployment/api-service         cpu: 2%/70%, 6668m/20      2         10        10         3h9m
+catalogue-service-hpa   Deployment/catalogue-service   cpu: 2%/70%                2         10        7          43m
+api-service-hpa         Deployment/api-service         cpu: 2%/70%, 2458m/20      2         10        10         3h9m
+api-service-hpa         Deployment/api-service         cpu: 2%/70%, 0/20          2         10        10         3h10m
+api-service-hpa         Deployment/api-service         cpu: 2%/70%, 0/20          2         10        10         3h13m
+catalogue-service-hpa   Deployment/catalogue-service   cpu: 2%/70%                2         10        7          47m
+catalogue-service-hpa   Deployment/catalogue-service   cpu: 2%/70%                2         10        5          47m
+api-service-hpa         Deployment/api-service         cpu: 2%/70%, 0/20          2         10        10         3h13m
+api-service-hpa         Deployment/api-service         cpu: 2%/70%, 0/20          2         10        9          3h14m
+api-service-hpa         Deployment/api-service         cpu: 2%/70%, 0/20          2         10        9          3h14m
+catalogue-service-hpa   Deployment/catalogue-service   cpu: 2%/70%                2         10        5          48m
+api-service-hpa         Deployment/api-service         cpu: 2%/70%, 0/20          2         10        7          3h14m
+catalogue-service-hpa   Deployment/catalogue-service   cpu: 2%/70%                2         10        2          48m
+api-service-hpa         Deployment/api-service         cpu: 2%/70%, 0/20          2         10        6          3h14m
+api-service-hpa         Deployment/api-service         cpu: 2%/70%, 0/20          2         10        5          3h15m
+api-service-hpa         Deployment/api-service         cpu: 2%/70%, 0/20          2         10        5          3h18m
+api-service-hpa         Deployment/api-service         cpu: 2%/70%, 0/20          2         10        4          3h19m
+api-service-hpa         Deployment/api-service         cpu: 2%/70%, 0/20          2         10        4          3h19m
+api-service-hpa         Deployment/api-service         cpu: 2%/70%, 0/20          2         10        3          3h19m
+api-service-hpa         Deployment/api-service         cpu: 2%/70%, 0/20          2         10        3          3h23m
+api-service-hpa         Deployment/api-service         cpu: 2%/70%, 0/20          2         10        2          3h24m
+api-service-hpa         Deployment/api-service         cpu: 2%/70%, 0/20          2         10        2          3h24m

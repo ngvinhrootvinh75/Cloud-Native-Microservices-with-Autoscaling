@@ -1,0 +1,8 @@
+             now              | xact_commit | xact_rollback | blks_read | blks_hit | deadlocks | temp_files 
+------------------------------+-------------+---------------+-----------+----------+-----------+------------
+ 2026-12-12 09:47:09.57809+00 |     1092294 |             5 |      3839 | 18811123 |         0 |          0
+(1 row)
+
+Filesystem                Size      Used Available Use% Mounted on
+/dev/sdb                  4.8G     47.7M      4.8G   1% /var/lib/postgresql/data
+restarts=0

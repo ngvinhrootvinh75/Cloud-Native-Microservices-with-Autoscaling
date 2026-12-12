@@ -1,0 +1,156 @@
+LAST SEEN   TYPE      REASON                 OBJECT                                          MESSAGE
+33m         Normal    Scheduled              pod/api-service-7cd8758bbf-gxfjt                Successfully assigned default/api-service-7cd8758bbf-gxfjt to aks-pool8gb-10257072-vmss00000c
+35m         Normal    Scheduled              pod/k6-w8-tv3-sustained-pw2m6                   Successfully assigned default/k6-w8-tv3-sustained-pw2m6 to aks-pool8gb-10257072-vmss00000d
+33m         Normal    Scheduled              pod/api-service-7cd8758bbf-tzr2s                Successfully assigned default/api-service-7cd8758bbf-tzr2s to aks-pool8gb-10257072-vmss00000d
+31m         Normal    Scheduled              pod/catalogue-service-7b4dcd7f75-6x597          Successfully assigned default/catalogue-service-7b4dcd7f75-6x597 to aks-pool8gb-10257072-vmss00000d
+34m         Normal    Scheduled              pod/api-service-7cd8758bbf-hk5bq                Successfully assigned default/api-service-7cd8758bbf-hk5bq to aks-pool8gb-10257072-vmss00000d
+34m         Normal    Scheduled              pod/api-service-7cd8758bbf-6cphc                Successfully assigned default/api-service-7cd8758bbf-6cphc to aks-pool8gb-10257072-vmss00000d
+33m         Normal    Scheduled              pod/catalogue-service-7b4dcd7f75-8dtl4          Successfully assigned default/catalogue-service-7b4dcd7f75-8dtl4 to aks-pool8gb-10257072-vmss00000d
+31m         Normal    Scheduled              pod/catalogue-service-7b4dcd7f75-djpwg          Successfully assigned default/catalogue-service-7b4dcd7f75-djpwg to aks-pool8gb-10257072-vmss00000d
+33m         Normal    Scheduled              pod/catalogue-service-7b4dcd7f75-dmtt4          Successfully assigned default/catalogue-service-7b4dcd7f75-dmtt4 to aks-pool8gb-10257072-vmss00000d
+31m         Normal    Scheduled              pod/catalogue-service-7b4dcd7f75-px4r4          Successfully assigned default/catalogue-service-7b4dcd7f75-px4r4 to aks-pool8gb-10257072-vmss00000d
+33m         Normal    Scheduled              pod/api-service-7cd8758bbf-cqdkg                Successfully assigned default/api-service-7cd8758bbf-cqdkg to aks-pool8gb-10257072-vmss00000d
+33m         Normal    Scheduled              pod/catalogue-service-7b4dcd7f75-h7rz9          Successfully assigned default/catalogue-service-7b4dcd7f75-h7rz9 to aks-pool8gb-10257072-vmss00000d
+33m         Normal    Scheduled              pod/api-service-7cd8758bbf-2spqp                Successfully assigned default/api-service-7cd8758bbf-2spqp to aks-pool8gb-10257072-vmss00000d
+33m         Normal    Scheduled              pod/catalogue-service-7b4dcd7f75-p2vnj          Successfully assigned default/catalogue-service-7b4dcd7f75-p2vnj to aks-pool8gb-10257072-vmss00000d
+33m         Normal    Scheduled              pod/api-service-7cd8758bbf-l5jpw                Successfully assigned default/api-service-7cd8758bbf-l5jpw to aks-pool8gb-10257072-vmss00000c
+34m         Normal    Scheduled              pod/api-service-7cd8758bbf-gqlg8                Successfully assigned default/api-service-7cd8758bbf-gqlg8 to aks-pool8gb-10257072-vmss00000c
+59m         Normal    SuccessfulDelete       replicaset/api-service-7cd8758bbf               Deleted pod: api-service-7cd8758bbf-tljkw
+59m         Normal    Killing                pod/api-service-7cd8758bbf-tljkw                Stopping container api-service
+59m         Normal    SuccessfulDelete       replicaset/api-service-7cd8758bbf               Deleted pod: api-service-7cd8758bbf-w55p8
+59m         Normal    Killing                pod/api-service-7cd8758bbf-w55p8                Stopping container api-service
+54m         Normal    Killing                pod/api-service-7cd8758bbf-m7lg8                Stopping container api-service
+54m         Normal    SuccessfulDelete       replicaset/api-service-7cd8758bbf               Deleted pod: api-service-7cd8758bbf-m7lg8
+35m         Normal    SuccessfulCreate       job/k6-w8-tv3-sustained                         Created pod: k6-w8-tv3-sustained-pw2m6
+35m         Normal    Pulled                 pod/k6-w8-tv3-sustained-pw2m6                   Container image "grafana/k6:0.49.0" already present on machine and can be accessed by the pod
+35m         Normal    Started                pod/k6-w8-tv3-sustained-pw2m6                   Container started
+35m         Normal    Created                pod/k6-w8-tv3-sustained-pw2m6                   Container created
+34m         Normal    ScalingReplicaSet      deployment/api-service                          Scaled up replica set api-service-7cd8758bbf from 2 to 4
+34m         Normal    SuccessfulRescale      horizontalpodautoscaler/api-service-hpa         New size: 4; reason: cpu resource utilization (percentage of request) above target
+34m         Normal    SuccessfulCreate       replicaset/api-service-7cd8758bbf               Created pod: api-service-7cd8758bbf-6cphc
+34m         Normal    SuccessfulCreate       replicaset/api-service-7cd8758bbf               Created pod: api-service-7cd8758bbf-gqlg8
+34m         Normal    Created                pod/api-service-7cd8758bbf-gqlg8                Container created
+34m         Normal    Pulled                 pod/api-service-7cd8758bbf-gqlg8                Container image "thanhfelix/nt533-api-service:v1.0.0" already present on machine and can be accessed by the pod
+34m         Normal    Pulled                 pod/api-service-7cd8758bbf-6cphc                Container image "thanhfelix/nt533-api-service:v1.0.0" already present on machine and can be accessed by the pod
+34m         Normal    Created                pod/api-service-7cd8758bbf-6cphc                Container created
+34m         Normal    Started                pod/api-service-7cd8758bbf-6cphc                Container started
+34m         Normal    Started                pod/api-service-7cd8758bbf-gqlg8                Container started
+34m         Normal    SuccessfulRescale      horizontalpodautoscaler/api-service-hpa         New size: 5; reason: cpu resource utilization (percentage of request) above target
+34m         Normal    SuccessfulCreate       replicaset/api-service-7cd8758bbf               Created pod: api-service-7cd8758bbf-hk5bq
+34m         Normal    ScalingReplicaSet      deployment/api-service                          Scaled up replica set api-service-7cd8758bbf from 4 to 5
+34m         Normal    Started                pod/api-service-7cd8758bbf-hk5bq                Container started
+34m         Normal    Created                pod/api-service-7cd8758bbf-hk5bq                Container created
+34m         Normal    Pulled                 pod/api-service-7cd8758bbf-hk5bq                Container image "thanhfelix/nt533-api-service:v1.0.0" already present on machine and can be accessed by the pod
+33m         Normal    SuccessfulRescale      horizontalpodautoscaler/api-service-hpa         New size: 10; reason: cpu resource utilization (percentage of request) above target
+33m         Normal    ScalingReplicaSet      deployment/catalogue-service                    Scaled up replica set catalogue-service-7b4dcd7f75 from 2 to 4
+33m         Normal    SuccessfulRescale      horizontalpodautoscaler/catalogue-service-hpa   New size: 4; reason: cpu resource utilization (percentage of request) above target
+33m         Normal    SuccessfulCreate       replicaset/catalogue-service-7b4dcd7f75         Created pod: catalogue-service-7b4dcd7f75-dmtt4
+33m         Normal    SuccessfulCreate       replicaset/api-service-7cd8758bbf               Created pod: api-service-7cd8758bbf-tzr2s
+33m         Normal    SuccessfulCreate       replicaset/api-service-7cd8758bbf               Created pod: api-service-7cd8758bbf-2spqp
+33m         Normal    SuccessfulCreate       replicaset/catalogue-service-7b4dcd7f75         Created pod: catalogue-service-7b4dcd7f75-h7rz9
+33m         Normal    ScalingReplicaSet      deployment/api-service                          Scaled up replica set api-service-7cd8758bbf from 5 to 10
+33m         Normal    SuccessfulCreate       replicaset/api-service-7cd8758bbf               Created pod: api-service-7cd8758bbf-gxfjt
+33m         Normal    SuccessfulCreate       replicaset/api-service-7cd8758bbf               Created pod: api-service-7cd8758bbf-cqdkg
+33m         Normal    SuccessfulCreate       replicaset/api-service-7cd8758bbf               Created pod: api-service-7cd8758bbf-l5jpw
+33m         Normal    Pulled                 pod/api-service-7cd8758bbf-cqdkg                Container image "thanhfelix/nt533-api-service:v1.0.0" already present on machine and can be accessed by the pod
+33m         Normal    Created                pod/api-service-7cd8758bbf-tzr2s                Container created
+33m         Normal    Created                pod/api-service-7cd8758bbf-gxfjt                Container created
+33m         Normal    Started                pod/api-service-7cd8758bbf-cqdkg                Container started
+33m         Normal    Created                pod/api-service-7cd8758bbf-cqdkg                Container created
+33m         Normal    Pulled                 pod/api-service-7cd8758bbf-2spqp                Container image "thanhfelix/nt533-api-service:v1.0.0" already present on machine and can be accessed by the pod
+33m         Normal    Pulled                 pod/api-service-7cd8758bbf-l5jpw                Container image "thanhfelix/nt533-api-service:v1.0.0" already present on machine and can be accessed by the pod
+33m         Normal    Created                pod/api-service-7cd8758bbf-2spqp                Container created
+33m         Normal    Started                pod/api-service-7cd8758bbf-gxfjt                Container started
+33m         Normal    Created                pod/api-service-7cd8758bbf-l5jpw                Container created
+33m         Normal    Started                pod/api-service-7cd8758bbf-l5jpw                Container started
+33m         Normal    Pulled                 pod/api-service-7cd8758bbf-gxfjt                Container image "thanhfelix/nt533-api-service:v1.0.0" already present on machine and can be accessed by the pod
+33m         Normal    Pulled                 pod/api-service-7cd8758bbf-tzr2s                Container image "thanhfelix/nt533-api-service:v1.0.0" already present on machine and can be accessed by the pod
+33m         Normal    Created                pod/catalogue-service-7b4dcd7f75-dmtt4          Container created
+33m         Normal    Pulled                 pod/catalogue-service-7b4dcd7f75-dmtt4          Container image "thanhfelix/nt533-catalogue-service:v1.0.0" already present on machine and can be accessed by the pod
+33m         Normal    Started                pod/api-service-7cd8758bbf-tzr2s                Container started
+33m         Normal    Started                pod/api-service-7cd8758bbf-2spqp                Container started
+33m         Normal    Started                pod/catalogue-service-7b4dcd7f75-dmtt4          Container started
+33m         Normal    Pulled                 pod/catalogue-service-7b4dcd7f75-h7rz9          Container image "thanhfelix/nt533-catalogue-service:v1.0.0" already present on machine and can be accessed by the pod
+33m         Normal    Created                pod/catalogue-service-7b4dcd7f75-h7rz9          Container created
+33m         Normal    Started                pod/catalogue-service-7b4dcd7f75-h7rz9          Container started
+33m         Warning   Unhealthy              pod/catalogue-service-7b4dcd7f75-h7rz9          Startup probe failed: Get "http://10.244.1.88:8001/health": dial tcp 10.244.1.88:8001: connect: connection refused
+33m         Warning   Unhealthy              pod/catalogue-service-7b4dcd7f75-dmtt4          Startup probe failed: Get "http://10.244.1.57:8001/health": dial tcp 10.244.1.57:8001: connect: connection refused
+33m         Normal    SuccessfulCreate       replicaset/catalogue-service-7b4dcd7f75         Created pod: catalogue-service-7b4dcd7f75-p2vnj
+33m         Normal    ScalingReplicaSet      deployment/catalogue-service                    Scaled up replica set catalogue-service-7b4dcd7f75 from 4 to 6
+33m         Normal    SuccessfulRescale      horizontalpodautoscaler/catalogue-service-hpa   New size: 6; reason: cpu resource utilization (percentage of request) above target
+33m         Normal    SuccessfulCreate       replicaset/catalogue-service-7b4dcd7f75         Created pod: catalogue-service-7b4dcd7f75-8dtl4
+33m         Normal    Pulled                 pod/catalogue-service-7b4dcd7f75-8dtl4          Container image "thanhfelix/nt533-catalogue-service:v1.0.0" already present on machine and can be accessed by the pod
+33m         Normal    Created                pod/catalogue-service-7b4dcd7f75-8dtl4          Container created
+33m         Normal    Pulled                 pod/catalogue-service-7b4dcd7f75-p2vnj          Container image "thanhfelix/nt533-catalogue-service:v1.0.0" already present on machine and can be accessed by the pod
+33m         Normal    Started                pod/catalogue-service-7b4dcd7f75-8dtl4          Container started
+33m         Normal    Created                pod/catalogue-service-7b4dcd7f75-p2vnj          Container created
+33m         Normal    Started                pod/catalogue-service-7b4dcd7f75-p2vnj          Container started
+33m         Warning   Unhealthy              pod/catalogue-service-7b4dcd7f75-8dtl4          Startup probe failed: Get "http://10.244.1.125:8001/health": dial tcp 10.244.1.125:8001: connect: connection refused
+33m         Warning   Unhealthy              pod/catalogue-service-7b4dcd7f75-p2vnj          Startup probe failed: Get "http://10.244.1.127:8001/health": dial tcp 10.244.1.127:8001: connect: connection refused
+31m         Normal    SuccessfulRescale      horizontalpodautoscaler/catalogue-service-hpa   New size: 9; reason: cpu resource utilization (percentage of request) above target
+31m         Normal    SuccessfulCreate       replicaset/catalogue-service-7b4dcd7f75         Created pod: catalogue-service-7b4dcd7f75-6x597
+31m         Normal    SuccessfulCreate       replicaset/catalogue-service-7b4dcd7f75         Created pod: catalogue-service-7b4dcd7f75-djpwg
+31m         Normal    SuccessfulCreate       replicaset/catalogue-service-7b4dcd7f75         Created pod: catalogue-service-7b4dcd7f75-px4r4
+31m         Normal    ScalingReplicaSet      deployment/catalogue-service                    Scaled up replica set catalogue-service-7b4dcd7f75 from 6 to 9
+31m         Normal    Created                pod/catalogue-service-7b4dcd7f75-px4r4          Container created
+31m         Normal    Pulled                 pod/catalogue-service-7b4dcd7f75-px4r4          Container image "thanhfelix/nt533-catalogue-service:v1.0.0" already present on machine and can be accessed by the pod
+31m         Normal    Pulled                 pod/catalogue-service-7b4dcd7f75-djpwg          Container image "thanhfelix/nt533-catalogue-service:v1.0.0" already present on machine and can be accessed by the pod
+31m         Normal    Created                pod/catalogue-service-7b4dcd7f75-djpwg          Container created
+31m         Normal    Started                pod/catalogue-service-7b4dcd7f75-6x597          Container started
+31m         Normal    Created                pod/catalogue-service-7b4dcd7f75-6x597          Container created
+31m         Normal    Pulled                 pod/catalogue-service-7b4dcd7f75-6x597          Container image "thanhfelix/nt533-catalogue-service:v1.0.0" already present on machine and can be accessed by the pod
+31m         Normal    Started                pod/catalogue-service-7b4dcd7f75-px4r4          Container started
+31m         Normal    Started                pod/catalogue-service-7b4dcd7f75-djpwg          Container started
+31m         Warning   Unhealthy              pod/catalogue-service-7b4dcd7f75-px4r4          Startup probe failed: Get "http://10.244.1.89:8001/health": dial tcp 10.244.1.89:8001: connect: connection refused
+31m         Warning   Unhealthy              pod/catalogue-service-7b4dcd7f75-6x597          Startup probe failed: Get "http://10.244.1.171:8001/health": dial tcp 10.244.1.171:8001: connect: connection refused
+31m         Warning   Unhealthy              pod/catalogue-service-7b4dcd7f75-djpwg          Startup probe failed: Get "http://10.244.1.148:8001/health": dial tcp 10.244.1.148:8001: connect: connection refused
+24m         Warning   BackoffLimitExceeded   job/k6-w8-tv3-sustained                         Job has reached the specified backoff limit
+18m         Normal    SuccessfulDelete       replicaset/catalogue-service-7b4dcd7f75         Deleted pod: catalogue-service-7b4dcd7f75-p2vnj
+18m         Normal    Killing                pod/catalogue-service-7b4dcd7f75-djpwg          Stopping container catalogue-service
+18m         Normal    SuccessfulDelete       replicaset/catalogue-service-7b4dcd7f75         Deleted pod: catalogue-service-7b4dcd7f75-px4r4
+18m         Normal    SuccessfulDelete       replicaset/catalogue-service-7b4dcd7f75         Deleted pod: catalogue-service-7b4dcd7f75-6x597
+18m         Normal    ScalingReplicaSet      deployment/catalogue-service                    Scaled down replica set catalogue-service-7b4dcd7f75 from 9 to 2
+18m         Normal    Killing                pod/catalogue-service-7b4dcd7f75-px4r4          Stopping container catalogue-service
+18m         Normal    SuccessfulRescale      horizontalpodautoscaler/catalogue-service-hpa   New size: 2; reason: All metrics below target
+18m         Normal    SuccessfulDelete       replicaset/catalogue-service-7b4dcd7f75         Deleted pod: catalogue-service-7b4dcd7f75-dmtt4
+18m         Normal    SuccessfulDelete       replicaset/catalogue-service-7b4dcd7f75         Deleted pod: catalogue-service-7b4dcd7f75-djpwg
+18m         Normal    SuccessfulDelete       replicaset/catalogue-service-7b4dcd7f75         Deleted pod: catalogue-service-7b4dcd7f75-h7rz9
+18m         Normal    SuccessfulDelete       replicaset/catalogue-service-7b4dcd7f75         Deleted pod: catalogue-service-7b4dcd7f75-8dtl4
+18m         Normal    Killing                pod/catalogue-service-7b4dcd7f75-h7rz9          Stopping container catalogue-service
+18m         Normal    Killing                pod/catalogue-service-7b4dcd7f75-p2vnj          Stopping container catalogue-service
+18m         Normal    Killing                pod/catalogue-service-7b4dcd7f75-8dtl4          Stopping container catalogue-service
+18m         Normal    Killing                pod/catalogue-service-7b4dcd7f75-dmtt4          Stopping container catalogue-service
+18m         Normal    Killing                pod/catalogue-service-7b4dcd7f75-6x597          Stopping container catalogue-service
+18m         Normal    SuccessfulRescale      horizontalpodautoscaler/api-service-hpa         New size: 9; reason: All metrics below target
+18m         Normal    ScalingReplicaSet      deployment/api-service                          Scaled down replica set api-service-7cd8758bbf from 10 to 9
+18m         Normal    SuccessfulDelete       replicaset/api-service-7cd8758bbf               Deleted pod: api-service-7cd8758bbf-6cphc
+18m         Normal    Killing                pod/api-service-7cd8758bbf-6cphc                Stopping container api-service
+18m         Normal    ScalingReplicaSet      deployment/api-service                          Scaled down replica set api-service-7cd8758bbf from 9 to 8
+18m         Normal    SuccessfulRescale      horizontalpodautoscaler/api-service-hpa         New size: 8; reason: All metrics below target
+18m         Normal    SuccessfulDelete       replicaset/api-service-7cd8758bbf               Deleted pod: api-service-7cd8758bbf-tzr2s
+18m         Normal    Killing                pod/api-service-7cd8758bbf-tzr2s                Stopping container api-service
+18m         Normal    Killing                pod/api-service-7cd8758bbf-gqlg8                Stopping container api-service
+18m         Normal    ScalingReplicaSet      deployment/api-service                          Scaled down replica set api-service-7cd8758bbf from 8 to 7
+18m         Normal    SuccessfulRescale      horizontalpodautoscaler/api-service-hpa         New size: 7; reason: All metrics below target
+18m         Normal    SuccessfulDelete       replicaset/api-service-7cd8758bbf               Deleted pod: api-service-7cd8758bbf-gqlg8
+17m         Warning   Unhealthy              pod/api-service-7cd8758bbf-gqlg8                Readiness probe failed: Get "http://10.244.0.249:8000/ready": dial tcp 10.244.0.249:8000: connect: connection refused
+13m         Normal    ScalingReplicaSet      deployment/api-service                          Scaled down replica set api-service-7cd8758bbf from 7 to 6
+13m         Normal    Killing                pod/api-service-7cd8758bbf-cqdkg                Stopping container api-service
+13m         Normal    SuccessfulRescale      horizontalpodautoscaler/api-service-hpa         New size: 6; reason: All metrics below target
+13m         Normal    SuccessfulDelete       replicaset/api-service-7cd8758bbf               Deleted pod: api-service-7cd8758bbf-cqdkg
+13m         Normal    SuccessfulDelete       replicaset/api-service-7cd8758bbf               Deleted pod: api-service-7cd8758bbf-gxfjt
+13m         Normal    SuccessfulRescale      horizontalpodautoscaler/api-service-hpa         New size: 5; reason: All metrics below target
+13m         Normal    ScalingReplicaSet      deployment/api-service                          Scaled down replica set api-service-7cd8758bbf from 6 to 5
+13m         Normal    Killing                pod/api-service-7cd8758bbf-gxfjt                Stopping container api-service
+8m14s       Normal    SuccessfulDelete       replicaset/api-service-7cd8758bbf               Deleted pod: api-service-7cd8758bbf-2spqp
+8m14s       Normal    ScalingReplicaSet      deployment/api-service                          Scaled down replica set api-service-7cd8758bbf from 5 to 4
+8m14s       Normal    SuccessfulRescale      horizontalpodautoscaler/api-service-hpa         New size: 4; reason: All metrics below target
+8m14s       Normal    Killing                pod/api-service-7cd8758bbf-2spqp                Stopping container api-service
+7m59s       Normal    ScalingReplicaSet      deployment/api-service                          Scaled down replica set api-service-7cd8758bbf from 4 to 3
+7m59s       Normal    SuccessfulRescale      horizontalpodautoscaler/api-service-hpa         New size: 3; reason: All metrics below target
+7m59s       Normal    SuccessfulDelete       replicaset/api-service-7cd8758bbf               Deleted pod: api-service-7cd8758bbf-l5jpw
+7m59s       Normal    Killing                pod/api-service-7cd8758bbf-l5jpw                Stopping container api-service
+3m12s       Normal    ScalingReplicaSet      deployment/api-service                          Scaled down replica set api-service-7cd8758bbf from 3 to 2
+3m12s       Normal    Killing                pod/api-service-7cd8758bbf-hk5bq                Stopping container api-service
+3m12s       Normal    SuccessfulRescale      horizontalpodautoscaler/api-service-hpa         New size: 2; reason: All metrics below target
+3m12s       Normal    SuccessfulDelete       replicaset/api-service-7cd8758bbf               Deleted pod: api-service-7cd8758bbf-hk5bq
