@@ -1,0 +1,7 @@
+NAME                                 READY   STATUS      RESTARTS   AGE     IP             NODE                              NOMINATED NODE   READINESS GATES
+api-service-7cd8758bbf-lqhzz         1/1     Running     0          3h46m   10.244.1.166   aks-pool8gb-10257072-vmss00000d   <none>           <none>
+api-service-7cd8758bbf-q7zhd         1/1     Running     0          12h     10.244.0.133   aks-pool8gb-10257072-vmss00000c   <none>           <none>
+catalogue-service-7b4dcd7f75-j7lwx   1/1     Running     0          3h46m   10.244.1.79    aks-pool8gb-10257072-vmss00000d   <none>           <none>
+catalogue-service-7b4dcd7f75-vglmc   1/1     Running     0          12h     10.244.0.198   aks-pool8gb-10257072-vmss00000c   <none>           <none>
+k6-w8-spike-zgcxn                    0/1     Completed   0          43m     10.244.1.32    aks-pool8gb-10257072-vmss00000d   <none>           <none>
+postgres-0                           1/1     Running     0          12h     10.244.0.41    aks-pool8gb-10257072-vmss00000c   <none>           <none>

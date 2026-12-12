@@ -1,0 +1,3 @@
+NAME                    REFERENCE                      TARGETS              MINPODS   MAXPODS   REPLICAS   AGE
+api-service-hpa         Deployment/api-service         cpu: 2%/70%, 4m/20   2         10        2          163m
+catalogue-service-hpa   Deployment/catalogue-service   cpu: 2%/70%          2         10        2          17m

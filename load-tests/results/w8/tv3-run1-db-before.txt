@@ -1,0 +1,17 @@
+             now              | xact_commit | xact_rollback | blks_read | blks_hit | deadlocks | temp_files 
+------------------------------+-------------+---------------+-----------+----------+-----------+------------
+ 2026-12-12 08:14:51.54061+00 |      866571 |             5 |      3799 | 14636936 |         0 |          0
+(1 row)
+
+Filesystem                Size      Used Available Use% Mounted on
+/dev/sdb                  4.8G     47.7M      4.8G   1% /var/lib/postgresql/data
+restarts=0
+NAME                              CPU(cores)   CPU(%)   MEMORY(bytes)   MEMORY(%)   
+aks-pool8gb-10257072-vmss00000c   246m         12%      2842Mi          49%         
+aks-pool8gb-10257072-vmss00000d   148m         7%       1140Mi          19%         
+NAME                                 CPU(cores)   MEMORY(bytes)   
+api-service-7cd8758bbf-lqhzz         3m           38Mi            
+api-service-7cd8758bbf-q7zhd         2m           38Mi            
+catalogue-service-7b4dcd7f75-j7lwx   3m           44Mi            
+catalogue-service-7b4dcd7f75-vglmc   2m           44Mi            
+postgres-0                           6m           27Mi            

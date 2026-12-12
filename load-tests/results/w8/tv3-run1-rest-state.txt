@@ -1,0 +1,13 @@
+Sat Dec 12 08:18:20 AM UTC 2026
+NAME                                 READY   STATUS      RESTARTS   AGE
+api-service-7cd8758bbf-lqhzz         1/1     Running     0          3h52m
+api-service-7cd8758bbf-q7zhd         1/1     Running     0          12h
+catalogue-service-7b4dcd7f75-j7lwx   1/1     Running     0          3h52m
+catalogue-service-7b4dcd7f75-vglmc   1/1     Running     0          12h
+k6-w8-spike-zgcxn                    0/1     Completed   0          49m
+postgres-0                           1/1     Running     0          12h
+NAME                    REFERENCE                      TARGETS               MINPODS   MAXPODS   REPLICAS   AGE
+api-service-hpa         Deployment/api-service         cpu: 2%/70%, 18m/20   2         10        2          169m
+catalogue-service-hpa   Deployment/catalogue-service   cpu: 2%/70%           2         10        2          23m
+NAME          STATUS     COMPLETIONS   DURATION   AGE
+k6-w8-spike   Complete   1/1           15m        49m

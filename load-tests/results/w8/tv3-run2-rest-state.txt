@@ -1,0 +1,11 @@
+Sat Dec 12 09:11:53 AM UTC 2026
+NAME                                 READY   STATUS      RESTARTS   AGE     IP             NODE                              NOMINATED NODE   READINESS GATES
+api-service-7cd8758bbf-lqhzz         1/1     Running     0          4h45m   10.244.1.166   aks-pool8gb-10257072-vmss00000d   <none>           <none>
+api-service-7cd8758bbf-q7zhd         1/1     Running     0          13h     10.244.0.133   aks-pool8gb-10257072-vmss00000c   <none>           <none>
+catalogue-service-7b4dcd7f75-pshfd   1/1     Running     0          49m     10.244.0.48    aks-pool8gb-10257072-vmss00000c   <none>           <none>
+catalogue-service-7b4dcd7f75-vglmc   1/1     Running     0          13h     10.244.0.198   aks-pool8gb-10257072-vmss00000c   <none>           <none>
+k6-w8-spike-zgcxn                    0/1     Completed   0          103m    10.244.1.32    aks-pool8gb-10257072-vmss00000d   <none>           <none>
+postgres-0                           1/1     Running     0          13h     10.244.0.41    aks-pool8gb-10257072-vmss00000c   <none>           <none>
+NAME                    REFERENCE                      TARGETS             MINPODS   MAXPODS   REPLICAS   AGE
+api-service-hpa         Deployment/api-service         cpu: 2%/70%, 0/20   2         10        2          3h43m
+catalogue-service-hpa   Deployment/catalogue-service   cpu: 2%/70%         2         10        2          76m

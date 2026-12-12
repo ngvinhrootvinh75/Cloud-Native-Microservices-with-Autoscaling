@@ -1,0 +1,2 @@
+time="2026-12-12T08:21:31Z" level=info msg="W7_START 2026-12-12T08:21:31.656Z BASE_URL=http://api-service:8000 QUERY=?limit=20 RATES=150 HOLD=15m RAMP=10s" source=console
+time="2026-12-12T08:36:51Z" level=info msg="W7_END 2026-12-12T08:36:51.670Z" source=console

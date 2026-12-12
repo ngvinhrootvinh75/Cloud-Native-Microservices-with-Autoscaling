@@ -1,0 +1,52 @@
+=== TOP 5m Sat Dec 12 09:17:39 AM UTC 2026 ===
+NAME                                 CPU(cores)   MEMORY(bytes)   
+api-service-7cd8758bbf-2spqp         3m           36Mi            
+api-service-7cd8758bbf-6cphc         3m           36Mi            
+api-service-7cd8758bbf-cqdkg         3m           36Mi            
+api-service-7cd8758bbf-gqlg8         2m           39Mi            
+api-service-7cd8758bbf-gxfjt         2m           36Mi            
+api-service-7cd8758bbf-hk5bq         3m           36Mi            
+api-service-7cd8758bbf-l5jpw         2m           36Mi            
+api-service-7cd8758bbf-lqhzz         483m         54Mi            
+api-service-7cd8758bbf-q7zhd         500m         55Mi            
+api-service-7cd8758bbf-tzr2s         3m           36Mi            
+catalogue-service-7b4dcd7f75-6x597   76m          45Mi            
+catalogue-service-7b4dcd7f75-8dtl4   77m          45Mi            
+catalogue-service-7b4dcd7f75-djpwg   74m          45Mi            
+catalogue-service-7b4dcd7f75-dmtt4   73m          46Mi            
+catalogue-service-7b4dcd7f75-h7rz9   79m          46Mi            
+catalogue-service-7b4dcd7f75-p2vnj   77m          45Mi            
+catalogue-service-7b4dcd7f75-pshfd   59m          48Mi            
+catalogue-service-7b4dcd7f75-px4r4   81m          45Mi            
+catalogue-service-7b4dcd7f75-vglmc   59m          49Mi            
+k6-w8-tv3-sustained-pw2m6            95m          116Mi           
+postgres-0                           95m          146Mi           
+NAME                              CPU(cores)   CPU(%)   MEMORY(bytes)   MEMORY(%)   
+aks-pool8gb-10257072-vmss00000c   1107m        58%      3235Mi          55%         
+aks-pool8gb-10257072-vmss00000d   1377m        72%      1821Mi          31%         
+=== TOP 8m Sat Dec 12 09:21:32 AM UTC 2026 ===
+NAME                                 CPU(cores)   MEMORY(bytes)   
+api-service-7cd8758bbf-2spqp         3m           36Mi            
+api-service-7cd8758bbf-6cphc         3m           36Mi            
+api-service-7cd8758bbf-cqdkg         3m           36Mi            
+api-service-7cd8758bbf-gqlg8         3m           39Mi            
+api-service-7cd8758bbf-gxfjt         2m           36Mi            
+api-service-7cd8758bbf-hk5bq         3m           36Mi            
+api-service-7cd8758bbf-l5jpw         2m           36Mi            
+api-service-7cd8758bbf-lqhzz         480m         54Mi            
+api-service-7cd8758bbf-q7zhd         500m         55Mi            
+api-service-7cd8758bbf-tzr2s         3m           36Mi            
+catalogue-service-7b4dcd7f75-6x597   77m          45Mi            
+catalogue-service-7b4dcd7f75-8dtl4   80m          45Mi            
+catalogue-service-7b4dcd7f75-djpwg   79m          45Mi            
+catalogue-service-7b4dcd7f75-dmtt4   75m          46Mi            
+catalogue-service-7b4dcd7f75-h7rz9   76m          46Mi            
+catalogue-service-7b4dcd7f75-p2vnj   74m          46Mi            
+catalogue-service-7b4dcd7f75-pshfd   58m          48Mi            
+catalogue-service-7b4dcd7f75-px4r4   83m          45Mi            
+catalogue-service-7b4dcd7f75-vglmc   56m          49Mi            
+k6-w8-tv3-sustained-pw2m6            101m         123Mi           
+postgres-0                           91m          148Mi           
+NAME                              CPU(cores)   CPU(%)   MEMORY(bytes)   MEMORY(%)   
+aks-pool8gb-10257072-vmss00000c   1108m        58%      3246Mi          56%         
+aks-pool8gb-10257072-vmss00000d   1388m        73%      1827Mi          31%         

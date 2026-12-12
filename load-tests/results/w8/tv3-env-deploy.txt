@@ -1,0 +1,2 @@
+api-service image=thanhfelix/nt533-api-service:v1.0.0 replicas=2
+catalogue-service image=thanhfelix/nt533-catalogue-service:v1.0.0 replicas=2

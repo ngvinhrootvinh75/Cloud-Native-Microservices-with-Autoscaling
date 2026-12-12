@@ -1,0 +1,21 @@
+Sat Dec 12 08:54:16 AM UTC 2026
+NAME                    REFERENCE                      TARGETS             MINPODS   MAXPODS   REPLICAS   AGE
+api-service-hpa         Deployment/api-service         cpu: 2%/70%, 0/20   2         10        2          3h25m
+catalogue-service-hpa   Deployment/catalogue-service   cpu: 2%/70%         2         10        2          59m
+NAME                                 READY   STATUS      RESTARTS   AGE     IP             NODE                              NOMINATED NODE   READINESS GATES
+api-service-7cd8758bbf-lqhzz         1/1     Running     0          4h28m   10.244.1.166   aks-pool8gb-10257072-vmss00000d   <none>           <none>
+api-service-7cd8758bbf-q7zhd         1/1     Running     0          12h     10.244.0.133   aks-pool8gb-10257072-vmss00000c   <none>           <none>
+catalogue-service-7b4dcd7f75-pshfd   1/1     Running     0          31m     10.244.0.48    aks-pool8gb-10257072-vmss00000c   <none>           <none>
+catalogue-service-7b4dcd7f75-vglmc   1/1     Running     0          12h     10.244.0.198   aks-pool8gb-10257072-vmss00000c   <none>           <none>
+k6-w8-spike-zgcxn                    0/1     Completed   0          85m     10.244.1.32    aks-pool8gb-10257072-vmss00000d   <none>           <none>
+k6-w8-tv3-sustained-5zs7r            0/1     Completed   0          32m     10.244.1.148   aks-pool8gb-10257072-vmss00000d   <none>           <none>
+postgres-0                           1/1     Running     0          12h     10.244.0.41    aks-pool8gb-10257072-vmss00000c   <none>           <none>
+NAME                              CPU(cores)   CPU(%)   MEMORY(bytes)   MEMORY(%)   
+aks-pool8gb-10257072-vmss00000c   269m         14%      2941Mi          50%         
+aks-pool8gb-10257072-vmss00000d   145m         7%       1103Mi          19%         
+NAME                                 CPU(cores)   MEMORY(bytes)   
+api-service-7cd8758bbf-lqhzz         3m           40Mi            
+api-service-7cd8758bbf-q7zhd         2m           40Mi            
+catalogue-service-7b4dcd7f75-pshfd   2m           43Mi            
+catalogue-service-7b4dcd7f75-vglmc   2m           45Mi            
+postgres-0                           8m           34Mi            
