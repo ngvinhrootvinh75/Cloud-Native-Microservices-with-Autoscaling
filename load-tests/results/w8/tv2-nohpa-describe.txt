@@ -1,0 +1,54 @@
+Name:                   catalogue-service
+Namespace:              default
+CreationTimestamp:      Sun, 06 Dec 2026 11:21:01 +0700
+Labels:                 app=catalogue-service
+Annotations:            deployment.kubernetes.io/revision: 9
+Selector:               app=catalogue-service
+Replicas:               2 desired | 2 updated | 2 total | 2 available | 0 unavailable
+StrategyType:           RollingUpdate
+MinReadySeconds:        0
+RollingUpdateStrategy:  0 max unavailable, 1 max surge
+Pod Template:
+  Labels:       app=catalogue-service
+  Annotations:  kubectl.kubernetes.io/restartedAt: 2026-12-09T02:41:11Z
+                prometheus.io/path: /metrics
+                prometheus.io/port: 8001
+                prometheus.io/scrape: true
+  Containers:
+   catalogue-service:
+    Image:      thanhfelix/nt533-catalogue-service:v1.0.0
+    Port:       8001/TCP (http)
+    Host Port:  0/TCP (http)
+    Limits:
+      cpu:     500m
+      memory:  256Mi
+    Requests:
+      cpu:      100m
+      memory:   128Mi
+    Liveness:   http-get http://:http/health delay=0s timeout=3s period=10s #success=1 #failure=3
+    Readiness:  http-get http://:http/ready delay=0s timeout=3s period=5s #success=1 #failure=2
+    Startup:    http-get http://:http/health delay=0s timeout=1s period=3s #success=1 #failure=30
+    Environment:
+      PORT:                     8001
+      LOG_LEVEL:                info
+      DB_HOST:                  postgres-service
+      DB_PORT:                  5432
+      DB_NAME:                  <set to the key 'POSTGRES_DB' in secret 'postgres-secret'>        Optional: false
+      DB_USER:                  <set to the key 'POSTGRES_USER' in secret 'postgres-secret'>      Optional: false
+      DB_PASSWORD:              <set to the key 'POSTGRES_PASSWORD' in secret 'postgres-secret'>  Optional: false
+    Mounts:                     <none>
+  Volumes:                      <none>
+  Topology Spread Constraints:  kubernetes.io/hostname:ScheduleAnyway when max skew 1 is exceeded for selector app=catalogue-service
+  Node-Selectors:               <none>
+  Tolerations:                  <none>
+Conditions:
+  Type           Status  Reason
+  ----           ------  ------
+  Progressing    True    NewReplicaSetAvailable
+  Available      True    MinimumReplicasAvailable
+OldReplicaSets:  catalogue-service-748c76b445 (0/0 replicas created), catalogue-service-66ff6c978 (0/0 replicas created), catalogue-service-c4c8dc599 (0/0 replicas created), catalogue-service-6f5dd885c (0/0 replicas created), catalogue-service-6944d6578d (0/0 replicas created), catalogue-service-99cb5cf9b (0/0 replicas created), catalogue-service-69fc78cd98 (0/0 replicas created), catalogue-service-d44856d95 (0/0 replicas created)
+NewReplicaSet:   catalogue-service-7b4dcd7f75 (2/2 replicas created)
+Events:          <none>
+NAME                                 READY   STATUS    RESTARTS   AGE    IP             NODE                              NOMINATED NODE   READINESS GATES
+catalogue-service-7b4dcd7f75-j7lwx   1/1     Running   0          132m   10.244.1.79    aks-pool8gb-10257072-vmss00000d   <none>           <none>
+catalogue-service-7b4dcd7f75-vglmc   1/1     Running   0          10h    10.244.0.198   aks-pool8gb-10257072-vmss00000c   <none>           <none>

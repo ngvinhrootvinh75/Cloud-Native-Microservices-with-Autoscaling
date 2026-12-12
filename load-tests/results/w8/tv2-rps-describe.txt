@@ -1,0 +1,26 @@
+Name:                                  catalogue-service-hpa-rps
+Namespace:                             default
+Labels:                                <none>
+Annotations:                           <none>
+CreationTimestamp:                     Sat, 12 Dec 2026 14:20:36 +0700
+Reference:                             Deployment/catalogue-service
+Metrics:                               ( current / target )
+  "http_requests_per_second" on pods:  0 / 30
+Min replicas:                          2
+Max replicas:                          10
+Deployment pods:                       2 current / 2 desired
+Conditions:
+  Type            Status  Reason               Message
+  ----            ------  ------               -------
+  AbleToScale     True    ScaleDownStabilized  recent recommendations were higher than current one, applying the highest recent recommendation
+  ScalingActive   True    ValidMetricFound     the HPA was able to successfully calculate a replica count from pods metric http_requests_per_second
+  ScalingLimited  True    TooFewReplicas       the desired replica count is less than the minimum replica count
+Events:
+  Type    Reason             Age    From                       Message
+  ----    ------             ----   ----                       -------
+  Normal  SuccessfulRescale  15m    horizontal-pod-autoscaler  New size: 3; reason: pods metric http_requests_per_second above target
+  Normal  SuccessfulRescale  15m    horizontal-pod-autoscaler  New size: 4; reason: pods metric http_requests_per_second above target
+  Normal  SuccessfulRescale  15m    horizontal-pod-autoscaler  New size: 5; reason: pods metric http_requests_per_second above target
+  Normal  SuccessfulRescale  5m29s  horizontal-pod-autoscaler  New size: 4; reason: All metrics below target
+  Normal  SuccessfulRescale  4m59s  horizontal-pod-autoscaler  New size: 3; reason: All metrics below target
+  Normal  SuccessfulRescale  3m43s  horizontal-pod-autoscaler  New size: 2; reason: All metrics below target

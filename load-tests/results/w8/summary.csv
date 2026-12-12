@@ -1,0 +1,4 @@
+mode,spike_start_utc,base_rate,spike_rate,baseline_pods,peak_pods,peak_desired,max_pending,detect_s,first_ready_s,full_scale_s,scale_down_s,p95_baseline_ms,p95_peak_ms,p95_peak_s,p95_recover_s,k6_p95_ms,k6_p99_ms,k6_max_ms,failed_pct,dropped,err_peak_pct,rps_peak,cpu_peak_m,requests
+nohpa,2026-12-12T06:17:44Z,20,150,2.0,2.0,,0.0,,,,,9.22,9.68,194.09,194.09,,,103.13,0.0,0,,150.13,391.0,57850
+cpu,2026-12-12T06:55:37Z,20,150,2.0,6.0,6.0,2.0,57.67,57.67,122.67,389.67,9.08,9.72,314.67,314.67,,,37.71,0.0,0,,150.04,466.0,57849
+cpu,2026-12-12T07:30:40Z,20,150,2.0,5.0,5.0,1.0,68.97,68.97,108.97,476.97,9.04,9.56,119.97,119.97,,,62.77,0.0,0,,150.22,542.0,57849

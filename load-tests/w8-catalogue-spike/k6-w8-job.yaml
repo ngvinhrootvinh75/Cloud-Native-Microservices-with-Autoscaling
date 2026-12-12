@@ -1,0 +1,54 @@
+# Job k6 cho W8 (Spike Load, chạy TRONG cụm, gọi thẳng catalogue-service). Script lấy từ ConfigMap `k6-w8-script`.
+# Chạy lại: kubectl delete job k6-w8-spike rồi apply lại (Job không tự chạy lại).
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: k6-w8-spike
+  namespace: default
+  labels:
+    app: k6-w8-spike
+spec:
+  backoffLimit: 0
+  ttlSecondsAfterFinished: 7200
+  template:
+    metadata:
+      labels:
+        app: k6-w8-spike
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: k6
+          image: grafana/k6:0.49.0
+          args: ["run", "/scripts/spike-test.js"]
+          env:
+            - name: BASE_URL
+              value: "http://catalogue-service:8001"
+            - name: QUERY
+              value: "?limit=20"
+            - name: BASE_RATE
+              value: "20"
+            - name: SPIKE_RATE
+              value: "150"
+            - name: BASE_DUR
+              value: "2m"
+            - name: SPIKE_RAMP
+              value: "5s"
+            - name: SPIKE_HOLD
+              value: "5m"
+            - name: RECOVERY
+              value: "8m"
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi
+            limits:
+              cpu: 700m
+              memory: 384Mi
+          volumeMounts:
+            - name: script
+              mountPath: /scripts
+              readOnly: true
+      volumes:
+        - name: script
+          configMap:
+            name: k6-w8-script
