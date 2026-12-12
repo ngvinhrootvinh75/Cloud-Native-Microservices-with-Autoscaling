@@ -39,7 +39,7 @@ spec:
 
       containers:
         - name: api-service
-          image: thanhfelix/nt533-api-service:v1.0.0
+          image: thanhfelix/nt533-api-service:v1.0.2
           imagePullPolicy: IfNotPresent
 
           ports:

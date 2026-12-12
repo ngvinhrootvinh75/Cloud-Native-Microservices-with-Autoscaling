@@ -48,7 +48,7 @@ spec:
              app: catalogue-service
       containers:
         - name: catalogue-service
-          image: thanhfelix/nt533-catalogue-service:v1.0.0
+          image: thanhfelix/nt533-catalogue-service:v1.0.2
           imagePullPolicy: IfNotPresent
           lifecycle:
             preStop:
