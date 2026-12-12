@@ -1,4 +1,4 @@
-﻿# Kết quả Kiểm thử Tải Duy Trì (Sustained Load) & Bảng Tối Ưu – Tuần 8 (TV3)
+﻿# Kết quả Kiểm thử Tải Duy Trì (Sustained Load) & Bảng Tối Ưu – Tuần 8 
 
 ## 1. Tóm tắt kết quả thực nghiệm (2 Worker Nodes AKS)
 - **Run 1 (`150 RPS`, `15 phút`):** Hệ thống chịu tải ổn định, `0%` lỗi HTTP, `P95 = 45.7ms`.
