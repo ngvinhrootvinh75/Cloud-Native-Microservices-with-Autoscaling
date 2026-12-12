@@ -1,0 +1,33 @@
+# W7-TV4: HPA của api-service CHỈ theo RPS mỗi Pod (custom metric http_requests_per_second từ Prometheus Adapter).
+# Cùng kiểu với k8s/catalogue-hpa-rps.yaml của TV2. Dùng làm "Custom HPA" cho so sánh ở W8.
+#
+# CHỈ ĐƯỢC CÓ MỘT HPA CHO MỖI DEPLOYMENT. File này thay cho k8s/hpa.yaml, không chạy song song:
+#   kubectl delete hpa api-service-hpa              # tắt HPA của hpa.yaml
+#   kubectl apply -f k8s/api-hpa-rps.yaml           # bật HPA theo RPS
+# Quay lại:
+#   kubectl delete hpa api-service-hpa-rps
+#   kubectl apply -f k8s/hpa.yaml
+# (Xóa HPA không làm đổi số Pod đang chạy.)
+#
+# Ngưỡng 10: test W7-TV4 (60 req/s) đo được 21 RPS/Pod thì CPU 120%, nên API chạm 70% CPU ở khoảng 12 RPS/Pod.
+# Đặt 10 để HPA tăng Pod trước khi CPU quá tải. maxReplicas 10 theo phân tích DB của TV3.
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: api-service-hpa-rps
+  namespace: default
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: api-service
+  minReplicas: 2
+  maxReplicas: 10
+  metrics:
+    - type: Pods
+      pods:
+        metric:
+          name: http_requests_per_second
+        target:
+          type: AverageValue
+          averageValue: "10"
