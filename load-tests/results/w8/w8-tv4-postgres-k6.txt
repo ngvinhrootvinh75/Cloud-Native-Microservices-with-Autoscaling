@@ -1,0 +1,1569 @@
+
+          /\      |‾‾| /‾‾/   /‾‾/   
+     /\  /  \     |  |/  /   /  /    
+    /  \/    \    |     (   /   ‾‾\  
+   /          \   |  |\  \ |  (‾)  | 
+  / __________ \  |__| \__\ \_____/ .io
+
+     execution: local
+        script: /scripts/failure-test.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 200 max VUs, 5m30s max duration (incl. graceful stop):
+              * steady: 20.00 iterations/s for 5m0s (maxVUs: 50-200, gracefulStop: 30s)
+
+time="2026-12-12T10:13:38Z" level=info msg="W8_FAILURE_START 2026-12-12T10:13:38.151Z RATE=20 DURATION=5m" source=console
+
+running (0m01.0s), 000/050 VUs, 20 complete and 0 interrupted iterations
+steady   [   0% ] 000/050 VUs  0m01.0s/5m0s  20.00 iters/s
+
+running (0m02.0s), 000/050 VUs, 40 complete and 0 interrupted iterations
+steady   [   1% ] 000/050 VUs  0m02.0s/5m0s  20.00 iters/s
+
+running (0m03.0s), 000/050 VUs, 60 complete and 0 interrupted iterations
+steady   [   1% ] 000/050 VUs  0m03.0s/5m0s  20.00 iters/s
+
+running (0m04.0s), 000/050 VUs, 80 complete and 0 interrupted iterations
+steady   [   1% ] 000/050 VUs  0m04.0s/5m0s  20.00 iters/s
+
+running (0m05.0s), 000/050 VUs, 100 complete and 0 interrupted iterations
+steady   [   2% ] 000/050 VUs  0m05.0s/5m0s  20.00 iters/s
+
+running (0m06.0s), 000/050 VUs, 120 complete and 0 interrupted iterations
+steady   [   2% ] 000/050 VUs  0m06.0s/5m0s  20.00 iters/s
+
+running (0m07.0s), 000/050 VUs, 140 complete and 0 interrupted iterations
+steady   [   2% ] 000/050 VUs  0m07.0s/5m0s  20.00 iters/s
+
+running (0m08.0s), 000/050 VUs, 160 complete and 0 interrupted iterations
+steady   [   3% ] 000/050 VUs  0m08.0s/5m0s  20.00 iters/s
+
+running (0m09.0s), 000/050 VUs, 180 complete and 0 interrupted iterations
+steady   [   3% ] 000/050 VUs  0m09.0s/5m0s  20.00 iters/s
+
+running (0m10.0s), 000/050 VUs, 200 complete and 0 interrupted iterations
+steady   [   3% ] 000/050 VUs  0m10.0s/5m0s  20.00 iters/s
+
+running (0m11.0s), 000/050 VUs, 220 complete and 0 interrupted iterations
+steady   [   4% ] 000/050 VUs  0m11.0s/5m0s  20.00 iters/s
+
+running (0m12.0s), 000/050 VUs, 240 complete and 0 interrupted iterations
+steady   [   4% ] 000/050 VUs  0m12.0s/5m0s  20.00 iters/s
+
+running (0m13.0s), 000/050 VUs, 260 complete and 0 interrupted iterations
+steady   [   4% ] 000/050 VUs  0m13.0s/5m0s  20.00 iters/s
+
+running (0m14.0s), 000/050 VUs, 280 complete and 0 interrupted iterations
+steady   [   5% ] 000/050 VUs  0m14.0s/5m0s  20.00 iters/s
+
+running (0m15.0s), 000/050 VUs, 300 complete and 0 interrupted iterations
+steady   [   5% ] 000/050 VUs  0m15.0s/5m0s  20.00 iters/s
+
+running (0m16.0s), 000/050 VUs, 320 complete and 0 interrupted iterations
+steady   [   5% ] 000/050 VUs  0m16.0s/5m0s  20.00 iters/s
+
+running (0m17.0s), 000/050 VUs, 340 complete and 0 interrupted iterations
+steady   [   6% ] 000/050 VUs  0m17.0s/5m0s  20.00 iters/s
+
+running (0m18.0s), 000/050 VUs, 360 complete and 0 interrupted iterations
+steady   [   6% ] 000/050 VUs  0m18.0s/5m0s  20.00 iters/s
+
+running (0m19.0s), 000/050 VUs, 380 complete and 0 interrupted iterations
+steady   [   6% ] 000/050 VUs  0m19.0s/5m0s  20.00 iters/s
+
+running (0m20.0s), 000/050 VUs, 400 complete and 0 interrupted iterations
+steady   [   7% ] 000/050 VUs  0m20.0s/5m0s  20.00 iters/s
+
+running (0m21.0s), 000/050 VUs, 420 complete and 0 interrupted iterations
+steady   [   7% ] 000/050 VUs  0m21.0s/5m0s  20.00 iters/s
+
+running (0m22.0s), 000/050 VUs, 440 complete and 0 interrupted iterations
+steady   [   7% ] 000/050 VUs  0m22.0s/5m0s  20.00 iters/s
+
+running (0m23.0s), 000/050 VUs, 460 complete and 0 interrupted iterations
+steady   [   8% ] 000/050 VUs  0m23.0s/5m0s  20.00 iters/s
+
+running (0m24.0s), 000/050 VUs, 480 complete and 0 interrupted iterations
+steady   [   8% ] 000/050 VUs  0m24.0s/5m0s  20.00 iters/s
+
+running (0m25.0s), 000/050 VUs, 500 complete and 0 interrupted iterations
+steady   [   8% ] 000/050 VUs  0m25.0s/5m0s  20.00 iters/s
+
+running (0m26.0s), 000/050 VUs, 520 complete and 0 interrupted iterations
+steady   [   9% ] 000/050 VUs  0m26.0s/5m0s  20.00 iters/s
+
+running (0m27.0s), 000/050 VUs, 540 complete and 0 interrupted iterations
+steady   [   9% ] 000/050 VUs  0m27.0s/5m0s  20.00 iters/s
+
+running (0m28.0s), 000/050 VUs, 560 complete and 0 interrupted iterations
+steady   [   9% ] 000/050 VUs  0m28.0s/5m0s  20.00 iters/s
+
+running (0m29.0s), 000/050 VUs, 580 complete and 0 interrupted iterations
+steady   [  10% ] 000/050 VUs  0m29.0s/5m0s  20.00 iters/s
+
+running (0m30.0s), 000/050 VUs, 600 complete and 0 interrupted iterations
+steady   [  10% ] 000/050 VUs  0m30.0s/5m0s  20.00 iters/s
+
+running (0m31.0s), 000/050 VUs, 620 complete and 0 interrupted iterations
+steady   [  10% ] 000/050 VUs  0m31.0s/5m0s  20.00 iters/s
+
+running (0m32.0s), 000/050 VUs, 640 complete and 0 interrupted iterations
+steady   [  11% ] 000/050 VUs  0m32.0s/5m0s  20.00 iters/s
+
+running (0m33.0s), 000/050 VUs, 660 complete and 0 interrupted iterations
+steady   [  11% ] 000/050 VUs  0m33.0s/5m0s  20.00 iters/s
+
+running (0m34.0s), 000/050 VUs, 680 complete and 0 interrupted iterations
+steady   [  11% ] 000/050 VUs  0m34.0s/5m0s  20.00 iters/s
+
+running (0m35.0s), 000/050 VUs, 700 complete and 0 interrupted iterations
+steady   [  12% ] 000/050 VUs  0m35.0s/5m0s  20.00 iters/s
+
+running (0m36.0s), 000/050 VUs, 720 complete and 0 interrupted iterations
+steady   [  12% ] 000/050 VUs  0m36.0s/5m0s  20.00 iters/s
+
+running (0m37.0s), 000/050 VUs, 740 complete and 0 interrupted iterations
+steady   [  12% ] 000/050 VUs  0m37.0s/5m0s  20.00 iters/s
+
+running (0m38.0s), 000/050 VUs, 760 complete and 0 interrupted iterations
+steady   [  13% ] 000/050 VUs  0m38.0s/5m0s  20.00 iters/s
+
+running (0m39.0s), 000/050 VUs, 780 complete and 0 interrupted iterations
+steady   [  13% ] 000/050 VUs  0m39.0s/5m0s  20.00 iters/s
+
+running (0m40.0s), 000/050 VUs, 800 complete and 0 interrupted iterations
+steady   [  13% ] 000/050 VUs  0m40.0s/5m0s  20.00 iters/s
+
+running (0m41.0s), 000/050 VUs, 820 complete and 0 interrupted iterations
+steady   [  14% ] 000/050 VUs  0m41.0s/5m0s  20.00 iters/s
+
+running (0m42.0s), 000/050 VUs, 840 complete and 0 interrupted iterations
+steady   [  14% ] 000/050 VUs  0m42.0s/5m0s  20.00 iters/s
+
+running (0m43.0s), 000/050 VUs, 860 complete and 0 interrupted iterations
+steady   [  14% ] 000/050 VUs  0m43.0s/5m0s  20.00 iters/s
+
+running (0m44.0s), 000/050 VUs, 880 complete and 0 interrupted iterations
+steady   [  15% ] 000/050 VUs  0m44.0s/5m0s  20.00 iters/s
+
+running (0m45.0s), 000/050 VUs, 900 complete and 0 interrupted iterations
+steady   [  15% ] 000/050 VUs  0m45.0s/5m0s  20.00 iters/s
+
+running (0m46.0s), 000/050 VUs, 920 complete and 0 interrupted iterations
+steady   [  15% ] 000/050 VUs  0m46.0s/5m0s  20.00 iters/s
+
+running (0m47.0s), 000/050 VUs, 940 complete and 0 interrupted iterations
+steady   [  16% ] 000/050 VUs  0m47.0s/5m0s  20.00 iters/s
+
+running (0m48.0s), 000/050 VUs, 960 complete and 0 interrupted iterations
+steady   [  16% ] 000/050 VUs  0m48.0s/5m0s  20.00 iters/s
+
+running (0m49.0s), 000/050 VUs, 980 complete and 0 interrupted iterations
+steady   [  16% ] 000/050 VUs  0m49.0s/5m0s  20.00 iters/s
+
+running (0m50.0s), 000/050 VUs, 1000 complete and 0 interrupted iterations
+steady   [  17% ] 000/050 VUs  0m50.0s/5m0s  20.00 iters/s
+
+running (0m51.0s), 000/050 VUs, 1020 complete and 0 interrupted iterations
+steady   [  17% ] 000/050 VUs  0m51.0s/5m0s  20.00 iters/s
+
+running (0m52.0s), 000/050 VUs, 1040 complete and 0 interrupted iterations
+steady   [  17% ] 000/050 VUs  0m52.0s/5m0s  20.00 iters/s
+
+running (0m53.0s), 000/050 VUs, 1060 complete and 0 interrupted iterations
+steady   [  18% ] 000/050 VUs  0m53.0s/5m0s  20.00 iters/s
+
+running (0m54.0s), 000/050 VUs, 1080 complete and 0 interrupted iterations
+steady   [  18% ] 000/050 VUs  0m54.0s/5m0s  20.00 iters/s
+
+running (0m55.0s), 000/050 VUs, 1100 complete and 0 interrupted iterations
+steady   [  18% ] 000/050 VUs  0m55.0s/5m0s  20.00 iters/s
+
+running (0m56.0s), 000/050 VUs, 1120 complete and 0 interrupted iterations
+steady   [  19% ] 000/050 VUs  0m56.0s/5m0s  20.00 iters/s
+
+running (0m57.0s), 000/050 VUs, 1140 complete and 0 interrupted iterations
+steady   [  19% ] 000/050 VUs  0m57.0s/5m0s  20.00 iters/s
+
+running (0m58.0s), 000/050 VUs, 1160 complete and 0 interrupted iterations
+steady   [  19% ] 000/050 VUs  0m58.0s/5m0s  20.00 iters/s
+
+running (0m59.0s), 000/050 VUs, 1180 complete and 0 interrupted iterations
+steady   [  20% ] 000/050 VUs  0m59.0s/5m0s  20.00 iters/s
+
+running (1m00.0s), 000/050 VUs, 1200 complete and 0 interrupted iterations
+steady   [  20% ] 000/050 VUs  1m00.0s/5m0s  20.00 iters/s
+
+running (1m01.0s), 000/050 VUs, 1220 complete and 0 interrupted iterations
+steady   [  20% ] 000/050 VUs  1m01.0s/5m0s  20.00 iters/s
+
+running (1m02.0s), 000/050 VUs, 1240 complete and 0 interrupted iterations
+steady   [  21% ] 000/050 VUs  1m02.0s/5m0s  20.00 iters/s
+
+running (1m03.0s), 000/050 VUs, 1260 complete and 0 interrupted iterations
+steady   [  21% ] 000/050 VUs  1m03.0s/5m0s  20.00 iters/s
+
+running (1m04.0s), 000/050 VUs, 1280 complete and 0 interrupted iterations
+steady   [  21% ] 000/050 VUs  1m04.0s/5m0s  20.00 iters/s
+
+running (1m05.0s), 000/050 VUs, 1300 complete and 0 interrupted iterations
+steady   [  22% ] 000/050 VUs  1m05.0s/5m0s  20.00 iters/s
+
+running (1m06.0s), 000/050 VUs, 1320 complete and 0 interrupted iterations
+steady   [  22% ] 000/050 VUs  1m06.0s/5m0s  20.00 iters/s
+
+running (1m07.0s), 000/050 VUs, 1340 complete and 0 interrupted iterations
+steady   [  22% ] 000/050 VUs  1m07.0s/5m0s  20.00 iters/s
+
+running (1m08.0s), 000/050 VUs, 1360 complete and 0 interrupted iterations
+steady   [  23% ] 000/050 VUs  1m08.0s/5m0s  20.00 iters/s
+
+running (1m09.0s), 000/050 VUs, 1380 complete and 0 interrupted iterations
+steady   [  23% ] 000/050 VUs  1m09.0s/5m0s  20.00 iters/s
+
+running (1m10.0s), 000/050 VUs, 1400 complete and 0 interrupted iterations
+steady   [  23% ] 000/050 VUs  1m10.0s/5m0s  20.00 iters/s
+
+running (1m11.0s), 000/050 VUs, 1420 complete and 0 interrupted iterations
+steady   [  24% ] 000/050 VUs  1m11.0s/5m0s  20.00 iters/s
+
+running (1m12.0s), 000/050 VUs, 1440 complete and 0 interrupted iterations
+steady   [  24% ] 000/050 VUs  1m12.0s/5m0s  20.00 iters/s
+
+running (1m13.0s), 000/050 VUs, 1460 complete and 0 interrupted iterations
+steady   [  24% ] 000/050 VUs  1m13.0s/5m0s  20.00 iters/s
+
+running (1m14.0s), 000/050 VUs, 1480 complete and 0 interrupted iterations
+steady   [  25% ] 000/050 VUs  1m14.0s/5m0s  20.00 iters/s
+
+running (1m15.0s), 000/050 VUs, 1500 complete and 0 interrupted iterations
+steady   [  25% ] 000/050 VUs  1m15.0s/5m0s  20.00 iters/s
+
+running (1m16.0s), 000/050 VUs, 1520 complete and 0 interrupted iterations
+steady   [  25% ] 000/050 VUs  1m16.0s/5m0s  20.00 iters/s
+
+running (1m17.0s), 000/050 VUs, 1540 complete and 0 interrupted iterations
+steady   [  26% ] 000/050 VUs  1m17.0s/5m0s  20.00 iters/s
+
+running (1m18.0s), 000/050 VUs, 1560 complete and 0 interrupted iterations
+steady   [  26% ] 000/050 VUs  1m18.0s/5m0s  20.00 iters/s
+
+running (1m19.0s), 000/050 VUs, 1580 complete and 0 interrupted iterations
+steady   [  26% ] 000/050 VUs  1m19.0s/5m0s  20.00 iters/s
+
+running (1m20.0s), 000/050 VUs, 1600 complete and 0 interrupted iterations
+steady   [  27% ] 000/050 VUs  1m20.0s/5m0s  20.00 iters/s
+
+running (1m21.0s), 000/050 VUs, 1620 complete and 0 interrupted iterations
+steady   [  27% ] 000/050 VUs  1m21.0s/5m0s  20.00 iters/s
+
+running (1m22.0s), 000/050 VUs, 1640 complete and 0 interrupted iterations
+steady   [  27% ] 000/050 VUs  1m22.0s/5m0s  20.00 iters/s
+
+running (1m23.0s), 000/050 VUs, 1660 complete and 0 interrupted iterations
+steady   [  28% ] 000/050 VUs  1m23.0s/5m0s  20.00 iters/s
+
+running (1m24.0s), 000/050 VUs, 1680 complete and 0 interrupted iterations
+steady   [  28% ] 000/050 VUs  1m24.0s/5m0s  20.00 iters/s
+
+running (1m25.0s), 000/050 VUs, 1700 complete and 0 interrupted iterations
+steady   [  28% ] 000/050 VUs  1m25.0s/5m0s  20.00 iters/s
+
+running (1m26.0s), 000/050 VUs, 1720 complete and 0 interrupted iterations
+steady   [  29% ] 000/050 VUs  1m26.0s/5m0s  20.00 iters/s
+
+running (1m27.0s), 000/050 VUs, 1740 complete and 0 interrupted iterations
+steady   [  29% ] 000/050 VUs  1m27.0s/5m0s  20.00 iters/s
+
+running (1m28.0s), 000/050 VUs, 1760 complete and 0 interrupted iterations
+steady   [  29% ] 000/050 VUs  1m28.0s/5m0s  20.00 iters/s
+
+running (1m29.0s), 000/050 VUs, 1780 complete and 0 interrupted iterations
+steady   [  30% ] 000/050 VUs  1m29.0s/5m0s  20.00 iters/s
+
+running (1m30.0s), 000/050 VUs, 1800 complete and 0 interrupted iterations
+steady   [  30% ] 000/050 VUs  1m30.0s/5m0s  20.00 iters/s
+
+running (1m31.0s), 000/050 VUs, 1820 complete and 0 interrupted iterations
+steady   [  30% ] 000/050 VUs  1m31.0s/5m0s  20.00 iters/s
+
+running (1m32.0s), 000/050 VUs, 1840 complete and 0 interrupted iterations
+steady   [  31% ] 000/050 VUs  1m32.0s/5m0s  20.00 iters/s
+
+running (1m33.0s), 000/050 VUs, 1860 complete and 0 interrupted iterations
+steady   [  31% ] 000/050 VUs  1m33.0s/5m0s  20.00 iters/s
+
+running (1m34.0s), 000/050 VUs, 1880 complete and 0 interrupted iterations
+steady   [  31% ] 000/050 VUs  1m34.0s/5m0s  20.00 iters/s
+
+running (1m35.0s), 000/050 VUs, 1900 complete and 0 interrupted iterations
+steady   [  32% ] 000/050 VUs  1m35.0s/5m0s  20.00 iters/s
+
+running (1m36.0s), 000/050 VUs, 1920 complete and 0 interrupted iterations
+steady   [  32% ] 000/050 VUs  1m36.0s/5m0s  20.00 iters/s
+
+running (1m37.0s), 000/050 VUs, 1940 complete and 0 interrupted iterations
+steady   [  32% ] 000/050 VUs  1m37.0s/5m0s  20.00 iters/s
+
+running (1m38.0s), 000/050 VUs, 1960 complete and 0 interrupted iterations
+steady   [  33% ] 000/050 VUs  1m38.0s/5m0s  20.00 iters/s
+
+running (1m39.0s), 000/050 VUs, 1980 complete and 0 interrupted iterations
+steady   [  33% ] 000/050 VUs  1m39.0s/5m0s  20.00 iters/s
+
+running (1m40.0s), 000/050 VUs, 2000 complete and 0 interrupted iterations
+steady   [  33% ] 000/050 VUs  1m40.0s/5m0s  20.00 iters/s
+
+running (1m41.0s), 000/050 VUs, 2020 complete and 0 interrupted iterations
+steady   [  34% ] 000/050 VUs  1m41.0s/5m0s  20.00 iters/s
+
+running (1m42.0s), 000/050 VUs, 2040 complete and 0 interrupted iterations
+steady   [  34% ] 000/050 VUs  1m42.0s/5m0s  20.00 iters/s
+
+running (1m43.0s), 000/050 VUs, 2060 complete and 0 interrupted iterations
+steady   [  34% ] 000/050 VUs  1m43.0s/5m0s  20.00 iters/s
+
+running (1m44.0s), 000/050 VUs, 2080 complete and 0 interrupted iterations
+steady   [  35% ] 000/050 VUs  1m44.0s/5m0s  20.00 iters/s
+
+running (1m45.0s), 000/050 VUs, 2100 complete and 0 interrupted iterations
+steady   [  35% ] 000/050 VUs  1m45.0s/5m0s  20.00 iters/s
+
+running (1m46.0s), 000/050 VUs, 2120 complete and 0 interrupted iterations
+steady   [  35% ] 000/050 VUs  1m46.0s/5m0s  20.00 iters/s
+
+running (1m47.0s), 000/050 VUs, 2140 complete and 0 interrupted iterations
+steady   [  36% ] 000/050 VUs  1m47.0s/5m0s  20.00 iters/s
+
+running (1m48.0s), 000/050 VUs, 2160 complete and 0 interrupted iterations
+steady   [  36% ] 000/050 VUs  1m48.0s/5m0s  20.00 iters/s
+
+running (1m49.0s), 000/050 VUs, 2180 complete and 0 interrupted iterations
+steady   [  36% ] 000/050 VUs  1m49.0s/5m0s  20.00 iters/s
+
+running (1m50.0s), 000/050 VUs, 2200 complete and 0 interrupted iterations
+steady   [  37% ] 000/050 VUs  1m50.0s/5m0s  20.00 iters/s
+
+running (1m51.0s), 000/050 VUs, 2220 complete and 0 interrupted iterations
+steady   [  37% ] 000/050 VUs  1m51.0s/5m0s  20.00 iters/s
+
+running (1m52.0s), 000/050 VUs, 2240 complete and 0 interrupted iterations
+steady   [  37% ] 000/050 VUs  1m52.0s/5m0s  20.00 iters/s
+
+running (1m53.0s), 000/050 VUs, 2260 complete and 0 interrupted iterations
+steady   [  38% ] 000/050 VUs  1m53.0s/5m0s  20.00 iters/s
+
+running (1m54.0s), 000/050 VUs, 2280 complete and 0 interrupted iterations
+steady   [  38% ] 000/050 VUs  1m54.0s/5m0s  20.00 iters/s
+
+running (1m55.0s), 000/050 VUs, 2300 complete and 0 interrupted iterations
+steady   [  38% ] 000/050 VUs  1m55.0s/5m0s  20.00 iters/s
+
+running (1m56.0s), 000/050 VUs, 2320 complete and 0 interrupted iterations
+steady   [  39% ] 000/050 VUs  1m56.0s/5m0s  20.00 iters/s
+
+running (1m57.0s), 000/050 VUs, 2340 complete and 0 interrupted iterations
+steady   [  39% ] 000/050 VUs  1m57.0s/5m0s  20.00 iters/s
+
+running (1m58.0s), 000/050 VUs, 2360 complete and 0 interrupted iterations
+steady   [  39% ] 000/050 VUs  1m58.0s/5m0s  20.00 iters/s
+
+running (1m59.0s), 000/050 VUs, 2380 complete and 0 interrupted iterations
+steady   [  40% ] 000/050 VUs  1m59.0s/5m0s  20.00 iters/s
+
+running (2m00.0s), 000/050 VUs, 2400 complete and 0 interrupted iterations
+steady   [  40% ] 000/050 VUs  2m00.0s/5m0s  20.00 iters/s
+
+running (2m01.0s), 000/050 VUs, 2420 complete and 0 interrupted iterations
+steady   [  40% ] 000/050 VUs  2m01.0s/5m0s  20.00 iters/s
+
+running (2m02.0s), 000/050 VUs, 2440 complete and 0 interrupted iterations
+steady   [  41% ] 000/050 VUs  2m02.0s/5m0s  20.00 iters/s
+
+running (2m03.0s), 000/050 VUs, 2460 complete and 0 interrupted iterations
+steady   [  41% ] 000/050 VUs  2m03.0s/5m0s  20.00 iters/s
+
+running (2m04.0s), 000/050 VUs, 2480 complete and 0 interrupted iterations
+steady   [  41% ] 000/050 VUs  2m04.0s/5m0s  20.00 iters/s
+
+running (2m05.0s), 000/050 VUs, 2500 complete and 0 interrupted iterations
+steady   [  42% ] 000/050 VUs  2m05.0s/5m0s  20.00 iters/s
+
+running (2m06.0s), 000/050 VUs, 2520 complete and 0 interrupted iterations
+steady   [  42% ] 000/050 VUs  2m06.0s/5m0s  20.00 iters/s
+
+running (2m07.0s), 000/050 VUs, 2540 complete and 0 interrupted iterations
+steady   [  42% ] 000/050 VUs  2m07.0s/5m0s  20.00 iters/s
+
+running (2m08.0s), 000/050 VUs, 2560 complete and 0 interrupted iterations
+steady   [  43% ] 000/050 VUs  2m08.0s/5m0s  20.00 iters/s
+
+running (2m09.0s), 000/050 VUs, 2580 complete and 0 interrupted iterations
+steady   [  43% ] 000/050 VUs  2m09.0s/5m0s  20.00 iters/s
+
+running (2m10.0s), 000/050 VUs, 2600 complete and 0 interrupted iterations
+steady   [  43% ] 000/050 VUs  2m10.0s/5m0s  20.00 iters/s
+
+running (2m11.0s), 000/050 VUs, 2620 complete and 0 interrupted iterations
+steady   [  44% ] 000/050 VUs  2m11.0s/5m0s  20.00 iters/s
+
+running (2m12.0s), 000/050 VUs, 2640 complete and 0 interrupted iterations
+steady   [  44% ] 000/050 VUs  2m12.0s/5m0s  20.00 iters/s
+
+running (2m13.0s), 000/050 VUs, 2660 complete and 0 interrupted iterations
+steady   [  44% ] 000/050 VUs  2m13.0s/5m0s  20.00 iters/s
+
+running (2m14.0s), 000/050 VUs, 2680 complete and 0 interrupted iterations
+steady   [  45% ] 000/050 VUs  2m14.0s/5m0s  20.00 iters/s
+
+running (2m15.0s), 000/050 VUs, 2700 complete and 0 interrupted iterations
+steady   [  45% ] 000/050 VUs  2m15.0s/5m0s  20.00 iters/s
+
+running (2m16.0s), 000/050 VUs, 2720 complete and 0 interrupted iterations
+steady   [  45% ] 000/050 VUs  2m16.0s/5m0s  20.00 iters/s
+
+running (2m17.0s), 000/050 VUs, 2740 complete and 0 interrupted iterations
+steady   [  46% ] 000/050 VUs  2m17.0s/5m0s  20.00 iters/s
+
+running (2m18.0s), 000/050 VUs, 2760 complete and 0 interrupted iterations
+steady   [  46% ] 000/050 VUs  2m18.0s/5m0s  20.00 iters/s
+
+running (2m19.0s), 000/050 VUs, 2780 complete and 0 interrupted iterations
+steady   [  46% ] 000/050 VUs  2m19.0s/5m0s  20.00 iters/s
+
+running (2m20.0s), 000/050 VUs, 2800 complete and 0 interrupted iterations
+steady   [  47% ] 000/050 VUs  2m20.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:15:58Z" level=info msg="FAIL 2026-12-12T10:15:58.292Z status=502" source=console
+time="2026-12-12T10:15:58Z" level=info msg="FAIL 2026-12-12T10:15:58.319Z status=502" source=console
+
+running (2m21.0s), 016/050 VUs, 2804 complete and 0 interrupted iterations
+steady   [  47% ] 016/050 VUs  2m21.0s/5m0s  20.00 iters/s
+
+running (2m22.0s), 036/050 VUs, 2804 complete and 0 interrupted iterations
+steady   [  47% ] 036/050 VUs  2m22.0s/5m0s  20.00 iters/s
+
+running (2m23.0s), 053/053 VUs, 2804 complete and 0 interrupted iterations
+steady   [  48% ] 053/053 VUs  2m23.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:16:01Z" level=info msg="FAIL 2026-12-12T10:16:01.360Z status=504" source=console
+time="2026-12-12T10:16:01Z" level=info msg="FAIL 2026-12-12T10:16:01.409Z status=504" source=console
+time="2026-12-12T10:16:01Z" level=info msg="FAIL 2026-12-12T10:16:01.461Z status=504" source=console
+time="2026-12-12T10:16:01Z" level=info msg="FAIL 2026-12-12T10:16:01.514Z status=504" source=console
+time="2026-12-12T10:16:01Z" level=info msg="FAIL 2026-12-12T10:16:01.566Z status=504" source=console
+time="2026-12-12T10:16:01Z" level=info msg="FAIL 2026-12-12T10:16:01.610Z status=504" source=console
+time="2026-12-12T10:16:01Z" level=info msg="FAIL 2026-12-12T10:16:01.659Z status=504" source=console
+time="2026-12-12T10:16:01Z" level=info msg="FAIL 2026-12-12T10:16:01.710Z status=504" source=console
+time="2026-12-12T10:16:01Z" level=info msg="FAIL 2026-12-12T10:16:01.765Z status=504" source=console
+time="2026-12-12T10:16:01Z" level=info msg="FAIL 2026-12-12T10:16:01.810Z status=504" source=console
+time="2026-12-12T10:16:01Z" level=info msg="FAIL 2026-12-12T10:16:01.862Z status=504" source=console
+time="2026-12-12T10:16:01Z" level=info msg="FAIL 2026-12-12T10:16:01.912Z status=504" source=console
+time="2026-12-12T10:16:01Z" level=info msg="FAIL 2026-12-12T10:16:01.960Z status=504" source=console
+time="2026-12-12T10:16:02Z" level=info msg="FAIL 2026-12-12T10:16:02.009Z status=504" source=console
+time="2026-12-12T10:16:02Z" level=info msg="FAIL 2026-12-12T10:16:02.060Z status=504" source=console
+time="2026-12-12T10:16:02Z" level=info msg="FAIL 2026-12-12T10:16:02.110Z status=504" source=console
+
+running (2m24.0s), 054/056 VUs, 2820 complete and 0 interrupted iterations
+steady   [  48% ] 054/056 VUs  2m24.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:16:02Z" level=info msg="FAIL 2026-12-12T10:16:02.159Z status=504" source=console
+time="2026-12-12T10:16:02Z" level=info msg="FAIL 2026-12-12T10:16:02.209Z status=504" source=console
+time="2026-12-12T10:16:02Z" level=info msg="FAIL 2026-12-12T10:16:02.258Z status=504" source=console
+time="2026-12-12T10:16:02Z" level=info msg="FAIL 2026-12-12T10:16:02.308Z status=504" source=console
+time="2026-12-12T10:16:02Z" level=info msg="FAIL 2026-12-12T10:16:02.358Z status=504" source=console
+time="2026-12-12T10:16:02Z" level=info msg="FAIL 2026-12-12T10:16:02.413Z status=504" source=console
+time="2026-12-12T10:16:02Z" level=info msg="FAIL 2026-12-12T10:16:02.459Z status=504" source=console
+time="2026-12-12T10:16:02Z" level=info msg="FAIL 2026-12-12T10:16:02.510Z status=504" source=console
+time="2026-12-12T10:16:02Z" level=info msg="FAIL 2026-12-12T10:16:02.558Z status=504" source=console
+time="2026-12-12T10:16:02Z" level=info msg="FAIL 2026-12-12T10:16:02.609Z status=504" source=console
+time="2026-12-12T10:16:02Z" level=info msg="FAIL 2026-12-12T10:16:02.661Z status=504" source=console
+time="2026-12-12T10:16:02Z" level=info msg="FAIL 2026-12-12T10:16:02.709Z status=504" source=console
+time="2026-12-12T10:16:02Z" level=info msg="FAIL 2026-12-12T10:16:02.759Z status=504" source=console
+time="2026-12-12T10:16:02Z" level=info msg="FAIL 2026-12-12T10:16:02.814Z status=504" source=console
+time="2026-12-12T10:16:02Z" level=info msg="FAIL 2026-12-12T10:16:02.859Z status=504" source=console
+time="2026-12-12T10:16:02Z" level=info msg="FAIL 2026-12-12T10:16:02.909Z status=504" source=console
+time="2026-12-12T10:16:02Z" level=info msg="FAIL 2026-12-12T10:16:02.960Z status=504" source=console
+time="2026-12-12T10:16:03Z" level=info msg="FAIL 2026-12-12T10:16:03.009Z status=504" source=console
+time="2026-12-12T10:16:03Z" level=info msg="FAIL 2026-12-12T10:16:03.059Z status=504" source=console
+time="2026-12-12T10:16:03Z" level=info msg="FAIL 2026-12-12T10:16:03.109Z status=504" source=console
+
+running (2m25.0s), 054/056 VUs, 2840 complete and 0 interrupted iterations
+steady   [  48% ] 054/056 VUs  2m25.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:16:03Z" level=info msg="FAIL 2026-12-12T10:16:03.160Z status=504" source=console
+time="2026-12-12T10:16:03Z" level=info msg="FAIL 2026-12-12T10:16:03.211Z status=504" source=console
+time="2026-12-12T10:16:03Z" level=info msg="FAIL 2026-12-12T10:16:03.260Z status=504" source=console
+time="2026-12-12T10:16:03Z" level=info msg="FAIL 2026-12-12T10:16:03.309Z status=504" source=console
+time="2026-12-12T10:16:03Z" level=info msg="FAIL 2026-12-12T10:16:03.358Z status=504" source=console
+time="2026-12-12T10:16:03Z" level=info msg="FAIL 2026-12-12T10:16:03.410Z status=504" source=console
+time="2026-12-12T10:16:03Z" level=info msg="FAIL 2026-12-12T10:16:03.459Z status=504" source=console
+time="2026-12-12T10:16:03Z" level=info msg="FAIL 2026-12-12T10:16:03.509Z status=504" source=console
+time="2026-12-12T10:16:03Z" level=info msg="FAIL 2026-12-12T10:16:03.561Z status=504" source=console
+time="2026-12-12T10:16:03Z" level=info msg="FAIL 2026-12-12T10:16:03.609Z status=504" source=console
+time="2026-12-12T10:16:03Z" level=info msg="FAIL 2026-12-12T10:16:03.660Z status=504" source=console
+time="2026-12-12T10:16:03Z" level=info msg="FAIL 2026-12-12T10:16:03.709Z status=504" source=console
+time="2026-12-12T10:16:03Z" level=info msg="FAIL 2026-12-12T10:16:03.758Z status=504" source=console
+time="2026-12-12T10:16:03Z" level=info msg="FAIL 2026-12-12T10:16:03.813Z status=504" source=console
+time="2026-12-12T10:16:03Z" level=info msg="FAIL 2026-12-12T10:16:03.909Z status=504" source=console
+time="2026-12-12T10:16:04Z" level=info msg="FAIL 2026-12-12T10:16:04.010Z status=504" source=console
+time="2026-12-12T10:16:04Z" level=info msg="FAIL 2026-12-12T10:16:04.117Z status=504" source=console
+
+running (2m26.0s), 056/057 VUs, 2857 complete and 0 interrupted iterations
+steady   [  49% ] 056/057 VUs  2m26.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:16:04Z" level=info msg="FAIL 2026-12-12T10:16:04.211Z status=504" source=console
+time="2026-12-12T10:16:04Z" level=info msg="FAIL 2026-12-12T10:16:04.309Z status=504" source=console
+time="2026-12-12T10:16:04Z" level=info msg="FAIL 2026-12-12T10:16:04.411Z status=504" source=console
+time="2026-12-12T10:16:04Z" level=info msg="FAIL 2026-12-12T10:16:04.459Z status=504" source=console
+time="2026-12-12T10:16:04Z" level=info msg="FAIL 2026-12-12T10:16:04.519Z status=504" source=console
+time="2026-12-12T10:16:04Z" level=info msg="FAIL 2026-12-12T10:16:04.561Z status=504" source=console
+time="2026-12-12T10:16:04Z" level=info msg="FAIL 2026-12-12T10:16:04.614Z status=504" source=console
+time="2026-12-12T10:16:04Z" level=info msg="FAIL 2026-12-12T10:16:04.659Z status=504" source=console
+time="2026-12-12T10:16:04Z" level=info msg="FAIL 2026-12-12T10:16:04.711Z status=504" source=console
+time="2026-12-12T10:16:04Z" level=info msg="FAIL 2026-12-12T10:16:04.759Z status=504" source=console
+time="2026-12-12T10:16:04Z" level=info msg="FAIL 2026-12-12T10:16:04.812Z status=504" source=console
+time="2026-12-12T10:16:04Z" level=info msg="FAIL 2026-12-12T10:16:04.866Z status=504" source=console
+time="2026-12-12T10:16:04Z" level=info msg="FAIL 2026-12-12T10:16:04.909Z status=504" source=console
+time="2026-12-12T10:16:04Z" level=info msg="FAIL 2026-12-12T10:16:04.961Z status=504" source=console
+time="2026-12-12T10:16:05Z" level=info msg="FAIL 2026-12-12T10:16:05.012Z status=504" source=console
+time="2026-12-12T10:16:05Z" level=info msg="FAIL 2026-12-12T10:16:05.063Z status=504" source=console
+time="2026-12-12T10:16:05Z" level=info msg="FAIL 2026-12-12T10:16:05.109Z status=504" source=console
+
+running (2m27.0s), 057/059 VUs, 2874 complete and 0 interrupted iterations
+steady   [  49% ] 057/059 VUs  2m27.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:16:05Z" level=info msg="FAIL 2026-12-12T10:16:05.160Z status=504" source=console
+time="2026-12-12T10:16:05Z" level=info msg="FAIL 2026-12-12T10:16:05.211Z status=504" source=console
+time="2026-12-12T10:16:05Z" level=info msg="FAIL 2026-12-12T10:16:05.259Z status=504" source=console
+time="2026-12-12T10:16:05Z" level=info msg="FAIL 2026-12-12T10:16:05.308Z status=504" source=console
+time="2026-12-12T10:16:05Z" level=info msg="FAIL 2026-12-12T10:16:05.358Z status=504" source=console
+time="2026-12-12T10:16:05Z" level=info msg="FAIL 2026-12-12T10:16:05.423Z status=504" source=console
+time="2026-12-12T10:16:05Z" level=info msg="FAIL 2026-12-12T10:16:05.458Z status=504" source=console
+time="2026-12-12T10:16:05Z" level=info msg="FAIL 2026-12-12T10:16:05.512Z status=504" source=console
+time="2026-12-12T10:16:05Z" level=info msg="FAIL 2026-12-12T10:16:05.559Z status=504" source=console
+time="2026-12-12T10:16:05Z" level=info msg="FAIL 2026-12-12T10:16:05.609Z status=504" source=console
+time="2026-12-12T10:16:05Z" level=info msg="FAIL 2026-12-12T10:16:05.660Z status=504" source=console
+time="2026-12-12T10:16:05Z" level=info msg="FAIL 2026-12-12T10:16:05.710Z status=504" source=console
+time="2026-12-12T10:16:05Z" level=info msg="FAIL 2026-12-12T10:16:05.758Z status=504" source=console
+time="2026-12-12T10:16:05Z" level=info msg="FAIL 2026-12-12T10:16:05.815Z status=504" source=console
+time="2026-12-12T10:16:05Z" level=info msg="FAIL 2026-12-12T10:16:05.860Z status=504" source=console
+time="2026-12-12T10:16:05Z" level=info msg="FAIL 2026-12-12T10:16:05.909Z status=504" source=console
+time="2026-12-12T10:16:05Z" level=info msg="FAIL 2026-12-12T10:16:05.959Z status=504" source=console
+time="2026-12-12T10:16:06Z" level=info msg="FAIL 2026-12-12T10:16:06.010Z status=504" source=console
+time="2026-12-12T10:16:06Z" level=info msg="FAIL 2026-12-12T10:16:06.060Z status=504" source=console
+time="2026-12-12T10:16:06Z" level=info msg="FAIL 2026-12-12T10:16:06.116Z status=504" source=console
+
+running (2m28.0s), 057/059 VUs, 2894 complete and 0 interrupted iterations
+steady   [  49% ] 057/059 VUs  2m28.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:16:06Z" level=info msg="FAIL 2026-12-12T10:16:06.160Z status=504" source=console
+time="2026-12-12T10:16:06Z" level=info msg="FAIL 2026-12-12T10:16:06.209Z status=504" source=console
+time="2026-12-12T10:16:06Z" level=info msg="FAIL 2026-12-12T10:16:06.261Z status=504" source=console
+time="2026-12-12T10:16:06Z" level=info msg="FAIL 2026-12-12T10:16:06.312Z status=504" source=console
+time="2026-12-12T10:16:06Z" level=info msg="FAIL 2026-12-12T10:16:06.358Z status=504" source=console
+time="2026-12-12T10:16:06Z" level=info msg="FAIL 2026-12-12T10:16:06.409Z status=504" source=console
+time="2026-12-12T10:16:06Z" level=info msg="FAIL 2026-12-12T10:16:06.459Z status=504" source=console
+time="2026-12-12T10:16:06Z" level=info msg="FAIL 2026-12-12T10:16:06.510Z status=504" source=console
+time="2026-12-12T10:16:06Z" level=info msg="FAIL 2026-12-12T10:16:06.564Z status=504" source=console
+time="2026-12-12T10:16:06Z" level=info msg="FAIL 2026-12-12T10:16:06.609Z status=504" source=console
+time="2026-12-12T10:16:06Z" level=info msg="FAIL 2026-12-12T10:16:06.660Z status=504" source=console
+time="2026-12-12T10:16:06Z" level=info msg="FAIL 2026-12-12T10:16:06.709Z status=504" source=console
+time="2026-12-12T10:16:06Z" level=info msg="FAIL 2026-12-12T10:16:06.759Z status=504" source=console
+time="2026-12-12T10:16:06Z" level=info msg="FAIL 2026-12-12T10:16:06.812Z status=504" source=console
+time="2026-12-12T10:16:06Z" level=info msg="FAIL 2026-12-12T10:16:06.860Z status=504" source=console
+time="2026-12-12T10:16:06Z" level=info msg="FAIL 2026-12-12T10:16:06.909Z status=504" source=console
+time="2026-12-12T10:16:06Z" level=info msg="FAIL 2026-12-12T10:16:06.959Z status=504" source=console
+time="2026-12-12T10:16:07Z" level=info msg="FAIL 2026-12-12T10:16:07.059Z status=504" source=console
+time="2026-12-12T10:16:07Z" level=info msg="FAIL 2026-12-12T10:16:07.109Z status=504" source=console
+
+running (2m29.0s), 058/059 VUs, 2913 complete and 0 interrupted iterations
+steady   [  50% ] 058/059 VUs  2m29.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:16:07Z" level=info msg="FAIL 2026-12-12T10:16:07.159Z status=504" source=console
+time="2026-12-12T10:16:07Z" level=info msg="FAIL 2026-12-12T10:16:07.259Z status=504" source=console
+time="2026-12-12T10:16:07Z" level=info msg="FAIL 2026-12-12T10:16:07.314Z status=504" source=console
+time="2026-12-12T10:16:07Z" level=info msg="FAIL 2026-12-12T10:16:07.359Z status=504" source=console
+time="2026-12-12T10:16:07Z" level=info msg="FAIL 2026-12-12T10:16:07.460Z status=504" source=console
+time="2026-12-12T10:16:07Z" level=info msg="FAIL 2026-12-12T10:16:07.510Z status=504" source=console
+time="2026-12-12T10:16:07Z" level=info msg="FAIL 2026-12-12T10:16:07.562Z status=504" source=console
+time="2026-12-12T10:16:07Z" level=info msg="FAIL 2026-12-12T10:16:07.618Z status=504" source=console
+time="2026-12-12T10:16:07Z" level=info msg="FAIL 2026-12-12T10:16:07.662Z status=504" source=console
+time="2026-12-12T10:16:07Z" level=info msg="FAIL 2026-12-12T10:16:07.713Z status=504" source=console
+time="2026-12-12T10:16:07Z" level=info msg="FAIL 2026-12-12T10:16:07.761Z status=504" source=console
+time="2026-12-12T10:16:07Z" level=info msg="FAIL 2026-12-12T10:16:07.813Z status=504" source=console
+time="2026-12-12T10:16:07Z" level=info msg="FAIL 2026-12-12T10:16:07.860Z status=504" source=console
+time="2026-12-12T10:16:07Z" level=info msg="FAIL 2026-12-12T10:16:07.909Z status=504" source=console
+time="2026-12-12T10:16:07Z" level=info msg="FAIL 2026-12-12T10:16:07.966Z status=504" source=console
+time="2026-12-12T10:16:08Z" level=info msg="FAIL 2026-12-12T10:16:08.011Z status=504" source=console
+time="2026-12-12T10:16:08Z" level=info msg="FAIL 2026-12-12T10:16:08.062Z status=504" source=console
+time="2026-12-12T10:16:08Z" level=info msg="FAIL 2026-12-12T10:16:08.112Z status=504" source=console
+
+running (2m30.0s), 059/060 VUs, 2931 complete and 0 interrupted iterations
+steady   [  50% ] 059/060 VUs  2m30.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:16:08Z" level=info msg="FAIL 2026-12-12T10:16:08.159Z status=504" source=console
+time="2026-12-12T10:16:08Z" level=info msg="FAIL 2026-12-12T10:16:08.208Z status=504" source=console
+time="2026-12-12T10:16:08Z" level=info msg="FAIL 2026-12-12T10:16:08.262Z status=504" source=console
+time="2026-12-12T10:16:08Z" level=info msg="FAIL 2026-12-12T10:16:08.309Z status=504" source=console
+time="2026-12-12T10:16:08Z" level=info msg="FAIL 2026-12-12T10:16:08.376Z status=504" source=console
+time="2026-12-12T10:16:08Z" level=info msg="FAIL 2026-12-12T10:16:08.409Z status=504" source=console
+time="2026-12-12T10:16:08Z" level=info msg="FAIL 2026-12-12T10:16:08.459Z status=504" source=console
+time="2026-12-12T10:16:08Z" level=info msg="FAIL 2026-12-12T10:16:08.510Z status=504" source=console
+time="2026-12-12T10:16:08Z" level=info msg="FAIL 2026-12-12T10:16:08.559Z status=504" source=console
+time="2026-12-12T10:16:08Z" level=info msg="FAIL 2026-12-12T10:16:08.609Z status=504" source=console
+time="2026-12-12T10:16:08Z" level=info msg="FAIL 2026-12-12T10:16:08.662Z status=504" source=console
+time="2026-12-12T10:16:08Z" level=info msg="FAIL 2026-12-12T10:16:08.709Z status=504" source=console
+time="2026-12-12T10:16:08Z" level=info msg="FAIL 2026-12-12T10:16:08.760Z status=504" source=console
+time="2026-12-12T10:16:08Z" level=info msg="FAIL 2026-12-12T10:16:08.815Z status=504" source=console
+time="2026-12-12T10:16:08Z" level=info msg="FAIL 2026-12-12T10:16:08.865Z status=504" source=console
+time="2026-12-12T10:16:08Z" level=info msg="FAIL 2026-12-12T10:16:08.910Z status=504" source=console
+time="2026-12-12T10:16:08Z" level=info msg="FAIL 2026-12-12T10:16:08.961Z status=504" source=console
+time="2026-12-12T10:16:09Z" level=info msg="FAIL 2026-12-12T10:16:09.009Z status=504" source=console
+time="2026-12-12T10:16:09Z" level=info msg="FAIL 2026-12-12T10:16:09.059Z status=504" source=console
+time="2026-12-12T10:16:09Z" level=info msg="FAIL 2026-12-12T10:16:09.110Z status=504" source=console
+
+running (2m31.0s), 059/060 VUs, 2951 complete and 0 interrupted iterations
+steady   [  50% ] 059/060 VUs  2m31.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:16:09Z" level=info msg="FAIL 2026-12-12T10:16:09.159Z status=504" source=console
+time="2026-12-12T10:16:09Z" level=info msg="FAIL 2026-12-12T10:16:09.209Z status=504" source=console
+time="2026-12-12T10:16:09Z" level=info msg="FAIL 2026-12-12T10:16:09.259Z status=504" source=console
+time="2026-12-12T10:16:09Z" level=info msg="FAIL 2026-12-12T10:16:09.310Z status=504" source=console
+time="2026-12-12T10:16:09Z" level=info msg="FAIL 2026-12-12T10:16:09.360Z status=504" source=console
+time="2026-12-12T10:16:09Z" level=info msg="FAIL 2026-12-12T10:16:09.409Z status=504" source=console
+time="2026-12-12T10:16:09Z" level=info msg="FAIL 2026-12-12T10:16:09.459Z status=504" source=console
+time="2026-12-12T10:16:09Z" level=info msg="FAIL 2026-12-12T10:16:09.510Z status=504" source=console
+time="2026-12-12T10:16:09Z" level=info msg="FAIL 2026-12-12T10:16:09.560Z status=504" source=console
+time="2026-12-12T10:16:09Z" level=info msg="FAIL 2026-12-12T10:16:09.609Z status=504" source=console
+time="2026-12-12T10:16:09Z" level=info msg="FAIL 2026-12-12T10:16:09.658Z status=504" source=console
+time="2026-12-12T10:16:09Z" level=info msg="FAIL 2026-12-12T10:16:09.715Z status=504" source=console
+time="2026-12-12T10:16:09Z" level=info msg="FAIL 2026-12-12T10:16:09.763Z status=504" source=console
+time="2026-12-12T10:16:09Z" level=info msg="FAIL 2026-12-12T10:16:09.813Z status=504" source=console
+time="2026-12-12T10:16:09Z" level=info msg="FAIL 2026-12-12T10:16:09.864Z status=504" source=console
+time="2026-12-12T10:16:09Z" level=info msg="FAIL 2026-12-12T10:16:09.910Z status=504" source=console
+time="2026-12-12T10:16:09Z" level=info msg="FAIL 2026-12-12T10:16:09.959Z status=504" source=console
+time="2026-12-12T10:16:10Z" level=info msg="FAIL 2026-12-12T10:16:10.009Z status=504" source=console
+time="2026-12-12T10:16:10Z" level=info msg="FAIL 2026-12-12T10:16:10.059Z status=504" source=console
+time="2026-12-12T10:16:10Z" level=info msg="FAIL 2026-12-12T10:16:10.115Z status=504" source=console
+
+running (2m32.0s), 059/060 VUs, 2971 complete and 0 interrupted iterations
+steady   [  51% ] 059/060 VUs  2m32.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:16:10Z" level=info msg="FAIL 2026-12-12T10:16:10.159Z status=504" source=console
+time="2026-12-12T10:16:10Z" level=info msg="FAIL 2026-12-12T10:16:10.209Z status=504" source=console
+time="2026-12-12T10:16:10Z" level=info msg="FAIL 2026-12-12T10:16:10.310Z status=504" source=console
+time="2026-12-12T10:16:10Z" level=info msg="FAIL 2026-12-12T10:16:10.359Z status=504" source=console
+time="2026-12-12T10:16:10Z" level=info msg="FAIL 2026-12-12T10:16:10.416Z status=504" source=console
+time="2026-12-12T10:16:10Z" level=info msg="FAIL 2026-12-12T10:16:10.459Z status=504" source=console
+time="2026-12-12T10:16:10Z" level=info msg="FAIL 2026-12-12T10:16:10.509Z status=504" source=console
+time="2026-12-12T10:16:10Z" level=info msg="FAIL 2026-12-12T10:16:10.563Z status=504" source=console
+time="2026-12-12T10:16:10Z" level=info msg="FAIL 2026-12-12T10:16:10.609Z status=504" source=console
+time="2026-12-12T10:16:10Z" level=info msg="FAIL 2026-12-12T10:16:10.658Z status=504" source=console
+time="2026-12-12T10:16:10Z" level=info msg="FAIL 2026-12-12T10:16:10.716Z status=504" source=console
+time="2026-12-12T10:16:10Z" level=info msg="FAIL 2026-12-12T10:16:10.760Z status=504" source=console
+time="2026-12-12T10:16:10Z" level=info msg="FAIL 2026-12-12T10:16:10.815Z status=504" source=console
+time="2026-12-12T10:16:10Z" level=info msg="FAIL 2026-12-12T10:16:10.863Z status=504" source=console
+time="2026-12-12T10:16:10Z" level=info msg="FAIL 2026-12-12T10:16:10.910Z status=504" source=console
+time="2026-12-12T10:16:10Z" level=info msg="FAIL 2026-12-12T10:16:10.959Z status=504" source=console
+time="2026-12-12T10:16:11Z" level=info msg="FAIL 2026-12-12T10:16:11.010Z status=504" source=console
+time="2026-12-12T10:16:11Z" level=info msg="FAIL 2026-12-12T10:16:11.058Z status=504" source=console
+time="2026-12-12T10:16:11Z" level=info msg="FAIL 2026-12-12T10:16:11.111Z status=504" source=console
+
+running (2m33.0s), 059/061 VUs, 2990 complete and 0 interrupted iterations
+steady   [  51% ] 059/061 VUs  2m33.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:16:11Z" level=info msg="FAIL 2026-12-12T10:16:11.158Z status=503" source=console
+time="2026-12-12T10:16:11Z" level=info msg="FAIL 2026-12-12T10:16:11.159Z status=504" source=console
+time="2026-12-12T10:16:11Z" level=info msg="FAIL 2026-12-12T10:16:11.207Z status=503" source=console
+time="2026-12-12T10:16:11Z" level=info msg="FAIL 2026-12-12T10:16:11.211Z status=504" source=console
+time="2026-12-12T10:16:11Z" level=info msg="FAIL 2026-12-12T10:16:11.258Z status=503" source=console
+time="2026-12-12T10:16:11Z" level=info msg="FAIL 2026-12-12T10:16:11.260Z status=504" source=console
+time="2026-12-12T10:16:11Z" level=info msg="FAIL 2026-12-12T10:16:11.308Z status=503" source=console
+time="2026-12-12T10:16:11Z" level=info msg="FAIL 2026-12-12T10:16:11.309Z status=504" source=console
+time="2026-12-12T10:16:11Z" level=info msg="FAIL 2026-12-12T10:16:11.357Z status=503" source=console
+time="2026-12-12T10:16:11Z" level=info msg="FAIL 2026-12-12T10:16:11.360Z status=504" source=console
+time="2026-12-12T10:16:11Z" level=info msg="FAIL 2026-12-12T10:16:11.409Z status=504" source=console
+time="2026-12-12T10:16:11Z" level=info msg="FAIL 2026-12-12T10:16:11.413Z status=503" source=console
+time="2026-12-12T10:16:11Z" level=info msg="FAIL 2026-12-12T10:16:11.457Z status=503" source=console
+time="2026-12-12T10:16:11Z" level=info msg="FAIL 2026-12-12T10:16:11.460Z status=504" source=console
+time="2026-12-12T10:16:11Z" level=info msg="FAIL 2026-12-12T10:16:11.513Z status=504" source=console
+time="2026-12-12T10:16:11Z" level=info msg="FAIL 2026-12-12T10:16:11.515Z status=503" source=console
+time="2026-12-12T10:16:11Z" level=info msg="FAIL 2026-12-12T10:16:11.559Z status=504" source=console
+time="2026-12-12T10:16:11Z" level=info msg="FAIL 2026-12-12T10:16:11.609Z status=504" source=console
+time="2026-12-12T10:16:11Z" level=info msg="FAIL 2026-12-12T10:16:11.660Z status=504" source=console
+time="2026-12-12T10:16:11Z" level=info msg="FAIL 2026-12-12T10:16:11.668Z status=503" source=console
+time="2026-12-12T10:16:11Z" level=info msg="FAIL 2026-12-12T10:16:11.707Z status=503" source=console
+time="2026-12-12T10:16:11Z" level=info msg="FAIL 2026-12-12T10:16:11.728Z status=504" source=console
+time="2026-12-12T10:16:11Z" level=info msg="FAIL 2026-12-12T10:16:11.757Z status=503" source=console
+time="2026-12-12T10:16:11Z" level=info msg="FAIL 2026-12-12T10:16:11.758Z status=504" source=console
+time="2026-12-12T10:16:11Z" level=info msg="FAIL 2026-12-12T10:16:11.815Z status=503" source=console
+time="2026-12-12T10:16:11Z" level=info msg="FAIL 2026-12-12T10:16:11.816Z status=504" source=console
+time="2026-12-12T10:16:11Z" level=info msg="FAIL 2026-12-12T10:16:11.859Z status=504" source=console
+time="2026-12-12T10:16:11Z" level=info msg="FAIL 2026-12-12T10:16:11.909Z status=504" source=console
+time="2026-12-12T10:16:11Z" level=info msg="FAIL 2026-12-12T10:16:11.965Z status=504" source=console
+time="2026-12-12T10:16:12Z" level=info msg="FAIL 2026-12-12T10:16:12.009Z status=504" source=console
+time="2026-12-12T10:16:12Z" level=info msg="FAIL 2026-12-12T10:16:12.060Z status=504" source=console
+time="2026-12-12T10:16:12Z" level=info msg="FAIL 2026-12-12T10:16:12.112Z status=504" source=console
+
+running (2m34.0s), 047/061 VUs, 3022 complete and 0 interrupted iterations
+steady   [  51% ] 047/061 VUs  2m34.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:16:12Z" level=info msg="FAIL 2026-12-12T10:16:12.157Z status=503" source=console
+time="2026-12-12T10:16:12Z" level=info msg="FAIL 2026-12-12T10:16:12.165Z status=504" source=console
+time="2026-12-12T10:16:12Z" level=info msg="FAIL 2026-12-12T10:16:12.209Z status=504" source=console
+time="2026-12-12T10:16:12Z" level=info msg="FAIL 2026-12-12T10:16:12.260Z status=504" source=console
+time="2026-12-12T10:16:12Z" level=info msg="FAIL 2026-12-12T10:16:12.308Z status=504" source=console
+time="2026-12-12T10:16:12Z" level=info msg="FAIL 2026-12-12T10:16:12.357Z status=503" source=console
+time="2026-12-12T10:16:12Z" level=info msg="FAIL 2026-12-12T10:16:12.360Z status=504" source=console
+time="2026-12-12T10:16:12Z" level=info msg="FAIL 2026-12-12T10:16:12.410Z status=504" source=console
+time="2026-12-12T10:16:12Z" level=info msg="FAIL 2026-12-12T10:16:12.459Z status=504" source=console
+time="2026-12-12T10:16:12Z" level=info msg="FAIL 2026-12-12T10:16:12.514Z status=504" source=console
+time="2026-12-12T10:16:12Z" level=info msg="FAIL 2026-12-12T10:16:12.559Z status=504" source=console
+time="2026-12-12T10:16:12Z" level=info msg="FAIL 2026-12-12T10:16:12.609Z status=504" source=console
+time="2026-12-12T10:16:12Z" level=info msg="FAIL 2026-12-12T10:16:12.659Z status=504" source=console
+time="2026-12-12T10:16:12Z" level=info msg="FAIL 2026-12-12T10:16:12.713Z status=504" source=console
+time="2026-12-12T10:16:12Z" level=info msg="FAIL 2026-12-12T10:16:12.768Z status=504" source=console
+time="2026-12-12T10:16:12Z" level=info msg="FAIL 2026-12-12T10:16:12.821Z status=504" source=console
+time="2026-12-12T10:16:12Z" level=info msg="FAIL 2026-12-12T10:16:12.865Z status=504" source=console
+time="2026-12-12T10:16:12Z" level=info msg="FAIL 2026-12-12T10:16:12.911Z status=504" source=console
+time="2026-12-12T10:16:12Z" level=info msg="FAIL 2026-12-12T10:16:12.959Z status=504" source=console
+time="2026-12-12T10:16:13Z" level=info msg="FAIL 2026-12-12T10:16:13.009Z status=504" source=console
+time="2026-12-12T10:16:13Z" level=info msg="FAIL 2026-12-12T10:16:13.058Z status=504" source=console
+time="2026-12-12T10:16:13Z" level=info msg="FAIL 2026-12-12T10:16:13.135Z status=504" source=console
+
+running (2m35.0s), 045/061 VUs, 3044 complete and 0 interrupted iterations
+steady   [  52% ] 045/061 VUs  2m35.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:16:13Z" level=info msg="FAIL 2026-12-12T10:16:13.163Z status=504" source=console
+time="2026-12-12T10:16:13Z" level=info msg="FAIL 2026-12-12T10:16:13.207Z status=503" source=console
+time="2026-12-12T10:16:13Z" level=info msg="FAIL 2026-12-12T10:16:13.209Z status=504" source=console
+time="2026-12-12T10:16:13Z" level=info msg="FAIL 2026-12-12T10:16:13.259Z status=504" source=console
+time="2026-12-12T10:16:13Z" level=info msg="FAIL 2026-12-12T10:16:13.307Z status=503" source=console
+time="2026-12-12T10:16:13Z" level=info msg="FAIL 2026-12-12T10:16:13.359Z status=504" source=console
+time="2026-12-12T10:16:13Z" level=info msg="FAIL 2026-12-12T10:16:13.409Z status=504" source=console
+time="2026-12-12T10:16:13Z" level=info msg="FAIL 2026-12-12T10:16:13.458Z status=504" source=console
+time="2026-12-12T10:16:13Z" level=info msg="FAIL 2026-12-12T10:16:13.508Z status=504" source=console
+time="2026-12-12T10:16:13Z" level=info msg="FAIL 2026-12-12T10:16:13.560Z status=504" source=console
+time="2026-12-12T10:16:13Z" level=info msg="FAIL 2026-12-12T10:16:13.610Z status=504" source=console
+time="2026-12-12T10:16:13Z" level=info msg="FAIL 2026-12-12T10:16:13.659Z status=504" source=console
+time="2026-12-12T10:16:13Z" level=info msg="FAIL 2026-12-12T10:16:13.709Z status=504" source=console
+time="2026-12-12T10:16:13Z" level=info msg="FAIL 2026-12-12T10:16:13.759Z status=504" source=console
+time="2026-12-12T10:16:13Z" level=info msg="FAIL 2026-12-12T10:16:13.821Z status=504" source=console
+time="2026-12-12T10:16:13Z" level=info msg="FAIL 2026-12-12T10:16:13.860Z status=504" source=console
+time="2026-12-12T10:16:13Z" level=info msg="FAIL 2026-12-12T10:16:13.910Z status=504" source=console
+time="2026-12-12T10:16:13Z" level=info msg="FAIL 2026-12-12T10:16:13.960Z status=504" source=console
+time="2026-12-12T10:16:14Z" level=info msg="FAIL 2026-12-12T10:16:14.008Z status=504" source=console
+time="2026-12-12T10:16:14Z" level=info msg="FAIL 2026-12-12T10:16:14.058Z status=504" source=console
+time="2026-12-12T10:16:14Z" level=info msg="FAIL 2026-12-12T10:16:14.116Z status=504" source=console
+
+running (2m36.0s), 044/061 VUs, 3065 complete and 0 interrupted iterations
+steady   [  52% ] 044/061 VUs  2m36.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:16:14Z" level=info msg="FAIL 2026-12-12T10:16:14.192Z status=503" source=console
+time="2026-12-12T10:16:14Z" level=info msg="FAIL 2026-12-12T10:16:14.359Z status=503" source=console
+time="2026-12-12T10:16:14Z" level=info msg="FAIL 2026-12-12T10:16:14.559Z status=504" source=console
+time="2026-12-12T10:16:14Z" level=info msg="FAIL 2026-12-12T10:16:14.609Z status=504" source=console
+time="2026-12-12T10:16:14Z" level=info msg="FAIL 2026-12-12T10:16:14.857Z status=504" source=console
+time="2026-12-12T10:16:14Z" level=info msg="FAIL 2026-12-12T10:16:14.908Z status=504" source=console
+time="2026-12-12T10:16:14Z" level=info msg="FAIL 2026-12-12T10:16:14.958Z status=504" source=console
+time="2026-12-12T10:16:15Z" level=info msg="FAIL 2026-12-12T10:16:15.008Z status=504" source=console
+time="2026-12-12T10:16:15Z" level=info msg="FAIL 2026-12-12T10:16:15.058Z status=504" source=console
+time="2026-12-12T10:16:15Z" level=info msg="FAIL 2026-12-12T10:16:15.109Z status=504" source=console
+
+running (2m37.0s), 054/061 VUs, 3075 complete and 0 interrupted iterations
+steady   [  52% ] 054/061 VUs  2m37.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:16:15Z" level=info msg="FAIL 2026-12-12T10:16:15.209Z status=504" source=console
+time="2026-12-12T10:16:15Z" level=info msg="FAIL 2026-12-12T10:16:15.221Z status=503" source=console
+time="2026-12-12T10:16:15Z" level=info msg="FAIL 2026-12-12T10:16:15.259Z status=504" source=console
+time="2026-12-12T10:16:15Z" level=info msg="FAIL 2026-12-12T10:16:15.307Z status=504" source=console
+time="2026-12-12T10:16:15Z" level=info msg="FAIL 2026-12-12T10:16:15.344Z status=503" source=console
+time="2026-12-12T10:16:15Z" level=info msg="FAIL 2026-12-12T10:16:15.409Z status=504" source=console
+time="2026-12-12T10:16:15Z" level=info msg="FAIL 2026-12-12T10:16:15.476Z status=504" source=console
+time="2026-12-12T10:16:15Z" level=info msg="FAIL 2026-12-12T10:16:15.510Z status=504" source=console
+time="2026-12-12T10:16:15Z" level=info msg="FAIL 2026-12-12T10:16:15.557Z status=504" source=console
+time="2026-12-12T10:16:15Z" level=info msg="FAIL 2026-12-12T10:16:15.609Z status=504" source=console
+time="2026-12-12T10:16:15Z" level=info msg="FAIL 2026-12-12T10:16:15.656Z status=504" source=console
+time="2026-12-12T10:16:15Z" level=info msg="FAIL 2026-12-12T10:16:15.707Z status=504" source=console
+time="2026-12-12T10:16:15Z" level=info msg="FAIL 2026-12-12T10:16:15.777Z status=504" source=console
+time="2026-12-12T10:16:15Z" level=info msg="FAIL 2026-12-12T10:16:15.809Z status=504" source=console
+time="2026-12-12T10:16:15Z" level=info msg="FAIL 2026-12-12T10:16:15.860Z status=504" source=console
+time="2026-12-12T10:16:15Z" level=info msg="FAIL 2026-12-12T10:16:15.910Z status=504" source=console
+time="2026-12-12T10:16:15Z" level=info msg="FAIL 2026-12-12T10:16:15.957Z status=504" source=console
+time="2026-12-12T10:16:16Z" level=info msg="FAIL 2026-12-12T10:16:16.007Z status=504" source=console
+time="2026-12-12T10:16:16Z" level=info msg="FAIL 2026-12-12T10:16:16.057Z status=504" source=console
+time="2026-12-12T10:16:16Z" level=info msg="FAIL 2026-12-12T10:16:16.108Z status=504" source=console
+
+running (2m38.0s), 054/061 VUs, 3095 complete and 0 interrupted iterations
+steady   [  53% ] 054/061 VUs  2m38.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:16:16Z" level=info msg="FAIL 2026-12-12T10:16:16.158Z status=503" source=console
+time="2026-12-12T10:16:16Z" level=info msg="FAIL 2026-12-12T10:16:16.257Z status=504" source=console
+time="2026-12-12T10:16:16Z" level=info msg="FAIL 2026-12-12T10:16:16.357Z status=504" source=console
+time="2026-12-12T10:16:16Z" level=info msg="FAIL 2026-12-12T10:16:16.359Z status=503" source=console
+time="2026-12-12T10:16:16Z" level=info msg="FAIL 2026-12-12T10:16:16.407Z status=504" source=console
+time="2026-12-12T10:16:16Z" level=info msg="FAIL 2026-12-12T10:16:16.457Z status=504" source=console
+time="2026-12-12T10:16:16Z" level=info msg="FAIL 2026-12-12T10:16:16.508Z status=504" source=console
+time="2026-12-12T10:16:16Z" level=info msg="FAIL 2026-12-12T10:16:16.557Z status=504" source=console
+time="2026-12-12T10:16:16Z" level=info msg="FAIL 2026-12-12T10:16:16.609Z status=504" source=console
+time="2026-12-12T10:16:16Z" level=info msg="FAIL 2026-12-12T10:16:16.658Z status=504" source=console
+time="2026-12-12T10:16:16Z" level=info msg="FAIL 2026-12-12T10:16:16.706Z status=504" source=console
+time="2026-12-12T10:16:16Z" level=info msg="FAIL 2026-12-12T10:16:16.757Z status=504" source=console
+time="2026-12-12T10:16:16Z" level=info msg="FAIL 2026-12-12T10:16:16.808Z status=504" source=console
+time="2026-12-12T10:16:16Z" level=info msg="FAIL 2026-12-12T10:16:16.857Z status=504" source=console
+time="2026-12-12T10:16:16Z" level=info msg="FAIL 2026-12-12T10:16:16.907Z status=504" source=console
+time="2026-12-12T10:16:16Z" level=info msg="FAIL 2026-12-12T10:16:16.959Z status=504" source=console
+time="2026-12-12T10:16:17Z" level=info msg="FAIL 2026-12-12T10:16:17.008Z status=504" source=console
+time="2026-12-12T10:16:17Z" level=info msg="FAIL 2026-12-12T10:16:17.057Z status=504" source=console
+time="2026-12-12T10:16:17Z" level=info msg="FAIL 2026-12-12T10:16:17.108Z status=504" source=console
+
+running (2m39.0s), 055/061 VUs, 3114 complete and 0 interrupted iterations
+steady   [  53% ] 055/061 VUs  2m39.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:16:17Z" level=info msg="FAIL 2026-12-12T10:16:17.158Z status=504" source=console
+time="2026-12-12T10:16:17Z" level=info msg="FAIL 2026-12-12T10:16:17.257Z status=504" source=console
+time="2026-12-12T10:16:17Z" level=info msg="FAIL 2026-12-12T10:16:17.259Z status=503" source=console
+time="2026-12-12T10:16:17Z" level=info msg="FAIL 2026-12-12T10:16:17.329Z status=503" source=console
+time="2026-12-12T10:16:17Z" level=info msg="FAIL 2026-12-12T10:16:17.409Z status=504" source=console
+time="2026-12-12T10:16:17Z" level=info msg="FAIL 2026-12-12T10:16:17.457Z status=504" source=console
+time="2026-12-12T10:16:17Z" level=info msg="FAIL 2026-12-12T10:16:17.512Z status=504" source=console
+time="2026-12-12T10:16:17Z" level=info msg="FAIL 2026-12-12T10:16:17.556Z status=504" source=console
+time="2026-12-12T10:16:17Z" level=info msg="FAIL 2026-12-12T10:16:17.610Z status=504" source=console
+time="2026-12-12T10:16:17Z" level=info msg="FAIL 2026-12-12T10:16:17.657Z status=504" source=console
+time="2026-12-12T10:16:17Z" level=info msg="FAIL 2026-12-12T10:16:17.707Z status=504" source=console
+time="2026-12-12T10:16:17Z" level=info msg="FAIL 2026-12-12T10:16:17.757Z status=504" source=console
+time="2026-12-12T10:16:17Z" level=info msg="FAIL 2026-12-12T10:16:17.811Z status=504" source=console
+time="2026-12-12T10:16:17Z" level=info msg="FAIL 2026-12-12T10:16:17.859Z status=504" source=console
+time="2026-12-12T10:16:17Z" level=info msg="FAIL 2026-12-12T10:16:17.908Z status=504" source=console
+time="2026-12-12T10:16:17Z" level=info msg="FAIL 2026-12-12T10:16:17.958Z status=504" source=console
+time="2026-12-12T10:16:18Z" level=info msg="FAIL 2026-12-12T10:16:18.007Z status=504" source=console
+time="2026-12-12T10:16:18Z" level=info msg="FAIL 2026-12-12T10:16:18.062Z status=504" source=console
+time="2026-12-12T10:16:18Z" level=info msg="FAIL 2026-12-12T10:16:18.107Z status=504" source=console
+
+running (2m40.0s), 056/061 VUs, 3133 complete and 0 interrupted iterations
+steady   [  53% ] 056/061 VUs  2m40.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:16:18Z" level=info msg="FAIL 2026-12-12T10:16:18.158Z status=504" source=console
+time="2026-12-12T10:16:18Z" level=info msg="FAIL 2026-12-12T10:16:18.210Z status=504" source=console
+time="2026-12-12T10:16:18Z" level=info msg="FAIL 2026-12-12T10:16:18.289Z status=503" source=console
+time="2026-12-12T10:16:18Z" level=info msg="FAIL 2026-12-12T10:16:18.307Z status=504" source=console
+time="2026-12-12T10:16:18Z" level=info msg="FAIL 2026-12-12T10:16:18.352Z status=503" source=console
+time="2026-12-12T10:16:18Z" level=info msg="FAIL 2026-12-12T10:16:18.359Z status=504" source=console
+time="2026-12-12T10:16:18Z" level=info msg="FAIL 2026-12-12T10:16:18.408Z status=504" source=console
+time="2026-12-12T10:16:18Z" level=info msg="FAIL 2026-12-12T10:16:18.456Z status=504" source=console
+time="2026-12-12T10:16:18Z" level=info msg="FAIL 2026-12-12T10:16:18.507Z status=504" source=console
+time="2026-12-12T10:16:18Z" level=info msg="FAIL 2026-12-12T10:16:18.558Z status=504" source=console
+time="2026-12-12T10:16:18Z" level=info msg="FAIL 2026-12-12T10:16:18.611Z status=504" source=console
+time="2026-12-12T10:16:18Z" level=info msg="FAIL 2026-12-12T10:16:18.659Z status=504" source=console
+time="2026-12-12T10:16:18Z" level=info msg="FAIL 2026-12-12T10:16:18.709Z status=504" source=console
+time="2026-12-12T10:16:18Z" level=info msg="FAIL 2026-12-12T10:16:18.757Z status=504" source=console
+time="2026-12-12T10:16:18Z" level=info msg="FAIL 2026-12-12T10:16:18.814Z status=504" source=console
+time="2026-12-12T10:16:18Z" level=info msg="FAIL 2026-12-12T10:16:18.861Z status=504" source=console
+time="2026-12-12T10:16:18Z" level=info msg="FAIL 2026-12-12T10:16:18.910Z status=504" source=console
+time="2026-12-12T10:16:18Z" level=info msg="FAIL 2026-12-12T10:16:18.958Z status=504" source=console
+time="2026-12-12T10:16:19Z" level=info msg="FAIL 2026-12-12T10:16:19.007Z status=504" source=console
+time="2026-12-12T10:16:19Z" level=info msg="FAIL 2026-12-12T10:16:19.059Z status=504" source=console
+time="2026-12-12T10:16:19Z" level=info msg="FAIL 2026-12-12T10:16:19.108Z status=504" source=console
+
+running (2m41.0s), 055/061 VUs, 3154 complete and 0 interrupted iterations
+steady   [  54% ] 055/061 VUs  2m41.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:16:19Z" level=info msg="FAIL 2026-12-12T10:16:19.208Z status=503" source=console
+time="2026-12-12T10:16:19Z" level=info msg="FAIL 2026-12-12T10:16:19.257Z status=504" source=console
+time="2026-12-12T10:16:19Z" level=info msg="FAIL 2026-12-12T10:16:19.312Z status=503" source=console
+time="2026-12-12T10:16:19Z" level=info msg="FAIL 2026-12-12T10:16:19.324Z status=504" source=console
+time="2026-12-12T10:16:19Z" level=info msg="FAIL 2026-12-12T10:16:19.376Z status=503" source=console
+time="2026-12-12T10:16:19Z" level=info msg="FAIL 2026-12-12T10:16:19.408Z status=504" source=console
+time="2026-12-12T10:16:19Z" level=info msg="FAIL 2026-12-12T10:16:19.458Z status=504" source=console
+time="2026-12-12T10:16:19Z" level=info msg="FAIL 2026-12-12T10:16:19.510Z status=504" source=console
+time="2026-12-12T10:16:19Z" level=info msg="FAIL 2026-12-12T10:16:19.557Z status=504" source=console
+time="2026-12-12T10:16:19Z" level=info msg="FAIL 2026-12-12T10:16:19.612Z status=504" source=console
+time="2026-12-12T10:16:19Z" level=info msg="FAIL 2026-12-12T10:16:19.656Z status=504" source=console
+time="2026-12-12T10:16:19Z" level=info msg="FAIL 2026-12-12T10:16:19.706Z status=504" source=console
+time="2026-12-12T10:16:19Z" level=info msg="FAIL 2026-12-12T10:16:19.757Z status=504" source=console
+time="2026-12-12T10:16:19Z" level=info msg="FAIL 2026-12-12T10:16:19.809Z status=504" source=console
+time="2026-12-12T10:16:19Z" level=info msg="FAIL 2026-12-12T10:16:19.858Z status=504" source=console
+time="2026-12-12T10:16:19Z" level=info msg="FAIL 2026-12-12T10:16:19.908Z status=504" source=console
+time="2026-12-12T10:16:19Z" level=info msg="FAIL 2026-12-12T10:16:19.960Z status=504" source=console
+time="2026-12-12T10:16:20Z" level=info msg="FAIL 2026-12-12T10:16:20.007Z status=504" source=console
+time="2026-12-12T10:16:20Z" level=info msg="FAIL 2026-12-12T10:16:20.057Z status=504" source=console
+time="2026-12-12T10:16:20Z" level=info msg="FAIL 2026-12-12T10:16:20.109Z status=504" source=console
+
+running (2m42.0s), 055/061 VUs, 3174 complete and 0 interrupted iterations
+steady   [  54% ] 055/061 VUs  2m42.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:16:20Z" level=info msg="FAIL 2026-12-12T10:16:20.158Z status=504" source=console
+time="2026-12-12T10:16:20Z" level=info msg="FAIL 2026-12-12T10:16:20.208Z status=504" source=console
+time="2026-12-12T10:16:20Z" level=info msg="FAIL 2026-12-12T10:16:20.272Z status=503" source=console
+time="2026-12-12T10:16:20Z" level=info msg="FAIL 2026-12-12T10:16:20.336Z status=503" source=console
+time="2026-12-12T10:16:20Z" level=info msg="FAIL 2026-12-12T10:16:20.357Z status=504" source=console
+time="2026-12-12T10:16:20Z" level=info msg="FAIL 2026-12-12T10:16:20.407Z status=504" source=console
+time="2026-12-12T10:16:20Z" level=info msg="FAIL 2026-12-12T10:16:20.457Z status=504" source=console
+time="2026-12-12T10:16:20Z" level=info msg="FAIL 2026-12-12T10:16:20.507Z status=504" source=console
+time="2026-12-12T10:16:20Z" level=info msg="FAIL 2026-12-12T10:16:20.558Z status=504" source=console
+time="2026-12-12T10:16:20Z" level=info msg="FAIL 2026-12-12T10:16:20.609Z status=504" source=console
+time="2026-12-12T10:16:20Z" level=info msg="FAIL 2026-12-12T10:16:20.657Z status=504" source=console
+time="2026-12-12T10:16:20Z" level=info msg="FAIL 2026-12-12T10:16:20.707Z status=504" source=console
+time="2026-12-12T10:16:20Z" level=info msg="FAIL 2026-12-12T10:16:20.758Z status=504" source=console
+time="2026-12-12T10:16:20Z" level=info msg="FAIL 2026-12-12T10:16:20.811Z status=504" source=console
+time="2026-12-12T10:16:20Z" level=info msg="FAIL 2026-12-12T10:16:20.859Z status=504" source=console
+time="2026-12-12T10:16:20Z" level=info msg="FAIL 2026-12-12T10:16:20.908Z status=504" source=console
+time="2026-12-12T10:16:20Z" level=info msg="FAIL 2026-12-12T10:16:20.957Z status=504" source=console
+time="2026-12-12T10:16:21Z" level=info msg="FAIL 2026-12-12T10:16:21.007Z status=504" source=console
+time="2026-12-12T10:16:21Z" level=info msg="FAIL 2026-12-12T10:16:21.065Z status=504" source=console
+time="2026-12-12T10:16:21Z" level=info msg="FAIL 2026-12-12T10:16:21.107Z status=504" source=console
+
+running (2m43.0s), 055/061 VUs, 3194 complete and 0 interrupted iterations
+steady   [  54% ] 055/061 VUs  2m43.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:16:21Z" level=info msg="FAIL 2026-12-12T10:16:21.158Z status=504" source=console
+time="2026-12-12T10:16:21Z" level=info msg="FAIL 2026-12-12T10:16:21.208Z status=504" source=console
+time="2026-12-12T10:16:21Z" level=info msg="FAIL 2026-12-12T10:16:21.272Z status=503" source=console
+time="2026-12-12T10:16:21Z" level=info msg="FAIL 2026-12-12T10:16:21.407Z status=504" source=console
+time="2026-12-12T10:16:21Z" level=info msg="FAIL 2026-12-12T10:16:21.408Z status=503" source=console
+time="2026-12-12T10:16:21Z" level=info msg="FAIL 2026-12-12T10:16:21.456Z status=504" source=console
+time="2026-12-12T10:16:21Z" level=info msg="FAIL 2026-12-12T10:16:21.514Z status=504" source=console
+time="2026-12-12T10:16:21Z" level=info msg="FAIL 2026-12-12T10:16:21.558Z status=504" source=console
+time="2026-12-12T10:16:21Z" level=info msg="FAIL 2026-12-12T10:16:21.616Z status=504" source=console
+time="2026-12-12T10:16:21Z" level=info msg="FAIL 2026-12-12T10:16:21.657Z status=504" source=console
+time="2026-12-12T10:16:21Z" level=info msg="FAIL 2026-12-12T10:16:21.707Z status=504" source=console
+time="2026-12-12T10:16:21Z" level=info msg="FAIL 2026-12-12T10:16:21.758Z status=504" source=console
+time="2026-12-12T10:16:21Z" level=info msg="FAIL 2026-12-12T10:16:21.809Z status=504" source=console
+time="2026-12-12T10:16:21Z" level=info msg="FAIL 2026-12-12T10:16:21.860Z status=504" source=console
+time="2026-12-12T10:16:21Z" level=info msg="FAIL 2026-12-12T10:16:21.908Z status=504" source=console
+time="2026-12-12T10:16:21Z" level=info msg="FAIL 2026-12-12T10:16:21.959Z status=504" source=console
+time="2026-12-12T10:16:22Z" level=info msg="FAIL 2026-12-12T10:16:22.019Z status=504" source=console
+time="2026-12-12T10:16:22Z" level=info msg="FAIL 2026-12-12T10:16:22.058Z status=504" source=console
+time="2026-12-12T10:16:22Z" level=info msg="FAIL 2026-12-12T10:16:22.107Z status=504" source=console
+
+running (2m44.0s), 056/061 VUs, 3213 complete and 0 interrupted iterations
+steady   [  55% ] 056/061 VUs  2m44.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:16:22Z" level=info msg="FAIL 2026-12-12T10:16:22.157Z status=504" source=console
+time="2026-12-12T10:16:22Z" level=info msg="FAIL 2026-12-12T10:16:22.306Z status=504" source=console
+time="2026-12-12T10:16:22Z" level=info msg="FAIL 2026-12-12T10:16:22.308Z status=503" source=console
+time="2026-12-12T10:16:22Z" level=info msg="FAIL 2026-12-12T10:16:22.357Z status=504" source=console
+time="2026-12-12T10:16:22Z" level=info msg="FAIL 2026-12-12T10:16:22.384Z status=503" source=console
+time="2026-12-12T10:16:22Z" level=info msg="FAIL 2026-12-12T10:16:22.411Z status=504" source=console
+time="2026-12-12T10:16:22Z" level=info msg="FAIL 2026-12-12T10:16:22.457Z status=504" source=console
+time="2026-12-12T10:16:22Z" level=info msg="FAIL 2026-12-12T10:16:22.508Z status=504" source=console
+time="2026-12-12T10:16:22Z" level=info msg="FAIL 2026-12-12T10:16:22.556Z status=504" source=console
+time="2026-12-12T10:16:22Z" level=info msg="FAIL 2026-12-12T10:16:22.607Z status=504" source=console
+time="2026-12-12T10:16:22Z" level=info msg="FAIL 2026-12-12T10:16:22.657Z status=504" source=console
+time="2026-12-12T10:16:22Z" level=info msg="FAIL 2026-12-12T10:16:22.709Z status=504" source=console
+time="2026-12-12T10:16:22Z" level=info msg="FAIL 2026-12-12T10:16:22.758Z status=504" source=console
+time="2026-12-12T10:16:22Z" level=info msg="FAIL 2026-12-12T10:16:22.811Z status=504" source=console
+time="2026-12-12T10:16:22Z" level=info msg="FAIL 2026-12-12T10:16:22.858Z status=504" source=console
+time="2026-12-12T10:16:22Z" level=info msg="FAIL 2026-12-12T10:16:22.908Z status=504" source=console
+time="2026-12-12T10:16:22Z" level=info msg="FAIL 2026-12-12T10:16:22.957Z status=504" source=console
+time="2026-12-12T10:16:23Z" level=info msg="FAIL 2026-12-12T10:16:23.007Z status=504" source=console
+time="2026-12-12T10:16:23Z" level=info msg="FAIL 2026-12-12T10:16:23.057Z status=504" source=console
+time="2026-12-12T10:16:23Z" level=info msg="FAIL 2026-12-12T10:16:23.108Z status=504" source=console
+
+running (2m45.0s), 056/061 VUs, 3233 complete and 0 interrupted iterations
+steady   [  55% ] 056/061 VUs  2m45.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:16:23Z" level=info msg="FAIL 2026-12-12T10:16:23.158Z status=504" source=console
+time="2026-12-12T10:16:23Z" level=info msg="FAIL 2026-12-12T10:16:23.209Z status=504" source=console
+time="2026-12-12T10:16:23Z" level=info msg="FAIL 2026-12-12T10:16:23.257Z status=504" source=console
+time="2026-12-12T10:16:23Z" level=info msg="FAIL 2026-12-12T10:16:23.281Z status=503" source=console
+time="2026-12-12T10:16:23Z" level=info msg="FAIL 2026-12-12T10:16:23.357Z status=504" source=console
+time="2026-12-12T10:16:23Z" level=info msg="FAIL 2026-12-12T10:16:23.408Z status=504" source=console
+time="2026-12-12T10:16:23Z" level=info msg="FAIL 2026-12-12T10:16:23.409Z status=503" source=console
+time="2026-12-12T10:16:23Z" level=info msg="FAIL 2026-12-12T10:16:23.457Z status=504" source=console
+time="2026-12-12T10:16:23Z" level=info msg="FAIL 2026-12-12T10:16:23.510Z status=504" source=console
+time="2026-12-12T10:16:23Z" level=info msg="FAIL 2026-12-12T10:16:23.557Z status=504" source=console
+time="2026-12-12T10:16:23Z" level=info msg="FAIL 2026-12-12T10:16:23.609Z status=504" source=console
+time="2026-12-12T10:16:23Z" level=info msg="FAIL 2026-12-12T10:16:23.659Z status=504" source=console
+time="2026-12-12T10:16:23Z" level=info msg="FAIL 2026-12-12T10:16:23.707Z status=504" source=console
+time="2026-12-12T10:16:23Z" level=info msg="FAIL 2026-12-12T10:16:23.758Z status=504" source=console
+time="2026-12-12T10:16:23Z" level=info msg="FAIL 2026-12-12T10:16:23.807Z status=504" source=console
+time="2026-12-12T10:16:23Z" level=info msg="FAIL 2026-12-12T10:16:23.858Z status=504" source=console
+time="2026-12-12T10:16:23Z" level=info msg="FAIL 2026-12-12T10:16:23.907Z status=504" source=console
+time="2026-12-12T10:16:23Z" level=info msg="FAIL 2026-12-12T10:16:23.959Z status=504" source=console
+time="2026-12-12T10:16:24Z" level=info msg="FAIL 2026-12-12T10:16:24.007Z status=504" source=console
+time="2026-12-12T10:16:24Z" level=info msg="FAIL 2026-12-12T10:16:24.057Z status=504" source=console
+time="2026-12-12T10:16:24Z" level=info msg="FAIL 2026-12-12T10:16:24.107Z status=504" source=console
+
+running (2m46.0s), 055/061 VUs, 3254 complete and 0 interrupted iterations
+steady   [  55% ] 055/061 VUs  2m46.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:16:24Z" level=info msg="FAIL 2026-12-12T10:16:24.159Z status=504" source=console
+time="2026-12-12T10:16:24Z" level=info msg="FAIL 2026-12-12T10:16:24.207Z status=504" source=console
+time="2026-12-12T10:16:24Z" level=info msg="FAIL 2026-12-12T10:16:24.307Z status=504" source=console
+time="2026-12-12T10:16:24Z" level=info msg="FAIL 2026-12-12T10:16:24.356Z status=504" source=console
+time="2026-12-12T10:16:24Z" level=info msg="FAIL 2026-12-12T10:16:24.369Z status=503" source=console
+time="2026-12-12T10:16:24Z" level=info msg="FAIL 2026-12-12T10:16:24.371Z status=503" source=console
+time="2026-12-12T10:16:24Z" level=info msg="FAIL 2026-12-12T10:16:24.458Z status=504" source=console
+time="2026-12-12T10:16:24Z" level=info msg="FAIL 2026-12-12T10:16:24.508Z status=504" source=console
+time="2026-12-12T10:16:24Z" level=info msg="FAIL 2026-12-12T10:16:24.564Z status=504" source=console
+time="2026-12-12T10:16:24Z" level=info msg="FAIL 2026-12-12T10:16:24.608Z status=504" source=console
+time="2026-12-12T10:16:24Z" level=info msg="FAIL 2026-12-12T10:16:24.658Z status=504" source=console
+time="2026-12-12T10:16:24Z" level=info msg="FAIL 2026-12-12T10:16:24.707Z status=504" source=console
+time="2026-12-12T10:16:24Z" level=info msg="FAIL 2026-12-12T10:16:24.757Z status=504" source=console
+time="2026-12-12T10:16:24Z" level=info msg="FAIL 2026-12-12T10:16:24.811Z status=504" source=console
+time="2026-12-12T10:16:24Z" level=info msg="FAIL 2026-12-12T10:16:24.861Z status=504" source=console
+time="2026-12-12T10:16:24Z" level=info msg="FAIL 2026-12-12T10:16:24.914Z status=504" source=console
+time="2026-12-12T10:16:24Z" level=info msg="FAIL 2026-12-12T10:16:24.958Z status=504" source=console
+time="2026-12-12T10:16:25Z" level=info msg="FAIL 2026-12-12T10:16:25.008Z status=504" source=console
+time="2026-12-12T10:16:25Z" level=info msg="FAIL 2026-12-12T10:16:25.072Z status=504" source=console
+time="2026-12-12T10:16:25Z" level=info msg="FAIL 2026-12-12T10:16:25.108Z status=504" source=console
+
+running (2m47.0s), 055/061 VUs, 3274 complete and 0 interrupted iterations
+steady   [  56% ] 055/061 VUs  2m47.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:16:25Z" level=info msg="FAIL 2026-12-12T10:16:25.157Z status=504" source=console
+time="2026-12-12T10:16:25Z" level=info msg="FAIL 2026-12-12T10:16:25.208Z status=504" source=console
+time="2026-12-12T10:16:25Z" level=info msg="FAIL 2026-12-12T10:16:25.357Z status=504" source=console
+time="2026-12-12T10:16:25Z" level=info msg="FAIL 2026-12-12T10:16:25.394Z status=503" source=console
+time="2026-12-12T10:16:25Z" level=info msg="FAIL 2026-12-12T10:16:25.458Z status=504" source=console
+time="2026-12-12T10:16:25Z" level=info msg="FAIL 2026-12-12T10:16:25.458Z status=503" source=console
+time="2026-12-12T10:16:25Z" level=info msg="FAIL 2026-12-12T10:16:25.507Z status=503" source=console
+time="2026-12-12T10:16:25Z" level=info msg="FAIL 2026-12-12T10:16:25.509Z status=504" source=console
+time="2026-12-12T10:16:25Z" level=info msg="FAIL 2026-12-12T10:16:25.561Z status=504" source=console
+time="2026-12-12T10:16:25Z" level=info msg="FAIL 2026-12-12T10:16:25.609Z status=504" source=console
+time="2026-12-12T10:16:25Z" level=info msg="FAIL 2026-12-12T10:16:25.658Z status=504" source=console
+time="2026-12-12T10:16:25Z" level=info msg="FAIL 2026-12-12T10:16:25.708Z status=504" source=console
+time="2026-12-12T10:16:25Z" level=info msg="FAIL 2026-12-12T10:16:25.758Z status=504" source=console
+time="2026-12-12T10:16:25Z" level=info msg="FAIL 2026-12-12T10:16:25.824Z status=504" source=console
+time="2026-12-12T10:16:25Z" level=info msg="FAIL 2026-12-12T10:16:25.858Z status=504" source=console
+time="2026-12-12T10:16:25Z" level=info msg="FAIL 2026-12-12T10:16:25.908Z status=504" source=console
+time="2026-12-12T10:16:25Z" level=info msg="FAIL 2026-12-12T10:16:25.958Z status=504" source=console
+time="2026-12-12T10:16:26Z" level=info msg="FAIL 2026-12-12T10:16:26.007Z status=504" source=console
+time="2026-12-12T10:16:26Z" level=info msg="FAIL 2026-12-12T10:16:26.058Z status=504" source=console
+time="2026-12-12T10:16:26Z" level=info msg="FAIL 2026-12-12T10:16:26.108Z status=504" source=console
+
+running (2m48.0s), 055/061 VUs, 3294 complete and 0 interrupted iterations
+steady   [  56% ] 055/061 VUs  2m48.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:16:26Z" level=info msg="FAIL 2026-12-12T10:16:26.157Z status=504" source=console
+time="2026-12-12T10:16:26Z" level=info msg="FAIL 2026-12-12T10:16:26.207Z status=504" source=console
+time="2026-12-12T10:16:26Z" level=info msg="FAIL 2026-12-12T10:16:26.257Z status=504" source=console
+time="2026-12-12T10:16:26Z" level=info msg="FAIL 2026-12-12T10:16:26.406Z status=503" source=console
+time="2026-12-12T10:16:26Z" level=info msg="FAIL 2026-12-12T10:16:26.457Z status=504" source=console
+time="2026-12-12T10:16:26Z" level=info msg="FAIL 2026-12-12T10:16:26.510Z status=504" source=console
+time="2026-12-12T10:16:26Z" level=info msg="FAIL 2026-12-12T10:16:26.545Z status=503" source=console
+time="2026-12-12T10:16:26Z" level=info msg="FAIL 2026-12-12T10:16:26.558Z status=504" source=console
+time="2026-12-12T10:16:26Z" level=info msg="FAIL 2026-12-12T10:16:26.608Z status=504" source=console
+time="2026-12-12T10:16:26Z" level=info msg="FAIL 2026-12-12T10:16:26.609Z status=503" source=console
+time="2026-12-12T10:16:26Z" level=info msg="FAIL 2026-12-12T10:16:26.659Z status=504" source=console
+time="2026-12-12T10:16:26Z" level=info msg="FAIL 2026-12-12T10:16:26.707Z status=504" source=console
+time="2026-12-12T10:16:26Z" level=info msg="FAIL 2026-12-12T10:16:26.757Z status=504" source=console
+time="2026-12-12T10:16:26Z" level=info msg="FAIL 2026-12-12T10:16:26.807Z status=504" source=console
+time="2026-12-12T10:16:26Z" level=info msg="FAIL 2026-12-12T10:16:26.859Z status=504" source=console
+time="2026-12-12T10:16:26Z" level=info msg="FAIL 2026-12-12T10:16:26.934Z status=504" source=console
+time="2026-12-12T10:16:26Z" level=info msg="FAIL 2026-12-12T10:16:26.957Z status=504" source=console
+time="2026-12-12T10:16:27Z" level=info msg="FAIL 2026-12-12T10:16:27.007Z status=504" source=console
+time="2026-12-12T10:16:27Z" level=info msg="FAIL 2026-12-12T10:16:27.057Z status=504" source=console
+time="2026-12-12T10:16:27Z" level=info msg="FAIL 2026-12-12T10:16:27.108Z status=504" source=console
+
+running (2m49.0s), 055/061 VUs, 3314 complete and 0 interrupted iterations
+steady   [  56% ] 055/061 VUs  2m49.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:16:27Z" level=info msg="FAIL 2026-12-12T10:16:27.158Z status=504" source=console
+time="2026-12-12T10:16:27Z" level=info msg="FAIL 2026-12-12T10:16:27.208Z status=504" source=console
+time="2026-12-12T10:16:27Z" level=info msg="FAIL 2026-12-12T10:16:27.257Z status=504" source=console
+time="2026-12-12T10:16:27Z" level=info msg="FAIL 2026-12-12T10:16:27.307Z status=504" source=console
+time="2026-12-12T10:16:27Z" level=info msg="FAIL 2026-12-12T10:16:27.376Z status=503" source=console
+time="2026-12-12T10:16:27Z" level=info msg="FAIL 2026-12-12T10:16:27.407Z status=504" source=console
+time="2026-12-12T10:16:27Z" level=info msg="FAIL 2026-12-12T10:16:27.457Z status=504" source=console
+time="2026-12-12T10:16:27Z" level=info msg="FAIL 2026-12-12T10:16:27.559Z status=504" source=console
+time="2026-12-12T10:16:27Z" level=info msg="FAIL 2026-12-12T10:16:27.569Z status=503" source=console
+time="2026-12-12T10:16:27Z" level=info msg="FAIL 2026-12-12T10:16:27.607Z status=504" source=console
+time="2026-12-12T10:16:27Z" level=info msg="FAIL 2026-12-12T10:16:27.659Z status=504" source=console
+time="2026-12-12T10:16:27Z" level=info msg="FAIL 2026-12-12T10:16:27.708Z status=504" source=console
+time="2026-12-12T10:16:27Z" level=info msg="FAIL 2026-12-12T10:16:27.758Z status=504" source=console
+time="2026-12-12T10:16:27Z" level=info msg="FAIL 2026-12-12T10:16:27.808Z status=504" source=console
+time="2026-12-12T10:16:27Z" level=info msg="FAIL 2026-12-12T10:16:27.859Z status=504" source=console
+time="2026-12-12T10:16:27Z" level=info msg="FAIL 2026-12-12T10:16:27.907Z status=504" source=console
+time="2026-12-12T10:16:27Z" level=info msg="FAIL 2026-12-12T10:16:27.957Z status=504" source=console
+time="2026-12-12T10:16:28Z" level=info msg="FAIL 2026-12-12T10:16:28.011Z status=504" source=console
+time="2026-12-12T10:16:28Z" level=info msg="FAIL 2026-12-12T10:16:28.059Z status=504" source=console
+time="2026-12-12T10:16:28Z" level=info msg="FAIL 2026-12-12T10:16:28.111Z status=504" source=console
+
+running (2m50.0s), 055/061 VUs, 3334 complete and 0 interrupted iterations
+steady   [  57% ] 055/061 VUs  2m50.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:16:28Z" level=info msg="FAIL 2026-12-12T10:16:28.158Z status=504" source=console
+time="2026-12-12T10:16:28Z" level=info msg="FAIL 2026-12-12T10:16:28.207Z status=504" source=console
+time="2026-12-12T10:16:28Z" level=info msg="FAIL 2026-12-12T10:16:28.258Z status=504" source=console
+time="2026-12-12T10:16:28Z" level=info msg="FAIL 2026-12-12T10:16:28.307Z status=504" source=console
+time="2026-12-12T10:16:28Z" level=info msg="FAIL 2026-12-12T10:16:28.356Z status=504" source=console
+time="2026-12-12T10:16:28Z" level=info msg="FAIL 2026-12-12T10:16:28.407Z status=504" source=console
+time="2026-12-12T10:16:28Z" level=info msg="FAIL 2026-12-12T10:16:28.408Z status=503" source=console
+time="2026-12-12T10:16:28Z" level=info msg="FAIL 2026-12-12T10:16:28.456Z status=504" source=console
+time="2026-12-12T10:16:28Z" level=info msg="FAIL 2026-12-12T10:16:28.559Z status=504" source=console
+time="2026-12-12T10:16:28Z" level=info msg="FAIL 2026-12-12T10:16:28.607Z status=503" source=console
+time="2026-12-12T10:16:28Z" level=info msg="FAIL 2026-12-12T10:16:28.609Z status=504" source=console
+time="2026-12-12T10:16:28Z" level=info msg="FAIL 2026-12-12T10:16:28.657Z status=504" source=console
+time="2026-12-12T10:16:28Z" level=info msg="FAIL 2026-12-12T10:16:28.706Z status=504" source=console
+time="2026-12-12T10:16:28Z" level=info msg="FAIL 2026-12-12T10:16:28.757Z status=504" source=console
+time="2026-12-12T10:16:28Z" level=info msg="FAIL 2026-12-12T10:16:28.809Z status=504" source=console
+time="2026-12-12T10:16:28Z" level=info msg="FAIL 2026-12-12T10:16:28.858Z status=504" source=console
+time="2026-12-12T10:16:28Z" level=info msg="FAIL 2026-12-12T10:16:28.907Z status=504" source=console
+time="2026-12-12T10:16:28Z" level=info msg="FAIL 2026-12-12T10:16:28.958Z status=504" source=console
+time="2026-12-12T10:16:29Z" level=info msg="FAIL 2026-12-12T10:16:29.008Z status=504" source=console
+time="2026-12-12T10:16:29Z" level=info msg="FAIL 2026-12-12T10:16:29.057Z status=504" source=console
+time="2026-12-12T10:16:29Z" level=info msg="FAIL 2026-12-12T10:16:29.110Z status=504" source=console
+
+running (2m51.0s), 054/061 VUs, 3355 complete and 0 interrupted iterations
+steady   [  57% ] 054/061 VUs  2m51.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:16:29Z" level=info msg="FAIL 2026-12-12T10:16:29.157Z status=504" source=console
+time="2026-12-12T10:16:29Z" level=info msg="FAIL 2026-12-12T10:16:29.208Z status=504" source=console
+time="2026-12-12T10:16:29Z" level=info msg="FAIL 2026-12-12T10:16:29.257Z status=504" source=console
+time="2026-12-12T10:16:29Z" level=info msg="FAIL 2026-12-12T10:16:29.307Z status=504" source=console
+time="2026-12-12T10:16:29Z" level=info msg="FAIL 2026-12-12T10:16:29.407Z status=503" source=console
+time="2026-12-12T10:16:29Z" level=info msg="FAIL 2026-12-12T10:16:29.460Z status=504" source=console
+time="2026-12-12T10:16:29Z" level=info msg="FAIL 2026-12-12T10:16:29.508Z status=504" source=console
+time="2026-12-12T10:16:29Z" level=info msg="FAIL 2026-12-12T10:16:29.617Z status=503" source=console
+time="2026-12-12T10:16:29Z" level=info msg="FAIL 2026-12-12T10:16:29.657Z status=504" source=console
+time="2026-12-12T10:16:29Z" level=info msg="FAIL 2026-12-12T10:16:29.710Z status=504" source=console
+time="2026-12-12T10:16:29Z" level=info msg="FAIL 2026-12-12T10:16:29.757Z status=504" source=console
+time="2026-12-12T10:16:29Z" level=info msg="FAIL 2026-12-12T10:16:29.808Z status=504" source=console
+time="2026-12-12T10:16:29Z" level=info msg="FAIL 2026-12-12T10:16:29.859Z status=504" source=console
+time="2026-12-12T10:16:29Z" level=info msg="FAIL 2026-12-12T10:16:29.908Z status=504" source=console
+time="2026-12-12T10:16:29Z" level=info msg="FAIL 2026-12-12T10:16:29.957Z status=504" source=console
+time="2026-12-12T10:16:30Z" level=info msg="FAIL 2026-12-12T10:16:30.010Z status=504" source=console
+time="2026-12-12T10:16:30Z" level=info msg="FAIL 2026-12-12T10:16:30.058Z status=504" source=console
+time="2026-12-12T10:16:30Z" level=info msg="FAIL 2026-12-12T10:16:30.110Z status=504" source=console
+
+running (2m52.0s), 056/061 VUs, 3373 complete and 0 interrupted iterations
+steady   [  57% ] 056/061 VUs  2m52.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:16:30Z" level=info msg="FAIL 2026-12-12T10:16:30.161Z status=504" source=console
+time="2026-12-12T10:16:30Z" level=info msg="FAIL 2026-12-12T10:16:30.207Z status=504" source=console
+time="2026-12-12T10:16:30Z" level=info msg="FAIL 2026-12-12T10:16:30.281Z status=504" source=console
+time="2026-12-12T10:16:30Z" level=info msg="FAIL 2026-12-12T10:16:30.307Z status=504" source=console
+time="2026-12-12T10:16:30Z" level=info msg="FAIL 2026-12-12T10:16:30.360Z status=504" source=console
+time="2026-12-12T10:16:30Z" level=info msg="FAIL 2026-12-12T10:16:30.384Z status=503" source=console
+time="2026-12-12T10:16:30Z" level=info msg="FAIL 2026-12-12T10:16:30.406Z status=504" source=console
+time="2026-12-12T10:16:30Z" level=info msg="FAIL 2026-12-12T10:16:30.457Z status=504" source=console
+time="2026-12-12T10:16:30Z" level=info msg="FAIL 2026-12-12T10:16:30.510Z status=504" source=console
+time="2026-12-12T10:16:30Z" level=info msg="FAIL 2026-12-12T10:16:30.557Z status=504" source=console
+time="2026-12-12T10:16:30Z" level=info msg="FAIL 2026-12-12T10:16:30.577Z status=503" source=console
+time="2026-12-12T10:16:30Z" level=info msg="FAIL 2026-12-12T10:16:30.607Z status=504" source=console
+time="2026-12-12T10:16:30Z" level=info msg="FAIL 2026-12-12T10:16:30.663Z status=504" source=console
+time="2026-12-12T10:16:30Z" level=info msg="FAIL 2026-12-12T10:16:30.708Z status=504" source=console
+time="2026-12-12T10:16:30Z" level=info msg="FAIL 2026-12-12T10:16:30.758Z status=504" source=console
+time="2026-12-12T10:16:30Z" level=info msg="FAIL 2026-12-12T10:16:30.812Z status=504" source=console
+time="2026-12-12T10:16:30Z" level=info msg="FAIL 2026-12-12T10:16:30.858Z status=504" source=console
+time="2026-12-12T10:16:30Z" level=info msg="FAIL 2026-12-12T10:16:30.908Z status=504" source=console
+time="2026-12-12T10:16:30Z" level=info msg="FAIL 2026-12-12T10:16:30.958Z status=504" source=console
+time="2026-12-12T10:16:31Z" level=info msg="FAIL 2026-12-12T10:16:31.007Z status=504" source=console
+time="2026-12-12T10:16:31Z" level=info msg="FAIL 2026-12-12T10:16:31.058Z status=504" source=console
+time="2026-12-12T10:16:31Z" level=info msg="FAIL 2026-12-12T10:16:31.109Z status=504" source=console
+
+running (2m53.0s), 054/061 VUs, 3395 complete and 0 interrupted iterations
+steady   [  58% ] 054/061 VUs  2m53.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:16:31Z" level=info msg="FAIL 2026-12-12T10:16:31.158Z status=504" source=console
+time="2026-12-12T10:16:31Z" level=info msg="FAIL 2026-12-12T10:16:31.209Z status=504" source=console
+time="2026-12-12T10:16:31Z" level=info msg="FAIL 2026-12-12T10:16:31.258Z status=504" source=console
+time="2026-12-12T10:16:31Z" level=info msg="FAIL 2026-12-12T10:16:31.357Z status=504" source=console
+time="2026-12-12T10:16:31Z" level=info msg="FAIL 2026-12-12T10:16:31.408Z status=503" source=console
+time="2026-12-12T10:16:31Z" level=info msg="FAIL 2026-12-12T10:16:31.458Z status=504" source=console
+time="2026-12-12T10:16:31Z" level=info msg="FAIL 2026-12-12T10:16:31.516Z status=504" source=console
+time="2026-12-12T10:16:31Z" level=info msg="FAIL 2026-12-12T10:16:31.600Z status=503" source=console
+time="2026-12-12T10:16:31Z" level=info msg="FAIL 2026-12-12T10:16:31.657Z status=504" source=console
+time="2026-12-12T10:16:31Z" level=info msg="FAIL 2026-12-12T10:16:31.728Z status=504" source=console
+time="2026-12-12T10:16:31Z" level=info msg="FAIL 2026-12-12T10:16:31.757Z status=504" source=console
+time="2026-12-12T10:16:31Z" level=info msg="FAIL 2026-12-12T10:16:31.807Z status=504" source=console
+time="2026-12-12T10:16:31Z" level=info msg="FAIL 2026-12-12T10:16:31.858Z status=504" source=console
+time="2026-12-12T10:16:31Z" level=info msg="FAIL 2026-12-12T10:16:31.907Z status=504" source=console
+time="2026-12-12T10:16:31Z" level=info msg="FAIL 2026-12-12T10:16:31.964Z status=504" source=console
+time="2026-12-12T10:16:32Z" level=info msg="FAIL 2026-12-12T10:16:32.010Z status=504" source=console
+time="2026-12-12T10:16:32Z" level=info msg="FAIL 2026-12-12T10:16:32.060Z status=504" source=console
+time="2026-12-12T10:16:32Z" level=info msg="FAIL 2026-12-12T10:16:32.107Z status=504" source=console
+
+running (2m54.0s), 040/061 VUs, 3429 complete and 0 interrupted iterations
+steady   [  58% ] 040/061 VUs  2m54.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:16:32Z" level=info msg="FAIL 2026-12-12T10:16:32.158Z status=504" source=console
+time="2026-12-12T10:16:32Z" level=info msg="FAIL 2026-12-12T10:16:32.207Z status=504" source=console
+time="2026-12-12T10:16:32Z" level=info msg="FAIL 2026-12-12T10:16:32.257Z status=504" source=console
+time="2026-12-12T10:16:32Z" level=info msg="FAIL 2026-12-12T10:16:32.308Z status=504" source=console
+time="2026-12-12T10:16:32Z" level=info msg="FAIL 2026-12-12T10:16:32.358Z status=504" source=console
+time="2026-12-12T10:16:32Z" level=info msg="FAIL 2026-12-12T10:16:32.458Z status=504" source=console
+time="2026-12-12T10:16:32Z" level=info msg="FAIL 2026-12-12T10:16:32.508Z status=504" source=console
+time="2026-12-12T10:16:32Z" level=info msg="FAIL 2026-12-12T10:16:32.608Z status=504" source=console
+time="2026-12-12T10:16:32Z" level=info msg="FAIL 2026-12-12T10:16:32.658Z status=504" source=console
+time="2026-12-12T10:16:32Z" level=info msg="FAIL 2026-12-12T10:16:32.709Z status=504" source=console
+time="2026-12-12T10:16:32Z" level=info msg="FAIL 2026-12-12T10:16:32.757Z status=504" source=console
+time="2026-12-12T10:16:32Z" level=info msg="FAIL 2026-12-12T10:16:32.808Z status=504" source=console
+
+running (2m55.0s), 000/061 VUs, 3489 complete and 0 interrupted iterations
+steady   [  58% ] 000/061 VUs  2m55.0s/5m0s  20.00 iters/s
+
+running (2m56.0s), 000/061 VUs, 3509 complete and 0 interrupted iterations
+steady   [  59% ] 000/061 VUs  2m56.0s/5m0s  20.00 iters/s
+
+running (2m57.0s), 000/061 VUs, 3529 complete and 0 interrupted iterations
+steady   [  59% ] 000/061 VUs  2m57.0s/5m0s  20.00 iters/s
+
+running (2m58.0s), 000/061 VUs, 3549 complete and 0 interrupted iterations
+steady   [  59% ] 000/061 VUs  2m58.0s/5m0s  20.00 iters/s
+
+running (2m59.0s), 000/061 VUs, 3569 complete and 0 interrupted iterations
+steady   [  60% ] 000/061 VUs  2m59.0s/5m0s  20.00 iters/s
+
+running (3m00.0s), 000/061 VUs, 3589 complete and 0 interrupted iterations
+steady   [  60% ] 000/061 VUs  3m00.0s/5m0s  20.00 iters/s
+
+running (3m01.0s), 000/061 VUs, 3609 complete and 0 interrupted iterations
+steady   [  60% ] 000/061 VUs  3m01.0s/5m0s  20.00 iters/s
+
+running (3m02.0s), 000/061 VUs, 3629 complete and 0 interrupted iterations
+steady   [  61% ] 000/061 VUs  3m02.0s/5m0s  20.00 iters/s
+
+running (3m03.0s), 000/061 VUs, 3649 complete and 0 interrupted iterations
+steady   [  61% ] 000/061 VUs  3m03.0s/5m0s  20.00 iters/s
+
+running (3m04.0s), 000/061 VUs, 3669 complete and 0 interrupted iterations
+steady   [  61% ] 000/061 VUs  3m04.0s/5m0s  20.00 iters/s
+
+running (3m05.0s), 000/061 VUs, 3689 complete and 0 interrupted iterations
+steady   [  62% ] 000/061 VUs  3m05.0s/5m0s  20.00 iters/s
+
+running (3m06.0s), 000/061 VUs, 3709 complete and 0 interrupted iterations
+steady   [  62% ] 000/061 VUs  3m06.0s/5m0s  20.00 iters/s
+
+running (3m07.0s), 000/061 VUs, 3729 complete and 0 interrupted iterations
+steady   [  62% ] 000/061 VUs  3m07.0s/5m0s  20.00 iters/s
+
+running (3m08.0s), 000/061 VUs, 3749 complete and 0 interrupted iterations
+steady   [  63% ] 000/061 VUs  3m08.0s/5m0s  20.00 iters/s
+
+running (3m09.0s), 000/061 VUs, 3769 complete and 0 interrupted iterations
+steady   [  63% ] 000/061 VUs  3m09.0s/5m0s  20.00 iters/s
+
+running (3m10.0s), 000/061 VUs, 3789 complete and 0 interrupted iterations
+steady   [  63% ] 000/061 VUs  3m10.0s/5m0s  20.00 iters/s
+
+running (3m11.0s), 000/061 VUs, 3809 complete and 0 interrupted iterations
+steady   [  64% ] 000/061 VUs  3m11.0s/5m0s  20.00 iters/s
+
+running (3m12.0s), 000/061 VUs, 3829 complete and 0 interrupted iterations
+steady   [  64% ] 000/061 VUs  3m12.0s/5m0s  20.00 iters/s
+
+running (3m13.0s), 000/061 VUs, 3849 complete and 0 interrupted iterations
+steady   [  64% ] 000/061 VUs  3m13.0s/5m0s  20.00 iters/s
+
+running (3m14.0s), 000/061 VUs, 3869 complete and 0 interrupted iterations
+steady   [  65% ] 000/061 VUs  3m14.0s/5m0s  20.00 iters/s
+
+running (3m15.0s), 000/061 VUs, 3889 complete and 0 interrupted iterations
+steady   [  65% ] 000/061 VUs  3m15.0s/5m0s  20.00 iters/s
+
+running (3m16.0s), 000/061 VUs, 3909 complete and 0 interrupted iterations
+steady   [  65% ] 000/061 VUs  3m16.0s/5m0s  20.00 iters/s
+
+running (3m17.0s), 000/061 VUs, 3929 complete and 0 interrupted iterations
+steady   [  66% ] 000/061 VUs  3m17.0s/5m0s  20.00 iters/s
+
+running (3m18.0s), 000/061 VUs, 3949 complete and 0 interrupted iterations
+steady   [  66% ] 000/061 VUs  3m18.0s/5m0s  20.00 iters/s
+
+running (3m19.0s), 000/061 VUs, 3969 complete and 0 interrupted iterations
+steady   [  66% ] 000/061 VUs  3m19.0s/5m0s  20.00 iters/s
+
+running (3m20.0s), 000/061 VUs, 3989 complete and 0 interrupted iterations
+steady   [  67% ] 000/061 VUs  3m20.0s/5m0s  20.00 iters/s
+
+running (3m21.0s), 000/061 VUs, 4009 complete and 0 interrupted iterations
+steady   [  67% ] 000/061 VUs  3m21.0s/5m0s  20.00 iters/s
+
+running (3m22.0s), 000/061 VUs, 4029 complete and 0 interrupted iterations
+steady   [  67% ] 000/061 VUs  3m22.0s/5m0s  20.00 iters/s
+
+running (3m23.0s), 000/061 VUs, 4049 complete and 0 interrupted iterations
+steady   [  68% ] 000/061 VUs  3m23.0s/5m0s  20.00 iters/s
+
+running (3m24.0s), 000/061 VUs, 4069 complete and 0 interrupted iterations
+steady   [  68% ] 000/061 VUs  3m24.0s/5m0s  20.00 iters/s
+
+running (3m25.0s), 000/061 VUs, 4089 complete and 0 interrupted iterations
+steady   [  68% ] 000/061 VUs  3m25.0s/5m0s  20.00 iters/s
+
+running (3m26.0s), 000/061 VUs, 4109 complete and 0 interrupted iterations
+steady   [  69% ] 000/061 VUs  3m26.0s/5m0s  20.00 iters/s
+
+running (3m27.0s), 000/061 VUs, 4129 complete and 0 interrupted iterations
+steady   [  69% ] 000/061 VUs  3m27.0s/5m0s  20.00 iters/s
+
+running (3m28.0s), 000/061 VUs, 4149 complete and 0 interrupted iterations
+steady   [  69% ] 000/061 VUs  3m28.0s/5m0s  20.00 iters/s
+
+running (3m29.0s), 000/061 VUs, 4169 complete and 0 interrupted iterations
+steady   [  70% ] 000/061 VUs  3m29.0s/5m0s  20.00 iters/s
+
+running (3m30.0s), 000/061 VUs, 4189 complete and 0 interrupted iterations
+steady   [  70% ] 000/061 VUs  3m30.0s/5m0s  20.00 iters/s
+
+running (3m31.0s), 000/061 VUs, 4209 complete and 0 interrupted iterations
+steady   [  70% ] 000/061 VUs  3m31.0s/5m0s  20.00 iters/s
+
+running (3m32.0s), 000/061 VUs, 4229 complete and 0 interrupted iterations
+steady   [  71% ] 000/061 VUs  3m32.0s/5m0s  20.00 iters/s
+
+running (3m33.0s), 000/061 VUs, 4249 complete and 0 interrupted iterations
+steady   [  71% ] 000/061 VUs  3m33.0s/5m0s  20.00 iters/s
+
+running (3m34.0s), 000/061 VUs, 4269 complete and 0 interrupted iterations
+steady   [  71% ] 000/061 VUs  3m34.0s/5m0s  20.00 iters/s
+
+running (3m35.0s), 000/061 VUs, 4289 complete and 0 interrupted iterations
+steady   [  72% ] 000/061 VUs  3m35.0s/5m0s  20.00 iters/s
+
+running (3m36.0s), 000/061 VUs, 4309 complete and 0 interrupted iterations
+steady   [  72% ] 000/061 VUs  3m36.0s/5m0s  20.00 iters/s
+
+running (3m37.0s), 000/061 VUs, 4329 complete and 0 interrupted iterations
+steady   [  72% ] 000/061 VUs  3m37.0s/5m0s  20.00 iters/s
+
+running (3m38.0s), 000/061 VUs, 4349 complete and 0 interrupted iterations
+steady   [  73% ] 000/061 VUs  3m38.0s/5m0s  20.00 iters/s
+
+running (3m39.0s), 000/061 VUs, 4369 complete and 0 interrupted iterations
+steady   [  73% ] 000/061 VUs  3m39.0s/5m0s  20.00 iters/s
+
+running (3m40.0s), 000/061 VUs, 4389 complete and 0 interrupted iterations
+steady   [  73% ] 000/061 VUs  3m40.0s/5m0s  20.00 iters/s
+
+running (3m41.0s), 000/061 VUs, 4409 complete and 0 interrupted iterations
+steady   [  74% ] 000/061 VUs  3m41.0s/5m0s  20.00 iters/s
+
+running (3m42.0s), 000/061 VUs, 4429 complete and 0 interrupted iterations
+steady   [  74% ] 000/061 VUs  3m42.0s/5m0s  20.00 iters/s
+
+running (3m43.0s), 000/061 VUs, 4449 complete and 0 interrupted iterations
+steady   [  74% ] 000/061 VUs  3m43.0s/5m0s  20.00 iters/s
+
+running (3m44.0s), 000/061 VUs, 4469 complete and 0 interrupted iterations
+steady   [  75% ] 000/061 VUs  3m44.0s/5m0s  20.00 iters/s
+
+running (3m45.0s), 000/061 VUs, 4489 complete and 0 interrupted iterations
+steady   [  75% ] 000/061 VUs  3m45.0s/5m0s  20.00 iters/s
+
+running (3m46.0s), 000/061 VUs, 4509 complete and 0 interrupted iterations
+steady   [  75% ] 000/061 VUs  3m46.0s/5m0s  20.00 iters/s
+
+running (3m47.0s), 000/061 VUs, 4529 complete and 0 interrupted iterations
+steady   [  76% ] 000/061 VUs  3m47.0s/5m0s  20.00 iters/s
+
+running (3m48.0s), 000/061 VUs, 4549 complete and 0 interrupted iterations
+steady   [  76% ] 000/061 VUs  3m48.0s/5m0s  20.00 iters/s
+
+running (3m49.0s), 000/061 VUs, 4569 complete and 0 interrupted iterations
+steady   [  76% ] 000/061 VUs  3m49.0s/5m0s  20.00 iters/s
+
+running (3m50.0s), 000/061 VUs, 4589 complete and 0 interrupted iterations
+steady   [  77% ] 000/061 VUs  3m50.0s/5m0s  20.00 iters/s
+
+running (3m51.0s), 000/061 VUs, 4609 complete and 0 interrupted iterations
+steady   [  77% ] 000/061 VUs  3m51.0s/5m0s  20.00 iters/s
+
+running (3m52.0s), 000/061 VUs, 4629 complete and 0 interrupted iterations
+steady   [  77% ] 000/061 VUs  3m52.0s/5m0s  20.00 iters/s
+
+running (3m53.0s), 000/061 VUs, 4649 complete and 0 interrupted iterations
+steady   [  78% ] 000/061 VUs  3m53.0s/5m0s  20.00 iters/s
+
+running (3m54.0s), 000/061 VUs, 4669 complete and 0 interrupted iterations
+steady   [  78% ] 000/061 VUs  3m54.0s/5m0s  20.00 iters/s
+
+running (3m55.0s), 000/061 VUs, 4689 complete and 0 interrupted iterations
+steady   [  78% ] 000/061 VUs  3m55.0s/5m0s  20.00 iters/s
+
+running (3m56.0s), 000/061 VUs, 4709 complete and 0 interrupted iterations
+steady   [  79% ] 000/061 VUs  3m56.0s/5m0s  20.00 iters/s
+
+running (3m57.0s), 000/061 VUs, 4729 complete and 0 interrupted iterations
+steady   [  79% ] 000/061 VUs  3m57.0s/5m0s  20.00 iters/s
+
+running (3m58.0s), 000/061 VUs, 4749 complete and 0 interrupted iterations
+steady   [  79% ] 000/061 VUs  3m58.0s/5m0s  20.00 iters/s
+
+running (3m59.0s), 000/061 VUs, 4769 complete and 0 interrupted iterations
+steady   [  80% ] 000/061 VUs  3m59.0s/5m0s  20.00 iters/s
+
+running (4m00.0s), 000/061 VUs, 4789 complete and 0 interrupted iterations
+steady   [  80% ] 000/061 VUs  4m00.0s/5m0s  20.00 iters/s
+
+running (4m01.0s), 000/061 VUs, 4809 complete and 0 interrupted iterations
+steady   [  80% ] 000/061 VUs  4m01.0s/5m0s  20.00 iters/s
+
+running (4m02.0s), 000/061 VUs, 4829 complete and 0 interrupted iterations
+steady   [  81% ] 000/061 VUs  4m02.0s/5m0s  20.00 iters/s
+
+running (4m03.0s), 000/061 VUs, 4849 complete and 0 interrupted iterations
+steady   [  81% ] 000/061 VUs  4m03.0s/5m0s  20.00 iters/s
+
+running (4m04.0s), 000/061 VUs, 4869 complete and 0 interrupted iterations
+steady   [  81% ] 000/061 VUs  4m04.0s/5m0s  20.00 iters/s
+
+running (4m05.0s), 000/061 VUs, 4889 complete and 0 interrupted iterations
+steady   [  82% ] 000/061 VUs  4m05.0s/5m0s  20.00 iters/s
+
+running (4m06.0s), 000/061 VUs, 4909 complete and 0 interrupted iterations
+steady   [  82% ] 000/061 VUs  4m06.0s/5m0s  20.00 iters/s
+
+running (4m07.0s), 000/061 VUs, 4929 complete and 0 interrupted iterations
+steady   [  82% ] 000/061 VUs  4m07.0s/5m0s  20.00 iters/s
+
+running (4m08.0s), 000/061 VUs, 4949 complete and 0 interrupted iterations
+steady   [  83% ] 000/061 VUs  4m08.0s/5m0s  20.00 iters/s
+
+running (4m09.0s), 000/061 VUs, 4969 complete and 0 interrupted iterations
+steady   [  83% ] 000/061 VUs  4m09.0s/5m0s  20.00 iters/s
+
+running (4m10.0s), 000/061 VUs, 4989 complete and 0 interrupted iterations
+steady   [  83% ] 000/061 VUs  4m10.0s/5m0s  20.00 iters/s
+
+running (4m11.0s), 000/061 VUs, 5009 complete and 0 interrupted iterations
+steady   [  84% ] 000/061 VUs  4m11.0s/5m0s  20.00 iters/s
+
+running (4m12.0s), 000/061 VUs, 5029 complete and 0 interrupted iterations
+steady   [  84% ] 000/061 VUs  4m12.0s/5m0s  20.00 iters/s
+
+running (4m13.0s), 000/061 VUs, 5049 complete and 0 interrupted iterations
+steady   [  84% ] 000/061 VUs  4m13.0s/5m0s  20.00 iters/s
+
+running (4m14.0s), 000/061 VUs, 5069 complete and 0 interrupted iterations
+steady   [  85% ] 000/061 VUs  4m14.0s/5m0s  20.00 iters/s
+
+running (4m15.0s), 000/061 VUs, 5089 complete and 0 interrupted iterations
+steady   [  85% ] 000/061 VUs  4m15.0s/5m0s  20.00 iters/s
+
+running (4m16.0s), 000/061 VUs, 5109 complete and 0 interrupted iterations
+steady   [  85% ] 000/061 VUs  4m16.0s/5m0s  20.00 iters/s
+
+running (4m17.0s), 000/061 VUs, 5129 complete and 0 interrupted iterations
+steady   [  86% ] 000/061 VUs  4m17.0s/5m0s  20.00 iters/s
+
+running (4m18.0s), 000/061 VUs, 5149 complete and 0 interrupted iterations
+steady   [  86% ] 000/061 VUs  4m18.0s/5m0s  20.00 iters/s
+
+running (4m19.0s), 000/061 VUs, 5169 complete and 0 interrupted iterations
+steady   [  86% ] 000/061 VUs  4m19.0s/5m0s  20.00 iters/s
+
+running (4m20.0s), 000/061 VUs, 5189 complete and 0 interrupted iterations
+steady   [  87% ] 000/061 VUs  4m20.0s/5m0s  20.00 iters/s
+
+running (4m21.0s), 000/061 VUs, 5209 complete and 0 interrupted iterations
+steady   [  87% ] 000/061 VUs  4m21.0s/5m0s  20.00 iters/s
+
+running (4m22.0s), 000/061 VUs, 5229 complete and 0 interrupted iterations
+steady   [  87% ] 000/061 VUs  4m22.0s/5m0s  20.00 iters/s
+
+running (4m23.0s), 000/061 VUs, 5249 complete and 0 interrupted iterations
+steady   [  88% ] 000/061 VUs  4m23.0s/5m0s  20.00 iters/s
+
+running (4m24.0s), 000/061 VUs, 5269 complete and 0 interrupted iterations
+steady   [  88% ] 000/061 VUs  4m24.0s/5m0s  20.00 iters/s
+
+running (4m25.0s), 000/061 VUs, 5289 complete and 0 interrupted iterations
+steady   [  88% ] 000/061 VUs  4m25.0s/5m0s  20.00 iters/s
+
+running (4m26.0s), 000/061 VUs, 5309 complete and 0 interrupted iterations
+steady   [  89% ] 000/061 VUs  4m26.0s/5m0s  20.00 iters/s
+
+running (4m27.0s), 000/061 VUs, 5329 complete and 0 interrupted iterations
+steady   [  89% ] 000/061 VUs  4m27.0s/5m0s  20.00 iters/s
+
+running (4m28.0s), 000/061 VUs, 5349 complete and 0 interrupted iterations
+steady   [  89% ] 000/061 VUs  4m28.0s/5m0s  20.00 iters/s
+
+running (4m29.0s), 000/061 VUs, 5369 complete and 0 interrupted iterations
+steady   [  90% ] 000/061 VUs  4m29.0s/5m0s  20.00 iters/s
+
+running (4m30.0s), 000/061 VUs, 5389 complete and 0 interrupted iterations
+steady   [  90% ] 000/061 VUs  4m30.0s/5m0s  20.00 iters/s
+
+running (4m31.0s), 000/061 VUs, 5409 complete and 0 interrupted iterations
+steady   [  90% ] 000/061 VUs  4m31.0s/5m0s  20.00 iters/s
+
+running (4m32.0s), 000/061 VUs, 5429 complete and 0 interrupted iterations
+steady   [  91% ] 000/061 VUs  4m32.0s/5m0s  20.00 iters/s
+
+running (4m33.0s), 000/061 VUs, 5449 complete and 0 interrupted iterations
+steady   [  91% ] 000/061 VUs  4m33.0s/5m0s  20.00 iters/s
+
+running (4m34.0s), 000/061 VUs, 5469 complete and 0 interrupted iterations
+steady   [  91% ] 000/061 VUs  4m34.0s/5m0s  20.00 iters/s
+
+running (4m35.0s), 000/061 VUs, 5489 complete and 0 interrupted iterations
+steady   [  92% ] 000/061 VUs  4m35.0s/5m0s  20.00 iters/s
+
+running (4m36.0s), 000/061 VUs, 5509 complete and 0 interrupted iterations
+steady   [  92% ] 000/061 VUs  4m36.0s/5m0s  20.00 iters/s
+
+running (4m37.0s), 000/061 VUs, 5529 complete and 0 interrupted iterations
+steady   [  92% ] 000/061 VUs  4m37.0s/5m0s  20.00 iters/s
+
+running (4m38.0s), 000/061 VUs, 5549 complete and 0 interrupted iterations
+steady   [  93% ] 000/061 VUs  4m38.0s/5m0s  20.00 iters/s
+
+running (4m39.0s), 000/061 VUs, 5569 complete and 0 interrupted iterations
+steady   [  93% ] 000/061 VUs  4m39.0s/5m0s  20.00 iters/s
+
+running (4m40.0s), 000/061 VUs, 5589 complete and 0 interrupted iterations
+steady   [  93% ] 000/061 VUs  4m40.0s/5m0s  20.00 iters/s
+
+running (4m41.0s), 000/061 VUs, 5609 complete and 0 interrupted iterations
+steady   [  94% ] 000/061 VUs  4m41.0s/5m0s  20.00 iters/s
+
+running (4m42.0s), 000/061 VUs, 5629 complete and 0 interrupted iterations
+steady   [  94% ] 000/061 VUs  4m42.0s/5m0s  20.00 iters/s
+
+running (4m43.0s), 000/061 VUs, 5649 complete and 0 interrupted iterations
+steady   [  94% ] 000/061 VUs  4m43.0s/5m0s  20.00 iters/s
+
+running (4m44.0s), 000/061 VUs, 5669 complete and 0 interrupted iterations
+steady   [  95% ] 000/061 VUs  4m44.0s/5m0s  20.00 iters/s
+
+running (4m45.0s), 000/061 VUs, 5689 complete and 0 interrupted iterations
+steady   [  95% ] 000/061 VUs  4m45.0s/5m0s  20.00 iters/s
+
+running (4m46.0s), 000/061 VUs, 5709 complete and 0 interrupted iterations
+steady   [  95% ] 000/061 VUs  4m46.0s/5m0s  20.00 iters/s
+
+running (4m47.0s), 000/061 VUs, 5729 complete and 0 interrupted iterations
+steady   [  96% ] 000/061 VUs  4m47.0s/5m0s  20.00 iters/s
+
+running (4m48.0s), 000/061 VUs, 5749 complete and 0 interrupted iterations
+steady   [  96% ] 000/061 VUs  4m48.0s/5m0s  20.00 iters/s
+
+running (4m49.0s), 000/061 VUs, 5769 complete and 0 interrupted iterations
+steady   [  96% ] 000/061 VUs  4m49.0s/5m0s  20.00 iters/s
+
+running (4m50.0s), 000/061 VUs, 5789 complete and 0 interrupted iterations
+steady   [  97% ] 000/061 VUs  4m50.0s/5m0s  20.00 iters/s
+
+running (4m51.0s), 000/061 VUs, 5809 complete and 0 interrupted iterations
+steady   [  97% ] 000/061 VUs  4m51.0s/5m0s  20.00 iters/s
+
+running (4m52.0s), 000/061 VUs, 5829 complete and 0 interrupted iterations
+steady   [  97% ] 000/061 VUs  4m52.0s/5m0s  20.00 iters/s
+
+running (4m53.0s), 000/061 VUs, 5849 complete and 0 interrupted iterations
+steady   [  98% ] 000/061 VUs  4m53.0s/5m0s  20.00 iters/s
+
+running (4m54.0s), 000/061 VUs, 5869 complete and 0 interrupted iterations
+steady   [  98% ] 000/061 VUs  4m54.0s/5m0s  20.00 iters/s
+
+running (4m55.0s), 000/061 VUs, 5889 complete and 0 interrupted iterations
+steady   [  98% ] 000/061 VUs  4m55.0s/5m0s  20.00 iters/s
+
+running (4m56.0s), 000/061 VUs, 5909 complete and 0 interrupted iterations
+steady   [  99% ] 000/061 VUs  4m56.0s/5m0s  20.00 iters/s
+
+running (4m57.0s), 000/061 VUs, 5929 complete and 0 interrupted iterations
+steady   [  99% ] 000/061 VUs  4m57.0s/5m0s  20.00 iters/s
+
+running (4m58.0s), 000/061 VUs, 5949 complete and 0 interrupted iterations
+steady   [  99% ] 000/061 VUs  4m58.0s/5m0s  20.00 iters/s
+
+running (4m59.0s), 000/061 VUs, 5969 complete and 0 interrupted iterations
+steady   [ 100% ] 000/061 VUs  4m59.0s/5m0s  20.00 iters/s
+
+running (5m00.0s), 000/061 VUs, 5989 complete and 0 interrupted iterations
+steady   [ 100% ] 000/061 VUs  5m00.0s/5m0s  20.00 iters/s
+time="2026-12-12T10:18:38Z" level=info msg="W8_FAILURE_END 2026-12-12T10:18:38.194Z" source=console
+
+     ✗ status 200
+      ↳  89% — ✓ 5367 / ✗ 623
+
+     █ setup
+
+     █ teardown
+
+     checks.........................: 89.59% ✓ 5367      ✗ 623 
+     data_received..................: 64 MB  212 kB/s
+     data_sent......................: 653 kB 2.2 kB/s
+     dropped_iterations.............: 11     0.036661/s
+     http_req_blocked...............: avg=1.86ms   p(95)=3.36ms   p(99)=6.14ms   max=28.86ms
+     http_req_connecting............: avg=1.77ms   p(95)=3.21ms   p(99)=5.85ms   max=26.82ms
+     http_req_duration..............: avg=308.64ms p(95)=3s       p(99)=3s       max=3.02s  
+       { expected_response:true }...: avg=21.33ms  p(95)=16.21ms  p(99)=23.53ms  max=2.17s  
+     http_req_failed................: 10.40% ✓ 623       ✗ 5367
+     http_req_receiving.............: avg=221.37µs p(95)=369.53µs p(99)=1.21ms   max=4.9ms  
+     http_req_sending...............: avg=73.35µs  p(95)=128.36µs p(99)=311.58µs max=3.57ms 
+     http_req_tls_handshaking.......: avg=0s       p(95)=0s       p(99)=0s       max=0s     
+     http_req_waiting...............: avg=308.34ms p(95)=3s       p(99)=3s       max=3.02s  
+     http_reqs......................: 5990   19.963789/s
+     iteration_duration.............: avg=310.64ms p(95)=3s       p(99)=3.01s    max=3.03s  
+     iterations.....................: 5990   19.963789/s
+     vus............................: 0      min=0       max=59
+     vus_max........................: 61     min=50      max=61
+
+
+running (5m00.0s), 000/061 VUs, 5990 complete and 0 interrupted iterations
+steady ✓ [ 100% ] 000/061 VUs  5m0s  20.00 iters/s
