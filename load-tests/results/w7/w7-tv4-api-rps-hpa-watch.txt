@@ -1,0 +1,68 @@
+W7-TV4: HPA api-service CHI theo RPS (k8s/api-hpa-rps.yaml, nguong 10 req/s/Pod) - AKS nt533-aks, 10/12/2026 ~21:39-22:00
+Tai: load-tests/w7-tv4-rps-job.yaml (k6 trong cluster, 60 req/s vao api-service trong 4 phut)
+Ket qua: API scale 2 -> 3 -> 4 -> 5 -> 7 Pod theo RPS, het tai giam 7 -> 6 -> 5 -> 4 -> 2 (sau ~5 phut on dinh).
+Catalogue (catalogue-hpa-rps.yaml, nguong 30) dung 30/30 -> nam trong dung sai 10% nen giu 2 Pod.
+
+kubectl get hpa -w
+NAME                        REFERENCE                      TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
+api-service-hpa-rps         Deployment/api-service         0/10      2         10        2          56s
+catalogue-service-hpa-rps   Deployment/catalogue-service   0/30      2         10        2          12h
+api-service-hpa-rps         Deployment/api-service         1175m/10   2         10        2          75s
+catalogue-service-hpa-rps   Deployment/catalogue-service   1009m/30   2         10        2          12h
+api-service-hpa-rps         Deployment/api-service         5466m/10   2         10        2          90s
+catalogue-service-hpa-rps   Deployment/catalogue-service   4933m/30   2         10        2          12h
+api-service-hpa-rps         Deployment/api-service         9752m/10   2         10        2          105s
+catalogue-service-hpa-rps   Deployment/catalogue-service   9218m/30   2         10        2          12h
+api-service-hpa-rps         Deployment/api-service         14037m/10   2         10        2          2m
+catalogue-service-hpa-rps   Deployment/catalogue-service   13509m/30   2         10        2          12h
+api-service-hpa-rps         Deployment/api-service         18333m/10   2         10        3          2m15s
+catalogue-service-hpa-rps   Deployment/catalogue-service   17804m/30   2         10        2          12h
+api-service-hpa-rps         Deployment/api-service         22618m/10   2         10        4          2m30s
+catalogue-service-hpa-rps   Deployment/catalogue-service   22051m/30   2         10        2          12h
+api-service-hpa-rps         Deployment/api-service         26904m/10   2         10        5          2m45s
+catalogue-service-hpa-rps   Deployment/catalogue-service   26288m/30   2         10        2          12h
+api-service-hpa-rps         Deployment/api-service         30014m/10   2         10        5          3m
+catalogue-service-hpa-rps   Deployment/catalogue-service   29503m/30   2         10        2          12h
+api-service-hpa-rps         Deployment/api-service         30008m/10   2         10        7          3m15s
+catalogue-service-hpa-rps   Deployment/catalogue-service   30004m/30   2         10        2          12h
+api-service-hpa-rps         Deployment/api-service         30009m/10   2         10        7          3m31s
+catalogue-service-hpa-rps   Deployment/catalogue-service   29994m/30   2         10        2          12h
+api-service-hpa-rps         Deployment/api-service         29999m/10   2         10        7          4m1s
+catalogue-service-hpa-rps   Deployment/catalogue-service   29999m/30   2         10        2          12h
+api-service-hpa-rps         Deployment/api-service         30/10       2         10        7          5m1s
+api-service-hpa-rps         Deployment/api-service         29999m/10   2         10        7          5m16s
+api-service-hpa-rps         Deployment/api-service         30004m/10   2         10        7          5m31s
+api-service-hpa-rps         Deployment/api-service         28566m/10   2         10        7          5m46s
+catalogue-service-hpa-rps   Deployment/catalogue-service   28771m/30   2         10        2          12h
+api-service-hpa-rps         Deployment/api-service         24523m/10   2         10        7          6m1s
+api-service-hpa-rps         Deployment/api-service         13491m/10   2         10        7          6m16s
+api-service-hpa-rps         Deployment/api-service         10634m/10   2         10        7          6m31s
+api-service-hpa-rps         Deployment/api-service         7777m/10    2         10        7          6m46s
+api-service-hpa-rps         Deployment/api-service         4920m/10    2         10        7          7m1s
+api-service-hpa-rps         Deployment/api-service         2063m/10    2         10        7          7m16s
+api-service-hpa-rps         Deployment/api-service         164m/10     2         10        7          7m31s
+api-service-hpa-rps         Deployment/api-service         3m/10       2         10        7          7m46s
+catalogue-service-hpa-rps   Deployment/catalogue-service   0/30        2         10        2          12h
+api-service-hpa-rps         Deployment/api-service         0/10        2         10        7          9m2s
+api-service-hpa-rps         Deployment/api-service         2m/10       2         10        7          11m
+api-service-hpa-rps         Deployment/api-service         0/10        2         10        6          12m
+api-service-hpa-rps         Deployment/api-service         0/10        2         10        5          12m
+api-service-hpa-rps         Deployment/api-service         0/10        2         10        4          15m
+api-service-hpa-rps         Deployment/api-service         0/10        2         10        2          17m
+api-service-hpa-rps         Deployment/api-service         0/10        2         10        2          21m
+
+--- Phan bo request giua cac Pod API trong luc test (Prometheus, 45 phut gan nhat) ---
+sum by (pod) (increase(http_requests_total{job="api-service"}[45m]))
+{pod="api-service-7cd8758bbf-7zb99"} => 7168.8   (Pod cu)
+{pod="api-service-7cd8758bbf-qmscr"} => 9130.7   (Pod cu)
+{pod="api-service-7cd8758bbf-xt449"} => 0        (Pod moi do HPA tao)
+{pod="api-service-7cd8758bbf-ctsjw"} => 0        (Pod moi do HPA tao)
+(3 Pod moi con lai khong co series nao = 0 request)
+Tong ~16.300 request ~= 60 req/s x ~4,5 phut -> toan bo tai roi vao 2 Pod cu.
+
+Nhan xet: HPA tang Pod dung theo RPS, nhung Pod moi KHONG nhan request. k6 goi thang Service api-service (ClusterIP)
+va giu ket noi keep-alive; kube-proxy chia tai theo KET NOI chu khong theo request, nen cac ket noi da mo
+van dinh vao 2 Pod cu. Vi Pod moi khong co series, HPA hien thi RPS trung binh cua 2 Pod cu (30/10) suot bai test.
+Huong xu ly cho W8: cho k6 mo ket noi moi moi request (option noConnectionReuse) hoac ban tai qua Ingress NGINX
+(NGINX chia tai theo request), luu y limit-rps 20/IP trong ingress.yaml. Tuong tu, API -> Catalogue dung httpx
+keep-alive nen Pod Catalogue moi cung co the khong nhan tai (bao TV1/TV2).

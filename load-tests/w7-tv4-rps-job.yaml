@@ -1,0 +1,46 @@
+# W7-TV4: test HPA scale theo RPS (custom metric). Bắn 60 request/giây vào api-service trong 4 phút.
+# Dùng lại script steps-test.js của TV2 (ConfigMap k6-w7-script).
+# Chạy lại: kubectl delete job k6-w7-tv4-rps rồi apply lại.
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: k6-w7-tv4-rps
+  namespace: default
+spec:
+  backoffLimit: 0
+  ttlSecondsAfterFinished: 7200
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: k6
+          image: grafana/k6:0.49.0
+          args: ["run", "/scripts/steps-test.js"]
+          env:
+            - name: BASE_URL
+              value: "http://api-service:8000"
+            - name: QUERY
+              value: ""
+            - name: RATES
+              value: "60"
+            - name: HOLD
+              value: "4m"
+            - name: RAMP
+              value: "20s"
+            - name: COOLDOWN
+              value: "30s"
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi
+            limits:
+              cpu: 700m
+              memory: 384Mi
+          volumeMounts:
+            - name: script
+              mountPath: /scripts
+              readOnly: true
+      volumes:
+        - name: script
+          configMap:
+            name: k6-w7-script

@@ -1,0 +1,37 @@
+W7-TV4: Xu ly "metric unavailable" - AKS nt533-aks, 10/12/2026
+
+=== Truong hop 1: cluster vua bat lai, Pod chua co request -> chua co series http_requests_total (20:47) ===
+kubectl describe hpa catalogue-service-hpa-rps   (HPA CHI co RPS)
+  ScalingActive   False   FailedGetPodsMetric  the HPA was unable to compute the replica count: unable to get metric http_requests_per_second:
+                                               unable to fetch metrics from custom metrics API: the server could not find the metric http_requests_per_second for pods
+  Warning  FailedGetPodsMetric           unable to get metric http_requests_per_second: ... no known available metric versions found
+  Warning  FailedComputeMetricsReplicas  invalid metrics (1 invalid out of 1) ...
+-> HPA chi co RPS: khong tinh duoc so Pod, dung hinh.
+
+kubectl describe hpa api-service-hpa   (HPA CPU 70% + RPS 20)
+  ScalingActive   False   FailedGetPodsMetric  ... could not find the metric http_requests_per_second for pods
+  Warning  FailedGetResourceMetric  failed to get cpu utilization ... (get pods.metrics.k8s.io)   <- 5 phut dau sau khi bat cluster, metrics-server chua san sang
+-> Ngay sau khi bat cluster ca CPU va RPS deu chua co: ~5 phut dau HPA khong hoat dong.
+
+=== Truong hop 2: tat Prometheus Adapter (kubectl -n monitoring scale deployment prometheus-adapter --replicas=0), 22:16 ===
+kubectl get hpa
+NAME                        REFERENCE                      TARGETS                     MINPODS   MAXPODS   REPLICAS
+api-service-hpa             Deployment/api-service         cpu: 2%/70%, <unknown>/20   2         10        2
+catalogue-service-hpa-rps   Deployment/catalogue-service   <unknown>/30                2         10        2
+
+kubectl get hpa (API doi sang k8s/api-hpa-rps.yaml - chi RPS, adapter van tat, 23:23)
+api-service-hpa-rps         Deployment/api-service         <unknown>/10   2         10        2
+catalogue-service-hpa-rps   Deployment/catalogue-service   <unknown>/30   2         10        2
+
+Bat lai adapter (replicas=1), sau ~60s (00:08 11/12):
+api-service-hpa-rps         Deployment/api-service         0/10      2         10        2
+catalogue-service-hpa-rps   Deployment/catalogue-service   0/30      2         10        2
+
+=== Ket luan ===
+- HPA CHI theo RPS (api-hpa-rps.yaml, catalogue-hpa-rps.yaml): mat custom metric -> <unknown>, ScalingActive False, khong scale duoc.
+- HPA CPU + RPS (hpa.yaml): mat RPS van doc duoc CPU. Theo quy tac HPA: van scale UP theo CPU, khong scale DOWN cho toi khi doc lai du metric.
+- Cach xu ly:
+  1) Giu CPU trong HPA lam du phong (hpa.yaml), hoac
+  2) Khi adapter loi: kubectl delete hpa <ten>-rps ; kubectl apply -f k8s/hpa.yaml (hoac k8s/catalogue-hpa.yaml) de chuyen ve HPA CPU.
+  3) Sau khi bat cluster: cho ~5 phut cho metrics-server/adapter san sang truoc khi test/demo.
+- Adapter het loi thi HPA tu doc lai metric trong ~1 phut, khong can thao tac.
