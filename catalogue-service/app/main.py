@@ -22,7 +22,7 @@ logging.basicConfig(
 log = logging.getLogger("catalogue")
 
 SERVICE_NAME = "catalogue-service"
-APP_VERSION = "1.0.1"  # SemVer; đổi cùng lúc với git tag catalogue-v<version>. Xem qua /openapi.json
+APP_VERSION = "1.0.2"  
 
 
 @asynccontextmanager

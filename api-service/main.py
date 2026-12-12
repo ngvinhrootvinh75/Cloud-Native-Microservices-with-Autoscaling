@@ -23,6 +23,7 @@ async def lifespan(app: FastAPI):
 
 app = FastAPI(
     title="NT533 Group10 - API Service",
+    version="1.0.2",
     lifespan=lifespan
 )
 logger = logging.getLogger("uvicorn.error")
