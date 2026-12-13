@@ -17,23 +17,11 @@ Hệ thống tự co giãn bằng **HPA theo CPU và theo RPS (custom metric)**,
 
 ## Kiến trúc
 
-```mermaid
-flowchart LR
-    U[Client] -->|HTTP| I[Ingress NGINX]
-    I --> A[API Service<br/>:8000 · 2–10 Pod]
-    A -->|HTTPX| C[Catalogue Service<br/>:8001 · 2–10 Pod]
-    C -->|SQL| D[(PostgreSQL 15<br/>:5432 · PVC 5Gi)]
+![Kiến trúc hệ thống](docs/images/architecture.png)
 
-    A -. /metrics .-> P[Prometheus]
-    C -. /metrics .-> P
-    P --> G[Grafana]
-    P --> PA[Prometheus Adapter]
-    PA -->|RPS| H1[HPA API]
-    MS[Metrics Server] -->|CPU| H1
-    MS -->|CPU| H2[HPA Catalogue]
-    H1 -.->|scale| A
-    H2 -.->|scale| C
-```
+### Luồng hoạt động
+
+![Luồng hoạt động](docs/images/system-flow.png)
 
 | Thành phần | Công nghệ |
 |---|---|
